@@ -6,8 +6,9 @@ on:
       res:
         description: "video width: 720 or 540"
         default: "720"
-  push:
-    branches: [main]
+      args:
+        description: "extra render arguments (e.g. --only 0-30, --draft, --full)"
+        default: ""
 
 permissions:
   contents: read
@@ -42,27 +43,38 @@ jobs:
             libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
             libxrandr2 libpango-1.0-0 libcairo2 fonts-liberation || true
 
-      - name: Run the browser without a sandbox
+      - name: Find the browser and wrap it without a sandbox
         run: |
-          CHROME=$(node -e "console.log(require('puppeteer').executablePath())")
-          echo "chrome: $CHROME"
-          printf '#!/bin/sh\nexec "%s" --no-sandbox --disable-setuid-sandbox "$@"\n' "$CHROME" > /tmp/chrome
-          chmod +x /tmp/chrome
-          echo "PUPPETEER_EXECUTABLE_PATH=/tmp/chrome" >> "$GITHUB_ENV"
+          set -x
+          CHROME=$(node -e "console.log(require('puppeteer').executablePath())" 2>/dev/null || true)
+          if [ -z "$CHROME" ] || [ ! -x "$CHROME" ]; then
+            CHROME=$(find "$HOME/.cache/puppeteer" -type f -name chrome -perm -u+x | head -1)
+          fi
+          echo "chrome binary: $CHROME"
+          if [ -n "$CHROME" ] && [ -x "$CHROME" ]; then
+            printf '#!/bin/sh\nexec "%s" --no-sandbox --disable-dev-shm-usage "$@"\n' "$CHROME" > /tmp/chrome-ns
+            chmod 755 /tmp/chrome-ns
+            if /tmp/chrome-ns --version; then
+              echo "PUPPETEER_EXECUTABLE_PATH=/tmp/chrome-ns" >> "$GITHUB_ENV"
+            fi
+          fi
 
       - name: Render the video
         run: |
           set -o pipefail
           mkdir -p out
-          node render.mjs video --res "${{ inputs.res || '720' }}" 2>&1 | tee out/render.log
+          node render.mjs video --res "${{ inputs.res || '720' }}" ${{ inputs.args }} 2>&1 | tee out/render.log
 
       - name: Upload the video
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: video
+          name: video-${{ github.run_id }}
           path: |
             out/*.mp4
+            out/*.wav
+            out/*.json
             out/render.log
             out/problems.txt
+            out/.pieces/**
           if-no-files-found: warn
