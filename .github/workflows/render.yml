@@ -79,7 +79,7 @@ jobs:
   # Stitch the pieces in order and put the soundtrack back on: fast, no re-encode of the picture.
   merge:
     needs: chunks
-    if: needs.chunks.result == 'success''
+    if: needs.chunks.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
