@@ -17,12 +17,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Pieces from the render run
         uses: actions/download-artifact@v4
@@ -37,12 +37,10 @@ jobs:
         run: |
           mkdir -p out
           cd out
-          echo "piece files: $(ls .pieces/piece-*.mp4 | wc -l)"
           bad=0
           for f in .pieces/piece-*.mp4; do
             if ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of csv=p=0 "$f" >/tmp/p.txt 2>/tmp/e.txt; then
-              info=$(cat /tmp/p.txt)
-              echo "OK   $(basename $f)  $info"
+              echo "OK   $(basename $f)  $(cat /tmp/p.txt)"
             else
               bad=$((bad+1))
               echo "BAD  $(basename $f)"
@@ -58,29 +56,57 @@ jobs:
           node audio/soundtrack.mjs
           ls -lh out/mix.wav
 
-      - name: Stitch and mux
+      - name: Stitch and mux (concat filter, re-encode)
         run: |
           cd out
           DUR=$(node -e "const t=require('../voice/timing.json');console.log(Number(t.duration).toFixed(3))")
           echo "video length: $DUR s"
-          ls .pieces/piece-*.mp4 | sort > all.txt
-          while read -r f; do
-            idx=$(basename "$f" | cut -d- -f2)
-            case " $seen " in *" $idx "*) continue ;; esac
-            seen="$seen $idx"
-            echo "file '$f'"
-          done < all.txt > list.txt
-          echo "unique pieces: $(wc -l < list.txt)"
-          if [ "$(wc -l < list.txt)" -lt 40 ]; then
-            echo "::error::Only $(wc -l < list.txt) of 42 pieces arrived."
-            exit 1
-          fi
-          # Re-encode (not -c copy) so piece boundaries and timestamps line up with the audio.
-          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i mix.wav \
-            -map 0:v -map 1:a -r 30 -vf format=yuv420p \
-            -c:v libx264 -crf 20 -preset fast -pix_fmt yuv420p \
-            -c:a aac -b:a 192k -shortest -t "$DUR" -movflags +faststart karma-short.mp4
-          ffprobe -v error -show_entries format=duration,size -of default=nw=1 karma-short.mp4
+          python - "$DUR" <<'PYEOF'
+          import glob, os, subprocess, sys
+          dur = sys.argv[1]
+          pieces = sorted(glob.glob('.pieces/piece-*.mp4'))
+          seen = set(); uniq = []
+          for f in pieces:
+              idx = os.path.basename(f).split('piece-')[1].split('-')[0]
+              if idx in seen: continue
+              seen.add(idx); uniq.append(f)
+          print('unique pieces:', len(uniq))
+          if len(uniq) < 40:
+              raise SystemExit('only %d of 42 pieces arrived' % len(uniq))
+          inputs = []
+          for f in uniq:
+              inputs += ['-i', f]
+          fc = ''.join('[%d:v]' % i for i in range(len(uniq))) + 'concat=n=%d:v=1:a=0[outv]' % len(uniq)
+          cmd = (['ffmpeg','-v','error','-y'] + inputs + ['-i','mix.wav',
+                  '-filter_complex', fc,
+                  '-map','[outv]','-map','%d:a' % len(uniq),
+                  '-r','30','-vf','format=yuv420p',
+                  '-c:v','libx264','-crf','18','-preset','fast','-pix_fmt','yuv420p',
+                  '-c:a','aac','-b:a','192k','-shortest','-t',dur,'-movflags','+faststart',
+                  'karma-short.mp4'])
+          print('running ffmpeg with', len(uniq), 'video inputs')
+          subprocess.run(cmd, check=True)
+          PYEOF
+          python - <<'PYEOF'
+          import struct
+          data=open('karma-short.mp4','rb').read()
+          def find(tag):
+              out=[]; i=0
+              while True:
+                  j=data.find(tag,i)
+                  if j<0: break
+                  out.append(j); i=j+1
+              return out
+          for j in find(b'mvhd'):
+              off=j+4; ver=data[off]
+              if ver==0:
+                  ts=struct.unpack('>I',data[off+12:off+16])[0]
+                  dur=struct.unpack('>I',data[off+16:off+20])[0]
+              else:
+                  ts=struct.unpack('>I',data[off+20:off+24])[0]
+                  dur=struct.unpack('>Q',data[off+24:off+32])[0]
+              print('mvhd dur=%.2fs'%(dur/ts) if ts else 'NA')
+          PYEOF
 
       - name: Upload the finished video
         uses: actions/upload-artifact@v4
@@ -88,3 +114,14 @@ jobs:
           name: karma-short
           path: out/karma-short.mp4
           if-no-files-found: error
+
+      - name: Logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-logs
+          include-hidden-files: true
+          path: |
+            out/*.log
+            out/problems.txt
+          if-no-files-found: warn
