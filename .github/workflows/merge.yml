@@ -2,6 +2,11 @@ name: merge
 
 on:
   workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of the render workflow whose pieces to stitch"
+        required: true
+        default: "47040688215"
 
 permissions:
   contents: read
@@ -19,16 +24,18 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Pieces from every runner
+      - name: Pieces from the render run
         uses: actions/download-artifact@v4
         with:
           pattern: pieces-*
           path: out
           merge-multiple: true
+          run-id: ${{ inputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Probe every piece
         run: |
+          mkdir -p out
           cd out
           echo "piece files: $(ls .pieces/piece-*.mp4 | wc -l)"
           bad=0
