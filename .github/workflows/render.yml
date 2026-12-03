@@ -3,12 +3,11 @@ name: render
 on:
   workflow_dispatch:
     inputs:
-      res:
-        description: "video width: 720 or 540"
-        default: "720"
-      args:
-        description: "extra render arguments (e.g. --only 0-30, --draft, --full)"
+      extra:
+        description: "extra render arguments (rarely needed)"
         default: ""
+  push:
+    branches: [main]
 
 permissions:
   contents: read
@@ -18,7 +17,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  render:
+  # One runner per ~20 s of video. Each renders only its own 10 s pieces (--only),
+  # at full size (--full), and uploads them.
+  chunks:
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ["0-19", "20-39", "40-59", "60-79", "80-99", "100-125"]
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
@@ -45,7 +50,6 @@ jobs:
 
       - name: Find the browser and wrap it without a sandbox
         run: |
-          set -x
           CHROME=$(node -e "console.log(require('puppeteer').executablePath())" 2>/dev/null || true)
           if [ -z "$CHROME" ] || [ ! -x "$CHROME" ]; then
             CHROME=$(find "$HOME/.cache/puppeteer" -type f -name chrome -perm -u+x | head -1)
@@ -59,22 +63,74 @@ jobs:
             fi
           fi
 
-      - name: Render the video
+      - name: Render chunk ${{ matrix.chunk }}
         run: |
           set -o pipefail
           mkdir -p out
-          node render.mjs video --res "${{ inputs.res || '720' }}" ${{ inputs.args }} 2>&1 | tee out/render.log
+          node render.mjs video --full --only ${{ matrix.chunk }} ${{ inputs.extra }} 2>&1 | tee out/render-${{ matrix.chunk }}.log
 
-      - name: Upload the video
+      - name: Upload the pieces
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: video-${{ github.run_id }}
+          name: pieces-${{ matrix.chunk }}
           path: |
-            out/*.mp4
-            out/*.wav
-            out/*.json
-            out/render.log
-            out/problems.txt
             out/.pieces/**
+            out/*.wav
+            out/render-${{ matrix.chunk }}.log
+            out/problems.txt
+          if-no-files-found: warn
+          overwrite: true
+
+  # Stitch the pieces in order and put the soundtrack back on: fast, no re-encode of the picture.
+  merge:
+    needs: chunks
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Pieces from every runner
+        uses: actions/download-artifact@v4
+        with:
+          pattern: pieces-*
+          path: out
+          merge-multiple: true
+
+      - name: Stitch and mux
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          cd out
+          DUR=$(node -e "const t=require('../voice/timing.json');console.log(Number(t.duration).toFixed(3))")
+          echo "video length: $DUR s"
+          ls .pieces/piece-*.mp4 | sort | while read -r f; do
+            idx=$(basename "$f" | cut -d- -f2)
+            case " $seen " in *" $idx "*) continue ;; esac
+            seen="$seen $idx"
+            echo "file '$f'"
+          done > list.txt
+          echo "pieces:"; cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy -t "$DUR" picture.mp4
+          ffmpeg -v error -y -i picture.mp4 -i mix.wav -map 0:v -map 1:a \
+            -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart karma-short.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 karma-short.mp4
+
+      - name: Upload the finished video
+        uses: actions/upload-artifact@v4
+        with:
+          name: karma-short
+          path: out/karma-short.mp4
+          if-no-files-found: error
+
+      - name: Keep the finished video on the run page
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-logs
+          path: |
+            out/*.log
+            out/problems.txt
           if-no-files-found: warn
