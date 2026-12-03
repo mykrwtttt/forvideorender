@@ -166,11 +166,11 @@ jobs:
           inputs = []
           for f in uniq:
               inputs += ['-i', f]
-          fc = ''.join('[%d:v]' % i for i in range(len(uniq))) + 'concat=n=%d:v=1:a=0[outv]' % len(uniq)
+          fc = ''.join('[%d:v]' % i for i in range(len(uniq))) + 'concat=n=%d:v=1:a=0,format=yuv420p[outv]' % len(uniq)
           cmd = (['ffmpeg','-v','error','-y'] + inputs + ['-i','mix.wav',
                   '-filter_complex', fc,
                   '-map','[outv]','-map','%d:a' % len(uniq),
-                  '-r','30','-vf','format=yuv420p',
+                  '-r','30',
                   '-c:v','libx264','-crf','18','-preset','fast','-pix_fmt','yuv420p',
                   '-c:a','aac','-b:a','192k','-shortest','-t',dur,'-movflags','+faststart',
                   'karma-short.mp4'])
