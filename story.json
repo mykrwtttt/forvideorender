@@ -434,7 +434,7 @@
             "ryan",
             "toby"
           ],
-          "does": "ryan grabs toby by the shoulders at the fountain",
+          "does": "ryan grabs toby by the shoulders and shoves him toward the fountain",
           "face": {
             "ryan": "teeth",
             "toby": "scared"
@@ -787,7 +787,7 @@
             "lily",
             "ryan"
           ],
-          "does": "lily holds up a game controller to ryan",
+          "does": "lily holds up a game controller to ryan and bounces, begging to play",
           "face": {
             "lily": "cute",
             "ryan": "bored"
@@ -799,7 +799,7 @@
           "who": [
             "lily"
           ],
-          "does": "lily jumps up and down with the controller",
+          "does": "lily jumps up and down clutching the controller, eyes on the screen",
           "face": "happy"
         }
       ]
@@ -843,7 +843,7 @@
             "lily",
             "ryan"
           ],
-          "does": "lily cheers at the screen while ryan watches with his arms crossed",
+          "does": "lily cheers at the screen, fists up, while ryan watches with his arms crossed, smirking",
           "face": {
             "lily": "grin",
             "ryan": "smirk"
@@ -872,7 +872,7 @@
           "who": [
             "ryan"
           ],
-          "does": "ryan puts a hand on his chest and looks confused",
+          "does": "ryan puts a hand on his chest and looks confused, glancing toward the door",
           "face": "oh"
         },
         {
@@ -1045,7 +1045,7 @@
             "friend",
             "friend2"
           ],
-          "does": "the friends point at lily and laugh",
+          "does": "the friends point at lily and laugh while ryan looks away, embarrassed",
           "face": "laugh"
         },
         {
