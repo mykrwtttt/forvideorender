@@ -6,15 +6,9 @@ on:
       extra:
         description: "extra render arguments (rarely needed)"
         default: ""
-  push:
-    branches: [main]
 
 permissions:
   contents: read
-
-concurrency:
-  group: render-${{ github.ref }}
-  cancel-in-progress: false
 
 jobs:
   # One runner per ~20 s of video. Each renders only its own 10 s pieces (--only),
