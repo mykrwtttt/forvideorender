@@ -1,0 +1,11 @@
+node_modules/
+out/
+stills/
+voice/
+
+# local machine only: Windows Chrome path, skill docs, logs
+.puppeteerrc.cjs
+roblox-shorts/
+rwt/
+.fk-gl/
+*.log

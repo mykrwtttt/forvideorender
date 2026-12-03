@@ -1,0 +1,1444 @@
+{
+  "title": "In This Town, Karma Comes Back in Exactly 24 Hours",
+  "kind": "town",
+  "format": "vertical",
+  "fps": 30,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "look": "natural",
+  "voice": {
+    "provider": "free"
+  },
+  "narrator": "ryan",
+  "seed": 6413,
+  "keys": [
+    "karma",
+    "twenty-four",
+    "Ryan",
+    "Lily",
+    "Prank King",
+    "twenty-four hours",
+    "sister",
+    "goggles"
+  ],
+  "cast": [
+    {
+      "name": "ryan",
+      "preset": "kid",
+      "why": "the kid who beats karma with a calendar and a grin, and tells this story"
+    },
+    {
+      "name": "lily",
+      "preset": "sister",
+      "why": "his seven-year-old little sister who copies everything he does"
+    },
+    {
+      "name": "hughes",
+      "preset": "businessman",
+      "why": "the driver who honks at an old lady on the highway"
+    },
+    {
+      "name": "oldlady",
+      "preset": "old lady",
+      "why": "the lady he honks at on the sidewalk"
+    },
+    {
+      "name": "teacher",
+      "preset": "teacher",
+      "why": "the teacher who gets a cream pie on Wednesday"
+    },
+    {
+      "name": "toby",
+      "preset": "kid",
+      "why": "the kid whose head goes in the school fountain on Monday"
+    },
+    {
+      "name": "friend",
+      "preset": "drip teen",
+      "why": "Ryan's cool friend who laughs at Lily"
+    },
+    {
+      "name": "friend2",
+      "preset": "skater",
+      "why": "Ryan's other cool friend who laughs at Lily"
+    }
+  ],
+  "places": [
+    {
+      "name": "the highway",
+      "build": "city:street",
+      "theme": "sunny",
+      "lines": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "the wedding",
+      "build": "building:party hall:party",
+      "lines": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "the fountain",
+      "build": "world:plaza",
+      "theme": "pastel",
+      "lines": [
+        2,
+        3,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "the bathroom",
+      "build": "room:bathroom",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "name": "the classroom",
+      "build": "building:high school:classroom",
+      "lines": [
+        12
+      ]
+    },
+    {
+      "name": "the dinner table",
+      "build": "building:house:kitchen",
+      "lines": [
+        13,
+        14
+      ]
+    },
+    {
+      "name": "ryan's room",
+      "build": "building:house:bedroom",
+      "lines": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "the living room",
+      "build": "room:living",
+      "lines": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "name": "lily's room",
+      "build": "room:bedroom",
+      "lines": [
+        39,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this world, whatever you do to someone happens to you exactly twenty-four hours later.",
+      "style": "town",
+      "scene": "story",
+      "place": "the highway",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan walks along the sidewalk beside the road and talks to the camera",
+          "face": "determined"
+        },
+        {
+          "on": "someone",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "hours",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan holds up one finger and points at the camera",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "Push someone into a pool on Monday, and on Tuesday, wherever you are, you're getting wet.",
+      "style": "town",
+      "scene": "story",
+      "place": "the fountain",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan",
+            "toby"
+          ],
+          "does": "ryan points at toby and then at the fountain",
+          "face": {
+            "ryan": "smirk",
+            "toby": "worried"
+          }
+        },
+        {
+          "on": "tuesday",
+          "frame": "medium",
+          "who": [
+            "toby",
+            "ryan"
+          ],
+          "does": "Toby recoils, shocked"
+        },
+        {
+          "on": "wet",
+          "frame": "medium",
+          "who": [
+            "toby"
+          ],
+          "does": "toby stands soaked with his hair dripping",
+          "face": "shock"
+        }
+      ]
+    },
+    {
+      "line": "You see, karma never misses.",
+      "style": "town",
+      "scene": "story",
+      "place": "the fountain",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan taps his temple and smirks",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "Mr. Hughes honked at an old lady on the highway.",
+      "style": "town",
+      "scene": "story",
+      "place": "the highway",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "hughes",
+            "oldlady"
+          ],
+          "does": "hughes leans out of his car and honks at an old lady on the sidewalk",
+          "face": {
+            "hughes": "laugh",
+            "oldlady": "shock"
+          }
+        },
+        {
+          "on": "old",
+          "frame": "two",
+          "who": [
+            "hughes",
+            "oldlady"
+          ],
+          "does": "Oldlady recoils, shocked"
+        }
+      ]
+    },
+    {
+      "line": "The next day, a car horn went off in his face at his own wedding.",
+      "style": "town",
+      "scene": "story",
+      "place": "the wedding",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "hughes"
+          ],
+          "does": "hughes stands at his wedding in a suit and smiles",
+          "face": "happy"
+        },
+        {
+          "on": "horn",
+          "frame": "medium",
+          "who": [
+            "hughes"
+          ],
+          "does": "a car horn blares and hughes jumps back in shock",
+          "face": "shock"
+        }
+      ]
+    },
+    {
+      "line": "But it works the other way, too.",
+      "style": "town",
+      "scene": "story",
+      "place": "the wedding",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "hughes"
+          ],
+          "does": "hughes cheers with his arms up",
+          "face": "grin"
+        }
+      ]
+    },
+    {
+      "line": "Make someone's day, and tomorrow, you feel exactly how happy they felt.",
+      "style": "town",
+      "scene": "story",
+      "place": "the wedding",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "hughes"
+          ],
+          "does": "hughes waves at the wedding guests and laughs",
+          "face": "happy"
+        },
+        {
+          "on": "tomorrow",
+          "frame": "medium",
+          "who": [
+            "hughes"
+          ],
+          "does": "Hughes points, sure of it"
+        },
+        {
+          "on": "happy",
+          "frame": "face",
+          "who": [
+            "hughes"
+          ],
+          "does": "hughes beams at the camera",
+          "face": "grin"
+        }
+      ]
+    },
+    {
+      "line": "So in this town, nobody would dare be mean, except Ryan.",
+      "style": "town",
+      "scene": "story",
+      "place": "the fountain",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan walks across the square while people step out of his way",
+          "face": "cool"
+        },
+        {
+          "on": "except",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan crosses his arms and grins at the camera",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "Because Ryan figured karma out. It's not about if it comes back, it's about when.",
+      "style": "town",
+      "scene": "story",
+      "place": "the fountain",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan holds up a small calendar and grins",
+          "face": "smirk"
+        },
+        {
+          "on": "it's",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "when",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan taps his wrist and raises his eyebrows",
+          "face": "cool"
+        }
+      ]
+    },
+    {
+      "line": "Monday, nine:14 AM. He dunked a kid's head in the school fountain.",
+      "style": "town",
+      "scene": "story",
+      "place": "the fountain",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan",
+            "toby"
+          ],
+          "does": "ryan grabs toby by the shoulders at the fountain",
+          "face": {
+            "ryan": "teeth",
+            "toby": "scared"
+          }
+        },
+        {
+          "on": "dunked",
+          "frame": "medium",
+          "who": [
+            "toby"
+          ],
+          "does": "toby's head goes into the fountain and water splashes everywhere",
+          "face": "shock"
+        },
+        {
+          "on": "the",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        }
+      ]
+    },
+    {
+      "line": "Tuesday, nine:14 AM. Ryan was already in the shower, goggles on. Splash.",
+      "style": "town",
+      "scene": "story",
+      "place": "the bathroom",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan stands in the shower wearing goggles and smirks",
+          "face": "cool"
+        },
+        {
+          "on": "ryan",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "goggles",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "splash",
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "water splashes over ryan and he laughs",
+          "face": "laugh"
+        }
+      ]
+    },
+    {
+      "line": "Wednesday, two-thirty. He hit his teacher with a cream pie.",
+      "style": "town",
+      "scene": "story",
+      "place": "the classroom",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan",
+            "teacher"
+          ],
+          "does": "ryan swings a cream pie at the teacher",
+          "face": {
+            "ryan": "determined",
+            "teacher": "oh"
+          }
+        },
+        {
+          "on": "pie",
+          "frame": "medium",
+          "who": [
+            "teacher"
+          ],
+          "does": "the teacher gets a pie in the face and cream drips down",
+          "face": "shock"
+        }
+      ]
+    },
+    {
+      "line": "Thursday, two-thirty. Dinner plate, right in front of his face. Splat.",
+      "style": "town",
+      "scene": "story",
+      "place": "the dinner table",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan sits at the dinner table with a plate in front of him",
+          "face": "smirk"
+        },
+        {
+          "on": "plate",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "splat",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "a dinner plate splats into ryan's face",
+          "face": "shock"
+        }
+      ]
+    },
+    {
+      "line": "\"Missed me.\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the dinner table",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan wipes food off his face and smirks at the camera",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "He had a karma calendar on his wall. Every prank, every alarm set.",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan points at a calendar full of red marks on his wall",
+          "face": "grin"
+        },
+        {
+          "on": "wall",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "alarm",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan sets an alarm on his phone and grins",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "The only kid who ever beat karma, the Prank King.",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan crosses his arms and grins at the camera",
+          "face": "cool"
+        },
+        {
+          "on": "karma",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        }
+      ]
+    },
+    {
+      "line": "And the Prank King had one big problem, his little sister, Lily, seven years old and everywhere.",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan",
+            "lily"
+          ],
+          "does": "lily bursts into the room in an oversized hoodie",
+          "face": {
+            "ryan": "bored",
+            "lily": "grin"
+          }
+        },
+        {
+          "on": "one",
+          "frame": "low",
+          "who": [
+            "lily"
+          ],
+          "does": "Lily recoils, shocked"
+        },
+        {
+          "on": "little",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "everywhere",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily pops up beside ryan and waves",
+          "face": "grin"
+        }
+      ]
+    },
+    {
+      "line": "She wore his hoodies down to her knees. She copied everything he said. She knocked on his door fifty times a day.",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily stands in ryan's hoodie that hangs down to her knees",
+          "face": "happy"
+        },
+        {
+          "on": "her",
+          "frame": "medium",
+          "who": [
+            "ryan",
+            "lily"
+          ],
+          "does": "Ryan recoils, shocked"
+        },
+        {
+          "on": "copied",
+          "frame": "two",
+          "who": [
+            "lily",
+            "ryan"
+          ],
+          "does": "lily copies ryan's pose exactly",
+          "face": {
+            "lily": "smirk",
+            "ryan": "bored"
+          }
+        },
+        {
+          "on": "knocked",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily knocks on ryan's door over and over",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "\"Ryan? Ryan? Ryan? Ryan?\"",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily calls through the door with her hands around her mouth",
+          "face": "happy"
+        }
+      ],
+      "holds": 1
+    },
+    {
+      "line": "\"What?\" \"Hi.\"",
+      "style": "town",
+      "scene": "story",
+      "place": "ryan's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "two",
+          "who": [
+            "ryan",
+            "lily"
+          ],
+          "does": "ryan pulls the door open and lily waves",
+          "face": {
+            "ryan": "bored",
+            "lily": "grin"
+          }
+        }
+      ]
+    },
+    {
+      "line": "And every day at four PM, she wanted to play his video game.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "lily",
+            "ryan"
+          ],
+          "does": "lily holds up a game controller to ryan",
+          "face": {
+            "lily": "cute",
+            "ryan": "bored"
+          }
+        },
+        {
+          "on": "video",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily jumps up and down with the controller",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "So Ryan handed her a controller. It wasn't plugged in.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan hands lily a controller behind his back",
+          "face": "smirk"
+        },
+        {
+          "on": "plugged",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily holds the controller up in both hands and grins",
+          "face": "grin"
+        }
+      ]
+    },
+    {
+      "line": "\"I'm winning.\" She was not winning.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "lily",
+            "ryan"
+          ],
+          "does": "lily cheers at the screen while ryan watches with his arms crossed",
+          "face": {
+            "lily": "grin",
+            "ryan": "smirk"
+          }
+        },
+        {
+          "on": "not",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan shakes his head at the camera",
+          "face": "smirk"
+        }
+      ]
+    },
+    {
+      "line": "But here's the weird part. Every day at four PM, Ryan got this random warm feeling.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan puts a hand on his chest and looks confused",
+          "face": "oh"
+        },
+        {
+          "on": "day",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan grabs the arm of the sofa and sits down"
+        },
+        {
+          "on": "warm",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan grins and puts both hands on his chest",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "He had no idea why. He'd never made anyone happy in his life. He figured it was snack time.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan shrugs at the camera",
+          "face": "bored"
+        },
+        {
+          "on": "why",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "anyone",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "snack",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan sits on the sofa and eats a snack",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "Then on Friday, Ryan's cool friends came over.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "friend2",
+            "ryan"
+          ],
+          "does": "two cool friends walk in and wave at ryan",
+          "face": {
+            "friend": "cool",
+            "friend2": "cool",
+            "ryan": "grin"
+          }
+        },
+        {
+          "on": "cool",
+          "frame": "medium",
+          "who": [
+            "friend2",
+            "friend"
+          ],
+          "does": "Friend2 recoils, shocked"
+        }
+      ]
+    },
+    {
+      "line": "At four PM, there was a knock. \"Ryan? Ryan? Ryan?\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan",
+            "friend"
+          ],
+          "does": "ryan freezes as someone knocks on the door",
+          "face": {
+            "ryan": "worried",
+            "friend": "oh"
+          }
+        },
+        {
+          "on": "was",
+          "frame": "medium",
+          "who": [
+            "friend",
+            "ryan"
+          ],
+          "does": "Friend recoils, shocked"
+        },
+        {
+          "on": "ryan",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily knocks and calls through the door",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "Lily, in his hoodie, hiding something behind her back.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily stands in ryan's hoodie with her hands behind her back",
+          "face": "shy"
+        },
+        {
+          "on": "hiding",
+          "frame": "low",
+          "who": [
+            "lily"
+          ],
+          "does": "Lily points, sure of it"
+        }
+      ]
+    },
+    {
+      "line": "His friends burst out laughing. \"Wait, is that your mini-me?\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "friend",
+            "friend2"
+          ],
+          "does": "the friends point at lily and laugh",
+          "face": "laugh"
+        },
+        {
+          "on": "wait",
+          "frame": "medium",
+          "who": [
+            "friend2",
+            "friend"
+          ],
+          "does": "Friend2 recoils, shocked"
+        }
+      ]
+    },
+    {
+      "line": "Ryan's face went red. \"Lily, get out.\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan points at the door and shouts",
+          "face": "angry"
+        },
+        {
+          "on": "lily",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan stomps his foot and points at the door"
+        }
+      ]
+    },
+    {
+      "line": "\"But I got you-\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily holds something behind her back and steps forward",
+          "face": "sad"
+        }
+      ]
+    },
+    {
+      "line": "\"Nobody wants you here. I wish I didn't even have a sister.\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan yells with his fists clenched",
+          "face": "mad"
+        },
+        {
+          "on": "wish",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        }
+      ]
+    },
+    {
+      "line": "He shut the door. And from the other side, a tiny voice. \"Okay.\"",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan slams the door shut",
+          "face": "angry"
+        },
+        {
+          "on": "other",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "okay",
+          "frame": "medium",
+          "who": [
+            "lily"
+          ],
+          "does": "lily stands alone on the other side of the closed door",
+          "face": "tear"
+        }
+      ]
+    },
+    {
+      "line": "Saturday, four PM. Ryan waited for the warm feeling. It didn't come.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan sits on the sofa and checks his watch",
+          "face": "worried"
+        },
+        {
+          "on": "waited",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "come",
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan stares at the door with his mouth open",
+          "face": "oh"
+        }
+      ]
+    },
+    {
+      "line": "Something else did. He felt like he was standing outside a closed door, laughing on the other side, feeling smaller than he'd ever felt in his life.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan's eyes go wide and he gasps",
+          "face": "sweat"
+        },
+        {
+          "on": "felt",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan laughs"
+        },
+        {
+          "on": "outside",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan laughs"
+        },
+        {
+          "on": "laughing",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan laughs"
+        },
+        {
+          "on": "smaller",
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan hugs himself and sinks down",
+          "face": "sad"
+        }
+      ]
+    },
+    {
+      "line": "That wasn't his feeling. It was Lily's.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan looks at the closed door and tears up",
+          "face": "sad"
+        }
+      ],
+      "holds": 1
+    },
+    {
+      "line": "Goggles for splashes, plates for pies, but nothing for words.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan pulls his goggles off his head and stares at them",
+          "face": "sad"
+        },
+        {
+          "on": "pies",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        }
+      ]
+    },
+    {
+      "line": "Because words come back as a feeling, and you can't dodge a feeling.",
+      "style": "town",
+      "scene": "story",
+      "place": "the living room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan drops the goggles and runs for the door",
+          "face": "determined"
+        },
+        {
+          "on": "feeling",
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan runs out of the room",
+          "face": "worried"
+        }
+      ]
+    },
+    {
+      "line": "Ryan ran to her room. Her door was closed. It was never closed.",
+      "style": "town",
+      "scene": "story",
+      "place": "lily's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan runs down the hall and slides to a stop at lily's door",
+          "face": "worried"
+        },
+        {
+          "on": "room",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan grabs the door handle and shakes it"
+        },
+        {
+          "on": "closed",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan presses his ear to the closed door",
+          "face": "worried"
+        }
+      ]
+    },
+    {
+      "line": "\"Lily? Lily? Lily?\" No answer.",
+      "style": "town",
+      "scene": "story",
+      "place": "lily's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan knocks on the door and calls",
+          "face": "worried"
+        }
+      ],
+      "holds": 1
+    },
+    {
+      "line": "Then he saw it, in the trash can by his door, a brand-new controller with a sticky note in crayon,",
+      "style": "town",
+      "scene": "story",
+      "place": "lily's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan looks down and spots something",
+          "face": "oh"
+        },
+        {
+          "on": "door",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan peeks, looking around"
+        },
+        {
+          "on": "note",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan picks up a controller with a paper note",
+          "face": "tear"
+        }
+      ]
+    },
+    {
+      "line": "\"For Ryan. I know the other one isn't plugged in. I don't care. I just like-\"",
+      "style": "town",
+      "scene": "story",
+      "place": "lily's room",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "ryan"
+          ],
+          "does": "ryan holds the note in both hands and cries",
+          "face": "cry"
+        },
+        {
+          "on": "know",
+          "frame": "wide",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "plugged",
+          "frame": "medium",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        },
+        {
+          "on": "care",
+          "frame": "low",
+          "who": [
+            "ryan"
+          ],
+          "does": "Ryan points, sure of it"
+        }
+      ]
+    }
+  ]
+}

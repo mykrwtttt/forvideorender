@@ -1,0 +1,68 @@
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      res:
+        description: "video width: 720 or 540"
+        default: "720"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      FK_READY_TIMEOUT: "900000"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Packages
+        run: npm ci --no-audit --no-fund
+
+      - name: Rendering browser
+        run: npx puppeteer browsers install chrome
+
+      - name: Browser system libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libgbm1 libasound2t64 libatk-bridge2.0-0 \
+            libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
+            libxrandr2 libpango-1.0-0 libcairo2 fonts-liberation || true
+
+      - name: Run the browser without a sandbox
+        run: |
+          CHROME=$(node -e "console.log(require('puppeteer').executablePath())")
+          echo "chrome: $CHROME"
+          printf '#!/bin/sh\nexec "%s" --no-sandbox --disable-setuid-sandbox "$@"\n' "$CHROME" > /tmp/chrome
+          chmod +x /tmp/chrome
+          echo "PUPPETEER_EXECUTABLE_PATH=/tmp/chrome" >> "$GITHUB_ENV"
+
+      - name: Render the video
+        run: |
+          set -o pipefail
+          mkdir -p out
+          node render.mjs video --res "${{ inputs.res || '720' }}" 2>&1 | tee out/render.log
+
+      - name: Upload the video
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            out/*.mp4
+            out/render.log
+            out/problems.txt
+          if-no-files-found: warn

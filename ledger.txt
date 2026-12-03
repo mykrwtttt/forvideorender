@@ -1,0 +1,126 @@
+line 1 at the highway: "In this world, whatever you do to someone happens to you exa"
+  people: (no blocking)
+  things: (none)
+line 2 at the fountain: "Push someone into a pool on Monday, and on Tuesday, wherever"
+  people: (no blocking)
+  things: (none)
+line 3 at the fountain: "You see, karma never misses."
+  people: (no blocking)
+  things: (none)
+line 4 at the highway: "Mr. Hughes honked at an old lady on the highway."
+  people: (no blocking)
+  things: (none)
+line 5 at the wedding: "The next day, a car horn went off in his face at his own wed"
+  people: (no blocking)
+  things: (none)
+line 6 at the wedding: "But it works the other way, too."
+  people: (no blocking)
+  things: (none)
+line 7 at the wedding: "Make someone's day, and tomorrow, you feel exactly how happy"
+  people: (no blocking)
+  things: (none)
+line 8 at the fountain: "So in this town, nobody would dare be mean, except Ryan."
+  people: (no blocking)
+  things: (none)
+line 9 at the fountain: "Because Ryan figured karma out. It's not about if it comes b"
+  people: (no blocking)
+  things: (none)
+line 10 at the fountain: "Monday, nine:14 AM. He dunked a kid's head in the school fou"
+  people: (no blocking)
+  things: (none)
+line 11 at the bathroom: "Tuesday, nine:14 AM. Ryan was already in the shower, goggles"
+  people: (no blocking)
+  things: (none)
+line 12 at the classroom: "Wednesday, two-thirty. He hit his teacher with a cream pie."
+  people: (no blocking)
+  things: (none)
+line 13 at the dinner table: "Thursday, two-thirty. Dinner plate, right in front of his fa"
+  people: (no blocking)
+  things: (none)
+line 14 at the dinner table: ""Missed me.""
+  people: (no blocking)
+  things: (none)
+line 15 at ryan's room: "He had a karma calendar on his wall. Every prank, every alar"
+  people: (no blocking)
+  things: phone HELD by ryan
+line 16 at ryan's room: "The only kid who ever beat karma, the Prank King."
+  people: (no blocking)
+  things: phone HELD by ryan
+line 17 at ryan's room: "And the Prank King had one big problem, his little sister, L"
+  people: (no blocking)
+  things: phone HELD by ryan
+line 18 at ryan's room: "She wore his hoodies down to her knees. She copied everythin"
+  people: (no blocking)
+  things: phone HELD by ryan
+line 19 at ryan's room: ""Ryan? Ryan? Ryan? Ryan?""
+  people: (no blocking)
+  things: phone HELD by ryan
+line 20 at ryan's room: ""What?" "Hi.""
+  people: (no blocking)
+  things: phone HELD by ryan
+line 21 at the living room: "And every day at four PM, she wanted to play his video game."
+  people: (no blocking)
+  things: (none)
+line 22 at the living room: "So Ryan handed her a controller. It wasn't plugged in."
+  people: (no blocking)
+  things: (none)
+line 23 at the living room: ""I'm winning." She was not winning."
+  people: (no blocking)
+  things: (none)
+line 24 at the living room: "But here's the weird part. Every day at four PM, Ryan got th"
+  people: (no blocking)
+  things: (none)
+line 25 at the living room: "He had no idea why. He'd never made anyone happy in his life"
+  people: (no blocking)
+  things: (none)
+line 26 at the living room: "Then on Friday, Ryan's cool friends came over."
+  people: (no blocking)
+  things: (none)
+line 27 at the living room: "At four PM, there was a knock. "Ryan? Ryan? Ryan?""
+  people: (no blocking)
+  things: (none)
+line 28 at the living room: "Lily, in his hoodie, hiding something behind her back."
+  people: (no blocking)
+  things: (none)
+line 29 at the living room: "His friends burst out laughing. "Wait, is that your mini-me?"
+  people: (no blocking)
+  things: (none)
+line 30 at the living room: "Ryan's face went red. "Lily, get out.""
+  people: (no blocking)
+  things: (none)
+line 31 at the living room: ""But I got you-""
+  people: (no blocking)
+  things: (none)
+line 32 at the living room: ""Nobody wants you here. I wish I didn't even have a sister.""
+  people: (no blocking)
+  things: (none)
+line 33 at the living room: "He shut the door. And from the other side, a tiny voice. "Ok"
+  people: (no blocking)
+  things: (none)
+line 34 at the living room: "Saturday, four PM. Ryan waited for the warm feeling. It didn"
+  people: (no blocking)
+  things: (none)
+line 35 at the living room: "Something else did. He felt like he was standing outside a c"
+  people: (no blocking)
+  things: (none)
+line 36 at the living room: "That wasn't his feeling. It was Lily's."
+  people: (no blocking)
+  things: (none)
+line 37 at the living room: "Goggles for splashes, plates for pies, but nothing for words"
+  people: (no blocking)
+  things: (none)
+line 38 at the living room: "Because words come back as a feeling, and you can't dodge a "
+  people: (no blocking)
+  things: (none)
+line 39 at lily's room: "Ryan ran to her room. Her door was closed. It was never clos"
+  people: (no blocking)
+  things: (none)
+line 40 at lily's room: ""Lily? Lily? Lily?" No answer."
+  people: (no blocking)
+  things: (none)
+line 41 at lily's room: "Then he saw it, in the trash can by his door, a brand-new co"
+  people: (no blocking)
+  things: (none)
+line 42 at lily's room: ""For Ryan. I know the other one isn't plugged in. I don't ca"
+  people: (no blocking)
+  things: (none)

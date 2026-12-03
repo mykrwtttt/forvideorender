@@ -1,0 +1,2748 @@
+{
+ "provider": "free",
+ "voice": "en-US-AnaNeural",
+ "duration": 120.93,
+ "lines": [
+  {
+   "index": 0,
+   "text": "In this world, whatever you do to someone happens to you exactly twenty-four hours later.",
+   "start": 0,
+   "end": 3.167,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.04,
+     "end": 0.145
+    },
+    {
+     "word": "this",
+     "start": 0.152,
+     "end": 0.27
+    },
+    {
+     "word": "world,",
+     "start": 0.277,
+     "end": 0.514
+    },
+    {
+     "word": "whatever",
+     "start": 0.645,
+     "end": 0.882
+    },
+    {
+     "word": "you",
+     "start": 0.889,
+     "end": 1.001
+    },
+    {
+     "word": "do",
+     "start": 1.007,
+     "end": 1.125
+    },
+    {
+     "word": "to",
+     "start": 1.132,
+     "end": 1.191
+    },
+    {
+     "word": "someone",
+     "start": 1.198,
+     "end": 1.422
+    },
+    {
+     "word": "happens",
+     "start": 1.428,
+     "end": 1.718
+    },
+    {
+     "word": "to",
+     "start": 1.724,
+     "end": 1.79
+    },
+    {
+     "word": "you",
+     "start": 1.797,
+     "end": 1.882
+    },
+    {
+     "word": "exactly",
+     "start": 1.889,
+     "end": 2.224
+    },
+    {
+     "word": "twenty-four",
+     "start": 2.231,
+     "end": 2.586
+    },
+    {
+     "word": "hours",
+     "start": 2.593,
+     "end": 2.816
+    },
+    {
+     "word": "later.",
+     "start": 2.823,
+     "end": 3.066
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Push someone into a pool on Monday, and on Tuesday, wherever you are, you're getting wet.",
+   "start": 3.247,
+   "end": 6.565,
+   "words": [
+    {
+     "word": "Push",
+     "start": 3.287,
+     "end": 3.458
+    },
+    {
+     "word": "someone",
+     "start": 3.465,
+     "end": 3.675
+    },
+    {
+     "word": "into",
+     "start": 3.682,
+     "end": 3.853
+    },
+    {
+     "word": "a",
+     "start": 3.859,
+     "end": 3.905
+    },
+    {
+     "word": "pool",
+     "start": 3.912,
+     "end": 4.123
+    },
+    {
+     "word": "on",
+     "start": 4.129,
+     "end": 4.215
+    },
+    {
+     "word": "Monday,",
+     "start": 4.221,
+     "end": 4.498
+    },
+    {
+     "word": "and",
+     "start": 4.623,
+     "end": 4.741
+    },
+    {
+     "word": "on",
+     "start": 4.748,
+     "end": 4.853
+    },
+    {
+     "word": "Tuesday,",
+     "start": 4.859,
+     "end": 5.149
+    },
+    {
+     "word": "wherever",
+     "start": 5.313,
+     "end": 5.576
+    },
+    {
+     "word": "you",
+     "start": 5.583,
+     "end": 5.682
+    },
+    {
+     "word": "are,",
+     "start": 5.688,
+     "end": 5.84
+    },
+    {
+     "word": "you're",
+     "start": 5.998,
+     "end": 6.09
+    },
+    {
+     "word": "getting",
+     "start": 6.096,
+     "end": 6.274
+    },
+    {
+     "word": "wet.",
+     "start": 6.28,
+     "end": 6.465
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "You see, karma never misses.",
+   "start": 6.645,
+   "end": 7.983,
+   "words": [
+    {
+     "word": "You",
+     "start": 6.685,
+     "end": 6.81
+    },
+    {
+     "word": "see,",
+     "start": 6.817,
+     "end": 7.007
+    },
+    {
+     "word": "karma",
+     "start": 7.146,
+     "end": 7.349
+    },
+    {
+     "word": "never",
+     "start": 7.356,
+     "end": 7.553
+    },
+    {
+     "word": "misses.",
+     "start": 7.56,
+     "end": 7.882
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Mr. Hughes honked at an old lady on the highway.",
+   "start": 8.063,
+   "end": 9.894,
+   "words": [
+    {
+     "word": "Mr.",
+     "start": 8.103,
+     "end": 8.327
+    },
+    {
+     "word": "Hughes",
+     "start": 8.333,
+     "end": 8.537
+    },
+    {
+     "word": "honked",
+     "start": 8.544,
+     "end": 8.781
+    },
+    {
+     "word": "at",
+     "start": 8.787,
+     "end": 8.873
+    },
+    {
+     "word": "an",
+     "start": 8.879,
+     "end": 8.965
+    },
+    {
+     "word": "old",
+     "start": 8.971,
+     "end": 9.136
+    },
+    {
+     "word": "lady",
+     "start": 9.142,
+     "end": 9.36
+    },
+    {
+     "word": "on",
+     "start": 9.366,
+     "end": 9.445
+    },
+    {
+     "word": "the",
+     "start": 9.452,
+     "end": 9.485
+    },
+    {
+     "word": "highway.",
+     "start": 9.491,
+     "end": 9.794
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "The next day, a car horn went off in his face at his own wedding.",
+   "start": 9.974,
+   "end": 12.483,
+   "words": [
+    {
+     "word": "The",
+     "start": 10.014,
+     "end": 10.086
+    },
+    {
+     "word": "next",
+     "start": 10.093,
+     "end": 10.303
+    },
+    {
+     "word": "day,",
+     "start": 10.31,
+     "end": 10.475
+    },
+    {
+     "word": "a",
+     "start": 10.646,
+     "end": 10.685
+    },
+    {
+     "word": "car",
+     "start": 10.692,
+     "end": 10.869
+    },
+    {
+     "word": "horn",
+     "start": 10.876,
+     "end": 11.086
+    },
+    {
+     "word": "went",
+     "start": 11.093,
+     "end": 11.218
+    },
+    {
+     "word": "off",
+     "start": 11.225,
+     "end": 11.363
+    },
+    {
+     "word": "in",
+     "start": 11.369,
+     "end": 11.435
+    },
+    {
+     "word": "his",
+     "start": 11.442,
+     "end": 11.553
+    },
+    {
+     "word": "face",
+     "start": 11.56,
+     "end": 11.757
+    },
+    {
+     "word": "at",
+     "start": 11.764,
+     "end": 11.856
+    },
+    {
+     "word": "his",
+     "start": 11.863,
+     "end": 11.981
+    },
+    {
+     "word": "own",
+     "start": 11.988,
+     "end": 12.119
+    },
+    {
+     "word": "wedding.",
+     "start": 12.126,
+     "end": 12.382
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "But it works the other way, too.",
+   "start": 12.563,
+   "end": 13.815,
+   "words": [
+    {
+     "word": "But",
+     "start": 12.603,
+     "end": 12.702
+    },
+    {
+     "word": "it",
+     "start": 12.708,
+     "end": 12.774
+    },
+    {
+     "word": "works",
+     "start": 12.781,
+     "end": 12.985
+    },
+    {
+     "word": "the",
+     "start": 12.991,
+     "end": 13.064
+    },
+    {
+     "word": "other",
+     "start": 13.07,
+     "end": 13.228
+    },
+    {
+     "word": "way,",
+     "start": 13.235,
+     "end": 13.379
+    },
+    {
+     "word": "too.",
+     "start": 13.524,
+     "end": 13.715
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Make someone's day, and tomorrow, you feel exactly how happy they felt.",
+   "start": 13.895,
+   "end": 16.641,
+   "words": [
+    {
+     "word": "Make",
+     "start": 13.935,
+     "end": 14.086
+    },
+    {
+     "word": "someone's",
+     "start": 14.093,
+     "end": 14.376
+    },
+    {
+     "word": "day,",
+     "start": 14.382,
+     "end": 14.553
+    },
+    {
+     "word": "and",
+     "start": 14.711,
+     "end": 14.81
+    },
+    {
+     "word": "tomorrow,",
+     "start": 14.817,
+     "end": 15.113
+    },
+    {
+     "word": "you",
+     "start": 15.277,
+     "end": 15.343
+    },
+    {
+     "word": "feel",
+     "start": 15.349,
+     "end": 15.488
+    },
+    {
+     "word": "exactly",
+     "start": 15.494,
+     "end": 15.836
+    },
+    {
+     "word": "how",
+     "start": 15.843,
+     "end": 15.948
+    },
+    {
+     "word": "happy",
+     "start": 15.955,
+     "end": 16.178
+    },
+    {
+     "word": "they",
+     "start": 16.185,
+     "end": 16.277
+    },
+    {
+     "word": "felt.",
+     "start": 16.284,
+     "end": 16.54
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "So in this town, nobody would dare be mean, except Ryan.",
+   "start": 16.721,
+   "end": 19.118,
+   "words": [
+    {
+     "word": "So",
+     "start": 16.761,
+     "end": 16.925
+    },
+    {
+     "word": "in",
+     "start": 16.932,
+     "end": 17.031
+    },
+    {
+     "word": "this",
+     "start": 17.037,
+     "end": 17.156
+    },
+    {
+     "word": "town,",
+     "start": 17.162,
+     "end": 17.36
+    },
+    {
+     "word": "nobody",
+     "start": 17.485,
+     "end": 17.741
+    },
+    {
+     "word": "would",
+     "start": 17.748,
+     "end": 17.866
+    },
+    {
+     "word": "dare",
+     "start": 17.873,
+     "end": 18.037
+    },
+    {
+     "word": "be",
+     "start": 18.044,
+     "end": 18.116
+    },
+    {
+     "word": "mean,",
+     "start": 18.123,
+     "end": 18.32
+    },
+    {
+     "word": "except",
+     "start": 18.478,
+     "end": 18.728
+    },
+    {
+     "word": "Ryan.",
+     "start": 18.735,
+     "end": 19.018
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Because Ryan figured karma out. It's not about if it comes back, it's about when.",
+   "start": 19.198,
+   "end": 22.532,
+   "words": [
+    {
+     "word": "Because",
+     "start": 19.238,
+     "end": 19.481
+    },
+    {
+     "word": "Ryan",
+     "start": 19.488,
+     "end": 19.718
+    },
+    {
+     "word": "figured",
+     "start": 19.725,
+     "end": 19.962
+    },
+    {
+     "word": "karma",
+     "start": 19.968,
+     "end": 20.199
+    },
+    {
+     "word": "out.",
+     "start": 20.205,
+     "end": 20.402
+    },
+    {
+     "word": "It's",
+     "start": 20.833,
+     "end": 20.945
+    },
+    {
+     "word": "not",
+     "start": 20.951,
+     "end": 21.096
+    },
+    {
+     "word": "about",
+     "start": 21.102,
+     "end": 21.274
+    },
+    {
+     "word": "if",
+     "start": 21.28,
+     "end": 21.346
+    },
+    {
+     "word": "it",
+     "start": 21.352,
+     "end": 21.418
+    },
+    {
+     "word": "comes",
+     "start": 21.425,
+     "end": 21.596
+    },
+    {
+     "word": "back,",
+     "start": 21.602,
+     "end": 21.813
+    },
+    {
+     "word": "it's",
+     "start": 21.971,
+     "end": 22.05
+    },
+    {
+     "word": "about",
+     "start": 22.056,
+     "end": 22.234
+    },
+    {
+     "word": "when.",
+     "start": 22.241,
+     "end": 22.431
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Monday, nine:14 AM. He dunked a kid's head in the school fountain.",
+   "start": 22.612,
+   "end": 25.985,
+   "words": [
+    {
+     "word": "Monday,",
+     "start": 22.652,
+     "end": 22.961
+    },
+    {
+     "word": "nine:14",
+     "start": 23.106,
+     "end": 23.836
+    },
+    {
+     "word": "AM.",
+     "start": 23.843,
+     "end": 24.093
+    },
+    {
+     "word": "He",
+     "start": 24.523,
+     "end": 24.628
+    },
+    {
+     "word": "dunked",
+     "start": 24.635,
+     "end": 24.813
+    },
+    {
+     "word": "a",
+     "start": 24.819,
+     "end": 24.859
+    },
+    {
+     "word": "kid's",
+     "start": 24.865,
+     "end": 25.069
+    },
+    {
+     "word": "head",
+     "start": 25.076,
+     "end": 25.24
+    },
+    {
+     "word": "in",
+     "start": 25.247,
+     "end": 25.306
+    },
+    {
+     "word": "the",
+     "start": 25.313,
+     "end": 25.359
+    },
+    {
+     "word": "school",
+     "start": 25.365,
+     "end": 25.549
+    },
+    {
+     "word": "fountain.",
+     "start": 25.556,
+     "end": 25.885
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Tuesday, nine:14 AM. Ryan was already in the shower, goggles on. Splash.",
+   "start": 26.065,
+   "end": 30.636,
+   "words": [
+    {
+     "word": "Tuesday,",
+     "start": 26.105,
+     "end": 26.427
+    },
+    {
+     "word": "nine:14",
+     "start": 26.572,
+     "end": 27.309
+    },
+    {
+     "word": "AM.",
+     "start": 27.316,
+     "end": 27.566
+    },
+    {
+     "word": "Ryan",
+     "start": 27.996,
+     "end": 28.246
+    },
+    {
+     "word": "was",
+     "start": 28.252,
+     "end": 28.351
+    },
+    {
+     "word": "already",
+     "start": 28.358,
+     "end": 28.654
+    },
+    {
+     "word": "in",
+     "start": 28.66,
+     "end": 28.726
+    },
+    {
+     "word": "the",
+     "start": 28.733,
+     "end": 28.772
+    },
+    {
+     "word": "shower,",
+     "start": 28.779,
+     "end": 29.062
+    },
+    {
+     "word": "goggles",
+     "start": 29.219,
+     "end": 29.483
+    },
+    {
+     "word": "on.",
+     "start": 29.489,
+     "end": 29.68
+    },
+    {
+     "word": "Splash.",
+     "start": 30.134,
+     "end": 30.535
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Wednesday, two-thirty. He hit his teacher with a cream pie.",
+   "start": 30.716,
+   "end": 33.366,
+   "words": [
+    {
+     "word": "Wednesday,",
+     "start": 30.756,
+     "end": 31.118
+    },
+    {
+     "word": "two-thirty.",
+     "start": 31.243,
+     "end": 31.605
+    },
+    {
+     "word": "He",
+     "start": 32.035,
+     "end": 32.153
+    },
+    {
+     "word": "hit",
+     "start": 32.16,
+     "end": 32.278
+    },
+    {
+     "word": "his",
+     "start": 32.285,
+     "end": 32.41
+    },
+    {
+     "word": "teacher",
+     "start": 32.417,
+     "end": 32.686
+    },
+    {
+     "word": "with",
+     "start": 32.693,
+     "end": 32.785
+    },
+    {
+     "word": "a",
+     "start": 32.792,
+     "end": 32.831
+    },
+    {
+     "word": "cream",
+     "start": 32.838,
+     "end": 33.048
+    },
+    {
+     "word": "pie.",
+     "start": 33.055,
+     "end": 33.265
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Thursday, two-thirty. Dinner plate, right in front of his face. Splat.",
+   "start": 33.446,
+   "end": 37.069,
+   "words": [
+    {
+     "word": "Thursday,",
+     "start": 33.486,
+     "end": 33.828
+    },
+    {
+     "word": "two-thirty.",
+     "start": 33.953,
+     "end": 34.315
+    },
+    {
+     "word": "Dinner",
+     "start": 34.745,
+     "end": 34.929
+    },
+    {
+     "word": "plate,",
+     "start": 34.936,
+     "end": 35.153
+    },
+    {
+     "word": "right",
+     "start": 35.298,
+     "end": 35.436
+    },
+    {
+     "word": "in",
+     "start": 35.443,
+     "end": 35.541
+    },
+    {
+     "word": "front",
+     "start": 35.548,
+     "end": 35.706
+    },
+    {
+     "word": "of",
+     "start": 35.712,
+     "end": 35.778
+    },
+    {
+     "word": "his",
+     "start": 35.785,
+     "end": 35.897
+    },
+    {
+     "word": "face.",
+     "start": 35.903,
+     "end": 36.166
+    },
+    {
+     "word": "Splat.",
+     "start": 36.62,
+     "end": 36.969
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "\"Missed me.\"",
+   "start": 37.149,
+   "end": 37.658,
+   "words": [
+    {
+     "word": "\"Missed",
+     "start": 37.189,
+     "end": 37.4
+    },
+    {
+     "word": "me.\"",
+     "start": 37.406,
+     "end": 37.557
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "He had a karma calendar on his wall. Every prank, every alarm set.",
+   "start": 37.738,
+   "end": 40.776,
+   "words": [
+    {
+     "word": "He",
+     "start": 37.778,
+     "end": 37.877
+    },
+    {
+     "word": "had",
+     "start": 37.883,
+     "end": 38.008
+    },
+    {
+     "word": "a",
+     "start": 38.015,
+     "end": 38.054
+    },
+    {
+     "word": "karma",
+     "start": 38.061,
+     "end": 38.291
+    },
+    {
+     "word": "calendar",
+     "start": 38.298,
+     "end": 38.633
+    },
+    {
+     "word": "on",
+     "start": 38.64,
+     "end": 38.719
+    },
+    {
+     "word": "his",
+     "start": 38.725,
+     "end": 38.824
+    },
+    {
+     "word": "wall.",
+     "start": 38.831,
+     "end": 39.054
+    },
+    {
+     "word": "Every",
+     "start": 39.485,
+     "end": 39.675
+    },
+    {
+     "word": "prank,",
+     "start": 39.682,
+     "end": 39.925
+    },
+    {
+     "word": "every",
+     "start": 40.037,
+     "end": 40.215
+    },
+    {
+     "word": "alarm",
+     "start": 40.221,
+     "end": 40.452
+    },
+    {
+     "word": "set.",
+     "start": 40.458,
+     "end": 40.675
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "The only kid who ever beat karma, the Prank King.",
+   "start": 40.856,
+   "end": 42.799,
+   "words": [
+    {
+     "word": "The",
+     "start": 40.896,
+     "end": 40.982
+    },
+    {
+     "word": "only",
+     "start": 40.988,
+     "end": 41.179
+    },
+    {
+     "word": "kid",
+     "start": 41.185,
+     "end": 41.35
+    },
+    {
+     "word": "who",
+     "start": 41.357,
+     "end": 41.442
+    },
+    {
+     "word": "ever",
+     "start": 41.449,
+     "end": 41.626
+    },
+    {
+     "word": "beat",
+     "start": 41.633,
+     "end": 41.771
+    },
+    {
+     "word": "karma,",
+     "start": 41.778,
+     "end": 42.034
+    },
+    {
+     "word": "the",
+     "start": 42.199,
+     "end": 42.258
+    },
+    {
+     "word": "Prank",
+     "start": 42.264,
+     "end": 42.475
+    },
+    {
+     "word": "King.",
+     "start": 42.482,
+     "end": 42.699
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "And the Prank King had one big problem, his little sister, Lily, seven years old and everywhere.",
+   "start": 42.879,
+   "end": 46.763,
+   "words": [
+    {
+     "word": "And",
+     "start": 42.919,
+     "end": 43.018
+    },
+    {
+     "word": "the",
+     "start": 43.024,
+     "end": 43.083
+    },
+    {
+     "word": "Prank",
+     "start": 43.09,
+     "end": 43.314
+    },
+    {
+     "word": "King",
+     "start": 43.32,
+     "end": 43.498
+    },
+    {
+     "word": "had",
+     "start": 43.505,
+     "end": 43.649
+    },
+    {
+     "word": "one",
+     "start": 43.656,
+     "end": 43.827
+    },
+    {
+     "word": "big",
+     "start": 43.833,
+     "end": 43.985
+    },
+    {
+     "word": "problem,",
+     "start": 43.991,
+     "end": 44.307
+    },
+    {
+     "word": "his",
+     "start": 44.458,
+     "end": 44.57
+    },
+    {
+     "word": "little",
+     "start": 44.577,
+     "end": 44.741
+    },
+    {
+     "word": "sister,",
+     "start": 44.748,
+     "end": 45.031
+    },
+    {
+     "word": "Lily,",
+     "start": 45.169,
+     "end": 45.399
+    },
+    {
+     "word": "seven",
+     "start": 45.551,
+     "end": 45.768
+    },
+    {
+     "word": "years",
+     "start": 45.774,
+     "end": 45.972
+    },
+    {
+     "word": "old",
+     "start": 45.978,
+     "end": 46.162
+    },
+    {
+     "word": "and",
+     "start": 46.169,
+     "end": 46.301
+    },
+    {
+     "word": "everywhere.",
+     "start": 46.307,
+     "end": 46.662
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "She wore his hoodies down to her knees. She copied everything he said. She knocked on his door fifty times a day.",
+   "start": 46.843,
+   "end": 51.512,
+   "words": [
+    {
+     "word": "She",
+     "start": 46.883,
+     "end": 47.015
+    },
+    {
+     "word": "wore",
+     "start": 47.021,
+     "end": 47.205
+    },
+    {
+     "word": "his",
+     "start": 47.212,
+     "end": 47.311
+    },
+    {
+     "word": "hoodies",
+     "start": 47.317,
+     "end": 47.547
+    },
+    {
+     "word": "down",
+     "start": 47.554,
+     "end": 47.718
+    },
+    {
+     "word": "to",
+     "start": 47.725,
+     "end": 47.791
+    },
+    {
+     "word": "her",
+     "start": 47.797,
+     "end": 47.883
+    },
+    {
+     "word": "knees.",
+     "start": 47.89,
+     "end": 48.159
+    },
+    {
+     "word": "She",
+     "start": 48.59,
+     "end": 48.728
+    },
+    {
+     "word": "copied",
+     "start": 48.734,
+     "end": 48.991
+    },
+    {
+     "word": "everything",
+     "start": 48.997,
+     "end": 49.287
+    },
+    {
+     "word": "he",
+     "start": 49.293,
+     "end": 49.372
+    },
+    {
+     "word": "said.",
+     "start": 49.379,
+     "end": 49.583
+    },
+    {
+     "word": "She",
+     "start": 50.037,
+     "end": 50.162
+    },
+    {
+     "word": "knocked",
+     "start": 50.168,
+     "end": 50.386
+    },
+    {
+     "word": "on",
+     "start": 50.392,
+     "end": 50.471
+    },
+    {
+     "word": "his",
+     "start": 50.478,
+     "end": 50.583
+    },
+    {
+     "word": "door",
+     "start": 50.59,
+     "end": 50.747
+    },
+    {
+     "word": "fifty",
+     "start": 50.754,
+     "end": 50.965
+    },
+    {
+     "word": "times",
+     "start": 50.971,
+     "end": 51.168
+    },
+    {
+     "word": "a",
+     "start": 51.175,
+     "end": 51.215
+    },
+    {
+     "word": "day.",
+     "start": 51.221,
+     "end": 51.412
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "\"Ryan? Ryan? Ryan? Ryan?\"",
+   "start": 51.592,
+   "end": 54.103,
+   "words": [
+    {
+     "word": "\"Ryan?",
+     "start": 51.632,
+     "end": 51.895
+    },
+    {
+     "word": "Ryan?",
+     "start": 52.319,
+     "end": 52.582
+    },
+    {
+     "word": "Ryan?",
+     "start": 53.029,
+     "end": 53.292
+    },
+    {
+     "word": "Ryan?\"",
+     "start": 53.74,
+     "end": 54.003
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "\"What?\" \"Hi.\"",
+   "start": 54.183,
+   "end": 55.201,
+   "words": [
+    {
+     "word": "\"What?\"",
+     "start": 54.223,
+     "end": 54.46
+    },
+    {
+     "word": "\"Hi.\"",
+     "start": 54.883,
+     "end": 55.101
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "And every day at four PM, she wanted to play his video game.",
+   "start": 55.281,
+   "end": 57.691,
+   "words": [
+    {
+     "word": "And",
+     "start": 55.321,
+     "end": 55.453
+    },
+    {
+     "word": "every",
+     "start": 55.459,
+     "end": 55.643
+    },
+    {
+     "word": "day",
+     "start": 55.65,
+     "end": 55.801
+    },
+    {
+     "word": "at",
+     "start": 55.808,
+     "end": 55.906
+    },
+    {
+     "word": "four",
+     "start": 55.913,
+     "end": 56.084
+    },
+    {
+     "word": "PM,",
+     "start": 56.091,
+     "end": 56.347
+    },
+    {
+     "word": "she",
+     "start": 56.499,
+     "end": 56.591
+    },
+    {
+     "word": "wanted",
+     "start": 56.597,
+     "end": 56.795
+    },
+    {
+     "word": "to",
+     "start": 56.801,
+     "end": 56.854
+    },
+    {
+     "word": "play",
+     "start": 56.86,
+     "end": 57.018
+    },
+    {
+     "word": "his",
+     "start": 57.025,
+     "end": 57.143
+    },
+    {
+     "word": "video",
+     "start": 57.15,
+     "end": 57.36
+    },
+    {
+     "word": "game.",
+     "start": 57.367,
+     "end": 57.591
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "So Ryan handed her a controller. It wasn't plugged in.",
+   "start": 57.771,
+   "end": 60.289,
+   "words": [
+    {
+     "word": "So",
+     "start": 57.811,
+     "end": 57.989
+    },
+    {
+     "word": "Ryan",
+     "start": 57.995,
+     "end": 58.206
+    },
+    {
+     "word": "handed",
+     "start": 58.212,
+     "end": 58.456
+    },
+    {
+     "word": "her",
+     "start": 58.462,
+     "end": 58.594
+    },
+    {
+     "word": "a",
+     "start": 58.6,
+     "end": 58.633
+    },
+    {
+     "word": "controller.",
+     "start": 58.64,
+     "end": 59.041
+    },
+    {
+     "word": "It",
+     "start": 59.471,
+     "end": 59.557
+    },
+    {
+     "word": "wasn't",
+     "start": 59.564,
+     "end": 59.8
+    },
+    {
+     "word": "plugged",
+     "start": 59.807,
+     "end": 60.024
+    },
+    {
+     "word": "in.",
+     "start": 60.031,
+     "end": 60.189
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "\"I'm winning.\" She was not winning.",
+   "start": 60.369,
+   "end": 62.039,
+   "words": [
+    {
+     "word": "\"I'm",
+     "start": 60.409,
+     "end": 60.554
+    },
+    {
+     "word": "winning.\"",
+     "start": 60.56,
+     "end": 60.83
+    },
+    {
+     "word": "She",
+     "start": 61.248,
+     "end": 61.387
+    },
+    {
+     "word": "was",
+     "start": 61.393,
+     "end": 61.498
+    },
+    {
+     "word": "not",
+     "start": 61.505,
+     "end": 61.67
+    },
+    {
+     "word": "winning.",
+     "start": 61.676,
+     "end": 61.939
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "text": "But here's the weird part. Every day at four PM, Ryan got this random warm feeling.",
+   "start": 62.119,
+   "end": 65.867,
+   "words": [
+    {
+     "word": "But",
+     "start": 62.159,
+     "end": 62.264
+    },
+    {
+     "word": "here's",
+     "start": 62.271,
+     "end": 62.481
+    },
+    {
+     "word": "the",
+     "start": 62.488,
+     "end": 62.56
+    },
+    {
+     "word": "weird",
+     "start": 62.567,
+     "end": 62.777
+    },
+    {
+     "word": "part.",
+     "start": 62.784,
+     "end": 63.021
+    },
+    {
+     "word": "Every",
+     "start": 63.451,
+     "end": 63.655
+    },
+    {
+     "word": "day",
+     "start": 63.662,
+     "end": 63.813
+    },
+    {
+     "word": "at",
+     "start": 63.82,
+     "end": 63.925
+    },
+    {
+     "word": "four",
+     "start": 63.931,
+     "end": 64.109
+    },
+    {
+     "word": "PM,",
+     "start": 64.116,
+     "end": 64.372
+    },
+    {
+     "word": "Ryan",
+     "start": 64.53,
+     "end": 64.714
+    },
+    {
+     "word": "got",
+     "start": 64.721,
+     "end": 64.866
+    },
+    {
+     "word": "this",
+     "start": 64.872,
+     "end": 64.991
+    },
+    {
+     "word": "random",
+     "start": 64.997,
+     "end": 65.267
+    },
+    {
+     "word": "warm",
+     "start": 65.273,
+     "end": 65.458
+    },
+    {
+     "word": "feeling.",
+     "start": 65.464,
+     "end": 65.767
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "text": "He had no idea why. He'd never made anyone happy in his life. He figured it was snack time.",
+   "start": 65.947,
+   "end": 70.274,
+   "words": [
+    {
+     "word": "He",
+     "start": 65.987,
+     "end": 66.099
+    },
+    {
+     "word": "had",
+     "start": 66.105,
+     "end": 66.25
+    },
+    {
+     "word": "no",
+     "start": 66.257,
+     "end": 66.408
+    },
+    {
+     "word": "idea",
+     "start": 66.415,
+     "end": 66.665
+    },
+    {
+     "word": "why.",
+     "start": 66.671,
+     "end": 66.869
+    },
+    {
+     "word": "He'd",
+     "start": 67.299,
+     "end": 67.444
+    },
+    {
+     "word": "never",
+     "start": 67.45,
+     "end": 67.654
+    },
+    {
+     "word": "made",
+     "start": 67.661,
+     "end": 67.799
+    },
+    {
+     "word": "anyone",
+     "start": 67.805,
+     "end": 68.029
+    },
+    {
+     "word": "happy",
+     "start": 68.036,
+     "end": 68.279
+    },
+    {
+     "word": "in",
+     "start": 68.286,
+     "end": 68.351
+    },
+    {
+     "word": "his",
+     "start": 68.358,
+     "end": 68.463
+    },
+    {
+     "word": "life.",
+     "start": 68.47,
+     "end": 68.7
+    },
+    {
+     "word": "He",
+     "start": 69.154,
+     "end": 69.259
+    },
+    {
+     "word": "figured",
+     "start": 69.266,
+     "end": 69.516
+    },
+    {
+     "word": "it",
+     "start": 69.523,
+     "end": 69.595
+    },
+    {
+     "word": "was",
+     "start": 69.601,
+     "end": 69.694
+    },
+    {
+     "word": "snack",
+     "start": 69.7,
+     "end": 69.93
+    },
+    {
+     "word": "time.",
+     "start": 69.937,
+     "end": 70.174
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "text": "Then on Friday, Ryan's cool friends came over.",
+   "start": 70.354,
+   "end": 72.277,
+   "words": [
+    {
+     "word": "Then",
+     "start": 70.394,
+     "end": 70.545
+    },
+    {
+     "word": "on",
+     "start": 70.552,
+     "end": 70.651
+    },
+    {
+     "word": "Friday,",
+     "start": 70.657,
+     "end": 70.947
+    },
+    {
+     "word": "Ryan's",
+     "start": 71.098,
+     "end": 71.341
+    },
+    {
+     "word": "cool",
+     "start": 71.348,
+     "end": 71.526
+    },
+    {
+     "word": "friends",
+     "start": 71.532,
+     "end": 71.782
+    },
+    {
+     "word": "came",
+     "start": 71.789,
+     "end": 71.933
+    },
+    {
+     "word": "over.",
+     "start": 71.94,
+     "end": 72.177
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "text": "At four PM, there was a knock. \"Ryan? Ryan? Ryan?\"",
+   "start": 72.357,
+   "end": 75.829,
+   "words": [
+    {
+     "word": "At",
+     "start": 72.397,
+     "end": 72.496
+    },
+    {
+     "word": "four",
+     "start": 72.502,
+     "end": 72.686
+    },
+    {
+     "word": "PM,",
+     "start": 72.693,
+     "end": 72.969
+    },
+    {
+     "word": "there",
+     "start": 73.127,
+     "end": 73.226
+    },
+    {
+     "word": "was",
+     "start": 73.233,
+     "end": 73.325
+    },
+    {
+     "word": "a",
+     "start": 73.331,
+     "end": 73.358
+    },
+    {
+     "word": "knock.",
+     "start": 73.364,
+     "end": 73.614
+    },
+    {
+     "word": "\"Ryan?",
+     "start": 74.044,
+     "end": 74.308
+    },
+    {
+     "word": "Ryan?",
+     "start": 74.755,
+     "end": 75.018
+    },
+    {
+     "word": "Ryan?\"",
+     "start": 75.465,
+     "end": 75.729
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "text": "Lily, in his hoodie, hiding something behind her back.",
+   "start": 75.909,
+   "end": 78.082,
+   "words": [
+    {
+     "word": "Lily,",
+     "start": 75.949,
+     "end": 76.225
+    },
+    {
+     "word": "in",
+     "start": 76.37,
+     "end": 76.456
+    },
+    {
+     "word": "his",
+     "start": 76.462,
+     "end": 76.574
+    },
+    {
+     "word": "hoodie,",
+     "start": 76.581,
+     "end": 76.804
+    },
+    {
+     "word": "hiding",
+     "start": 76.962,
+     "end": 77.173
+    },
+    {
+     "word": "something",
+     "start": 77.179,
+     "end": 77.416
+    },
+    {
+     "word": "behind",
+     "start": 77.423,
+     "end": 77.653
+    },
+    {
+     "word": "her",
+     "start": 77.66,
+     "end": 77.745
+    },
+    {
+     "word": "back.",
+     "start": 77.752,
+     "end": 77.982
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "text": "His friends burst out laughing. \"Wait, is that your mini-me?\"",
+   "start": 78.162,
+   "end": 80.759,
+   "words": [
+    {
+     "word": "His",
+     "start": 78.202,
+     "end": 78.34
+    },
+    {
+     "word": "friends",
+     "start": 78.347,
+     "end": 78.577
+    },
+    {
+     "word": "burst",
+     "start": 78.584,
+     "end": 78.801
+    },
+    {
+     "word": "out",
+     "start": 78.807,
+     "end": 78.932
+    },
+    {
+     "word": "laughing.",
+     "start": 78.939,
+     "end": 79.255
+    },
+    {
+     "word": "\"Wait,",
+     "start": 79.685,
+     "end": 79.895
+    },
+    {
+     "word": "is",
+     "start": 80.047,
+     "end": 80.132
+    },
+    {
+     "word": "that",
+     "start": 80.139,
+     "end": 80.264
+    },
+    {
+     "word": "your",
+     "start": 80.27,
+     "end": 80.363
+    },
+    {
+     "word": "mini-me?\"",
+     "start": 80.369,
+     "end": 80.659
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "text": "Ryan's face went red. \"Lily, get out.\"",
+   "start": 80.839,
+   "end": 82.995,
+   "words": [
+    {
+     "word": "Ryan's",
+     "start": 80.879,
+     "end": 81.175
+    },
+    {
+     "word": "face",
+     "start": 81.182,
+     "end": 81.392
+    },
+    {
+     "word": "went",
+     "start": 81.399,
+     "end": 81.557
+    },
+    {
+     "word": "red.",
+     "start": 81.563,
+     "end": 81.761
+    },
+    {
+     "word": "\"Lily,",
+     "start": 82.191,
+     "end": 82.461
+    },
+    {
+     "word": "get",
+     "start": 82.592,
+     "end": 82.697
+    },
+    {
+     "word": "out.\"",
+     "start": 82.704,
+     "end": 82.895
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "text": "\"But I got you-\"",
+   "start": 83.075,
+   "end": 83.623,
+   "words": [
+    {
+     "word": "\"But",
+     "start": 83.115,
+     "end": 83.22
+    },
+    {
+     "word": "I",
+     "start": 83.227,
+     "end": 83.293
+    },
+    {
+     "word": "got",
+     "start": 83.299,
+     "end": 83.444
+    },
+    {
+     "word": "you-\"",
+     "start": 83.451,
+     "end": 83.523
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "text": "\"Nobody wants you here. I wish I didn't even have a sister.\"",
+   "start": 83.703,
+   "end": 86.214,
+   "words": [
+    {
+     "word": "\"Nobody",
+     "start": 83.743,
+     "end": 84.026
+    },
+    {
+     "word": "wants",
+     "start": 84.032,
+     "end": 84.23
+    },
+    {
+     "word": "you",
+     "start": 84.236,
+     "end": 84.315
+    },
+    {
+     "word": "here.",
+     "start": 84.322,
+     "end": 84.539
+    },
+    {
+     "word": "I",
+     "start": 84.969,
+     "end": 85.055
+    },
+    {
+     "word": "wish",
+     "start": 85.061,
+     "end": 85.232
+    },
+    {
+     "word": "I",
+     "start": 85.239,
+     "end": 85.279
+    },
+    {
+     "word": "didn't",
+     "start": 85.285,
+     "end": 85.463
+    },
+    {
+     "word": "even",
+     "start": 85.469,
+     "end": 85.607
+    },
+    {
+     "word": "have",
+     "start": 85.614,
+     "end": 85.732
+    },
+    {
+     "word": "a",
+     "start": 85.739,
+     "end": 85.779
+    },
+    {
+     "word": "sister.\"",
+     "start": 85.785,
+     "end": 86.114
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "text": "He shut the door. And from the other side, a tiny voice. \"Okay.\"",
+   "start": 86.294,
+   "end": 89.582,
+   "words": [
+    {
+     "word": "He",
+     "start": 86.334,
+     "end": 86.439
+    },
+    {
+     "word": "shut",
+     "start": 86.446,
+     "end": 86.63
+    },
+    {
+     "word": "the",
+     "start": 86.637,
+     "end": 86.702
+    },
+    {
+     "word": "door.",
+     "start": 86.709,
+     "end": 86.926
+    },
+    {
+     "word": "And",
+     "start": 87.356,
+     "end": 87.475
+    },
+    {
+     "word": "from",
+     "start": 87.481,
+     "end": 87.613
+    },
+    {
+     "word": "the",
+     "start": 87.62,
+     "end": 87.679
+    },
+    {
+     "word": "other",
+     "start": 87.685,
+     "end": 87.837
+    },
+    {
+     "word": "side,",
+     "start": 87.843,
+     "end": 88.06
+    },
+    {
+     "word": "a",
+     "start": 88.205,
+     "end": 88.245
+    },
+    {
+     "word": "tiny",
+     "start": 88.251,
+     "end": 88.468
+    },
+    {
+     "word": "voice.",
+     "start": 88.475,
+     "end": 88.758
+    },
+    {
+     "word": "\"Okay.\"",
+     "start": 89.212,
+     "end": 89.481
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "text": "Saturday, four PM. Ryan waited for the warm feeling. It didn't come.",
+   "start": 89.662,
+   "end": 93.311,
+   "words": [
+    {
+     "word": "Saturday,",
+     "start": 89.702,
+     "end": 90.07
+    },
+    {
+     "word": "four",
+     "start": 90.195,
+     "end": 90.353
+    },
+    {
+     "word": "PM.",
+     "start": 90.36,
+     "end": 90.636
+    },
+    {
+     "word": "Ryan",
+     "start": 91.066,
+     "end": 91.323
+    },
+    {
+     "word": "waited",
+     "start": 91.33,
+     "end": 91.547
+    },
+    {
+     "word": "for",
+     "start": 91.553,
+     "end": 91.645
+    },
+    {
+     "word": "the",
+     "start": 91.652,
+     "end": 91.711
+    },
+    {
+     "word": "warm",
+     "start": 91.718,
+     "end": 91.915
+    },
+    {
+     "word": "feeling.",
+     "start": 91.922,
+     "end": 92.224
+    },
+    {
+     "word": "It",
+     "start": 92.678,
+     "end": 92.784
+    },
+    {
+     "word": "didn't",
+     "start": 92.79,
+     "end": 92.981
+    },
+    {
+     "word": "come.",
+     "start": 92.988,
+     "end": 93.211
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "text": "Something else did. He felt like he was standing outside a closed door, laughing on the other side, feeling smaller than he'd ever felt in his life.",
+   "start": 93.391,
+   "end": 98.863,
+   "words": [
+    {
+     "word": "Something",
+     "start": 93.431,
+     "end": 93.727
+    },
+    {
+     "word": "else",
+     "start": 93.734,
+     "end": 93.892
+    },
+    {
+     "word": "did.",
+     "start": 93.898,
+     "end": 94.089
+    },
+    {
+     "word": "He",
+     "start": 94.519,
+     "end": 94.631
+    },
+    {
+     "word": "felt",
+     "start": 94.638,
+     "end": 94.809
+    },
+    {
+     "word": "like",
+     "start": 94.815,
+     "end": 94.947
+    },
+    {
+     "word": "he",
+     "start": 94.953,
+     "end": 95.026
+    },
+    {
+     "word": "was",
+     "start": 95.032,
+     "end": 95.124
+    },
+    {
+     "word": "standing",
+     "start": 95.131,
+     "end": 95.407
+    },
+    {
+     "word": "outside",
+     "start": 95.414,
+     "end": 95.684
+    },
+    {
+     "word": "a",
+     "start": 95.69,
+     "end": 95.73
+    },
+    {
+     "word": "closed",
+     "start": 95.736,
+     "end": 95.999
+    },
+    {
+     "word": "door,",
+     "start": 96.006,
+     "end": 96.19
+    },
+    {
+     "word": "laughing",
+     "start": 96.328,
+     "end": 96.572
+    },
+    {
+     "word": "on",
+     "start": 96.578,
+     "end": 96.644
+    },
+    {
+     "word": "the",
+     "start": 96.651,
+     "end": 96.697
+    },
+    {
+     "word": "other",
+     "start": 96.703,
+     "end": 96.855
+    },
+    {
+     "word": "side,",
+     "start": 96.861,
+     "end": 97.072
+    },
+    {
+     "word": "feeling",
+     "start": 97.23,
+     "end": 97.453
+    },
+    {
+     "word": "smaller",
+     "start": 97.46,
+     "end": 97.756
+    },
+    {
+     "word": "than",
+     "start": 97.763,
+     "end": 97.855
+    },
+    {
+     "word": "he'd",
+     "start": 97.861,
+     "end": 97.986
+    },
+    {
+     "word": "ever",
+     "start": 97.993,
+     "end": 98.151
+    },
+    {
+     "word": "felt",
+     "start": 98.157,
+     "end": 98.348
+    },
+    {
+     "word": "in",
+     "start": 98.355,
+     "end": 98.42
+    },
+    {
+     "word": "his",
+     "start": 98.427,
+     "end": 98.526
+    },
+    {
+     "word": "life.",
+     "start": 98.532,
+     "end": 98.763
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "text": "That wasn't his feeling. It was Lily's.",
+   "start": 98.943,
+   "end": 100.862,
+   "words": [
+    {
+     "word": "That",
+     "start": 98.983,
+     "end": 99.141
+    },
+    {
+     "word": "wasn't",
+     "start": 99.147,
+     "end": 99.338
+    },
+    {
+     "word": "his",
+     "start": 99.345,
+     "end": 99.457
+    },
+    {
+     "word": "feeling.",
+     "start": 99.463,
+     "end": 99.753
+    },
+    {
+     "word": "It",
+     "start": 100.183,
+     "end": 100.275
+    },
+    {
+     "word": "was",
+     "start": 100.282,
+     "end": 100.407
+    },
+    {
+     "word": "Lily's.",
+     "start": 100.413,
+     "end": 100.762
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "text": "Goggles for splashes, plates for pies, but nothing for words.",
+   "start": 100.942,
+   "end": 103.576,
+   "words": [
+    {
+     "word": "Goggles",
+     "start": 100.982,
+     "end": 101.271
+    },
+    {
+     "word": "for",
+     "start": 101.278,
+     "end": 101.377
+    },
+    {
+     "word": "splashes,",
+     "start": 101.383,
+     "end": 101.785
+    },
+    {
+     "word": "plates",
+     "start": 101.936,
+     "end": 102.16
+    },
+    {
+     "word": "for",
+     "start": 102.166,
+     "end": 102.258
+    },
+    {
+     "word": "pies,",
+     "start": 102.265,
+     "end": 102.521
+    },
+    {
+     "word": "but",
+     "start": 102.686,
+     "end": 102.791
+    },
+    {
+     "word": "nothing",
+     "start": 102.798,
+     "end": 103.054
+    },
+    {
+     "word": "for",
+     "start": 103.061,
+     "end": 103.166
+    },
+    {
+     "word": "words.",
+     "start": 103.173,
+     "end": 103.475
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "text": "Because words come back as a feeling, and you can't dodge a feeling.",
+   "start": 103.656,
+   "end": 106.053,
+   "words": [
+    {
+     "word": "Because",
+     "start": 103.696,
+     "end": 103.92
+    },
+    {
+     "word": "words",
+     "start": 103.926,
+     "end": 104.163
+    },
+    {
+     "word": "come",
+     "start": 104.17,
+     "end": 104.321
+    },
+    {
+     "word": "back",
+     "start": 104.328,
+     "end": 104.492
+    },
+    {
+     "word": "as",
+     "start": 104.499,
+     "end": 104.564
+    },
+    {
+     "word": "a",
+     "start": 104.571,
+     "end": 104.61
+    },
+    {
+     "word": "feeling,",
+     "start": 104.617,
+     "end": 104.893
+    },
+    {
+     "word": "and",
+     "start": 105.058,
+     "end": 105.124
+    },
+    {
+     "word": "you",
+     "start": 105.13,
+     "end": 105.203
+    },
+    {
+     "word": "can't",
+     "start": 105.209,
+     "end": 105.407
+    },
+    {
+     "word": "dodge",
+     "start": 105.413,
+     "end": 105.597
+    },
+    {
+     "word": "a",
+     "start": 105.604,
+     "end": 105.643
+    },
+    {
+     "word": "feeling.",
+     "start": 105.65,
+     "end": 105.953
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "text": "Ryan ran to her room. Her door was closed. It was never closed.",
+   "start": 106.133,
+   "end": 109.592,
+   "words": [
+    {
+     "word": "Ryan",
+     "start": 106.173,
+     "end": 106.436
+    },
+    {
+     "word": "ran",
+     "start": 106.443,
+     "end": 106.614
+    },
+    {
+     "word": "to",
+     "start": 106.62,
+     "end": 106.699
+    },
+    {
+     "word": "her",
+     "start": 106.706,
+     "end": 106.844
+    },
+    {
+     "word": "room.",
+     "start": 106.851,
+     "end": 107.061
+    },
+    {
+     "word": "Her",
+     "start": 107.491,
+     "end": 107.61
+    },
+    {
+     "word": "door",
+     "start": 107.616,
+     "end": 107.814
+    },
+    {
+     "word": "was",
+     "start": 107.82,
+     "end": 107.939
+    },
+    {
+     "word": "closed.",
+     "start": 107.945,
+     "end": 108.281
+    },
+    {
+     "word": "It",
+     "start": 108.735,
+     "end": 108.82
+    },
+    {
+     "word": "was",
+     "start": 108.827,
+     "end": 108.926
+    },
+    {
+     "word": "never",
+     "start": 108.932,
+     "end": 109.149
+    },
+    {
+     "word": "closed.",
+     "start": 109.156,
+     "end": 109.491
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "text": "\"Lily? Lily? Lily?\" No answer.",
+   "start": 109.672,
+   "end": 112.433,
+   "words": [
+    {
+     "word": "\"Lily?",
+     "start": 109.712,
+     "end": 109.982
+    },
+    {
+     "word": "Lily?",
+     "start": 110.405,
+     "end": 110.675
+    },
+    {
+     "word": "Lily?\"",
+     "start": 111.123,
+     "end": 111.392
+    },
+    {
+     "word": "No",
+     "start": 111.84,
+     "end": 112.011
+    },
+    {
+     "word": "answer.",
+     "start": 112.017,
+     "end": 112.333
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "text": "Then he saw it, in the trash can by his door, a brand-new controller with a sticky note in crayon,",
+   "start": 112.513,
+   "end": 116.186,
+   "words": [
+    {
+     "word": "Then",
+     "start": 112.553,
+     "end": 112.717
+    },
+    {
+     "word": "he",
+     "start": 112.724,
+     "end": 112.823
+    },
+    {
+     "word": "saw",
+     "start": 112.829,
+     "end": 113
+    },
+    {
+     "word": "it,",
+     "start": 113.007,
+     "end": 113.099
+    },
+    {
+     "word": "in",
+     "start": 113.27,
+     "end": 113.349
+    },
+    {
+     "word": "the",
+     "start": 113.356,
+     "end": 113.402
+    },
+    {
+     "word": "trash",
+     "start": 113.408,
+     "end": 113.665
+    },
+    {
+     "word": "can",
+     "start": 113.671,
+     "end": 113.79
+    },
+    {
+     "word": "by",
+     "start": 113.796,
+     "end": 113.895
+    },
+    {
+     "word": "his",
+     "start": 113.902,
+     "end": 114.02
+    },
+    {
+     "word": "door,",
+     "start": 114.027,
+     "end": 114.217
+    },
+    {
+     "word": "a",
+     "start": 114.369,
+     "end": 114.402
+    },
+    {
+     "word": "brand-new",
+     "start": 114.408,
+     "end": 114.731
+    },
+    {
+     "word": "controller",
+     "start": 114.737,
+     "end": 115.099
+    },
+    {
+     "word": "with",
+     "start": 115.106,
+     "end": 115.198
+    },
+    {
+     "word": "a",
+     "start": 115.204,
+     "end": 115.237
+    },
+    {
+     "word": "sticky",
+     "start": 115.244,
+     "end": 115.474
+    },
+    {
+     "word": "note",
+     "start": 115.481,
+     "end": 115.658
+    },
+    {
+     "word": "in",
+     "start": 115.665,
+     "end": 115.764
+    },
+    {
+     "word": "crayon,",
+     "start": 115.77,
+     "end": 116.086
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "text": "\"For Ryan. I know the other one isn't plugged in. I don't care. I just like-\"",
+   "start": 116.266,
+   "end": 120.33,
+   "words": [
+    {
+     "word": "\"For",
+     "start": 116.306,
+     "end": 116.49
+    },
+    {
+     "word": "Ryan.",
+     "start": 116.497,
+     "end": 116.767
+    },
+    {
+     "word": "I",
+     "start": 117.197,
+     "end": 117.269
+    },
+    {
+     "word": "know",
+     "start": 117.276,
+     "end": 117.44
+    },
+    {
+     "word": "the",
+     "start": 117.447,
+     "end": 117.526
+    },
+    {
+     "word": "other",
+     "start": 117.532,
+     "end": 117.69
+    },
+    {
+     "word": "one",
+     "start": 117.697,
+     "end": 117.835
+    },
+    {
+     "word": "isn't",
+     "start": 117.842,
+     "end": 118.026
+    },
+    {
+     "word": "plugged",
+     "start": 118.032,
+     "end": 118.236
+    },
+    {
+     "word": "in.",
+     "start": 118.243,
+     "end": 118.401
+    },
+    {
+     "word": "I",
+     "start": 118.855,
+     "end": 118.927
+    },
+    {
+     "word": "don't",
+     "start": 118.934,
+     "end": 119.111
+    },
+    {
+     "word": "care.",
+     "start": 119.118,
+     "end": 119.348
+    },
+    {
+     "word": "I",
+     "start": 119.802,
+     "end": 119.888
+    },
+    {
+     "word": "just",
+     "start": 119.894,
+     "end": 120.085
+    },
+    {
+     "word": "like-\"",
+     "start": 120.092,
+     "end": 120.23
+    }
+   ]
+  }
+ ]
+}
