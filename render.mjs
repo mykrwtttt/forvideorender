@@ -361,6 +361,10 @@ if (cmd === 'preview') {
         const cuts = [0, ...TL.slice(1).map((l) => Math.round(l.start * FPS)).filter((n) => n > 0 && n < N), N]; const a = []; for (let k = 0; k < cuts.length - 1; k++) if (cuts[k + 1] > cuts[k]) a.push([cuts[k], cuts[k + 1]]); return a })()
       const lineAligned = !!(PLANJ && TL && TL.length >= 2)
       if (ONLY) for (const [i, [n0, n1]] of PIECES.entries()) { if (!(n1 / FPS < ONLY[0] || n0 / FPS > ONLY[1])) for (const f of fs.readdirSync(segDir)) if (f.startsWith(`piece-${String(i).padStart(4, '0')}-`)) fs.rmSync(path.join(segDir, f), { force: true }) }
+      // --only also limits what is DRAWN (v3.8.1): without this the whole video was drawn on every machine and a chunked
+      // render on several computers saved no time at all, each one drawing all of it.
+      const DRAWPIECES = ONLY ? [...PIECES.entries()].filter(([, [n0, n1]]) => !(n1 / FPS < ONLY[0] || n0 / FPS > ONLY[1])) : [...PIECES.entries()]
+      if (ONLY) console.log(`--only ${ONLY[0]}-${ONLY[1]} s: drawing ${DRAWPIECES.length} of ${PIECES.length} pieces`)
       const t0 = Date.now(); let drawn = 0, kept = 0, lastTick = 0
       // several pages draw different 10-second pieces at the same time (every frame depends only on its time, so the
       // pieces don't need each other): the way browser video renderers use all the cores. --workers N sets how many;
@@ -368,7 +372,7 @@ if (cmd === 'preview') {
       const os = await import('node:os'), WK = opt('--workers') ? Math.max(1, Math.min(4, Number(opt('--workers')) || 1)) : 1   /* off by default for now: two pages drew black frames on an M1 (being fixed); --workers 2 to try it */
       if (WK > 1) {
         const todo = [], pieceEv = []
-        for (const [i, [n0, n1]] of PIECES.entries()) { const seg = pieceFile(i, n0, n1), evf = seg.replace(/\.mp4$/, '.json'); segs.push(seg)
+        for (const [i, [n0, n1]] of DRAWPIECES) { const seg = pieceFile(i, n0, n1), evf = seg.replace(/\.mp4$/, '.json'); segs.push(seg)
           if (fs.existsSync(seg) && fs.existsSync(evf)) { pieceEv[i] = JSON.parse(fs.readFileSync(evf, 'utf8').replace(/^\uFEFF/, '')); kept += n1 - n0 } else todo.push({ i, n0, n1, seg, evf }) }
         const fix = await page.evaluate(() => { try { return JSON.stringify({ M: window.FK_FIXMAX ?? null, K: window.FK_FRAMEKEY ?? null, S: window.FK_SHOTS ?? null, A: window.FK_SHOTAT ?? null, W: window.FK_SHOTWHO ?? null, O: window.FK_LENSOUT ?? null, B: window.FK_BGOUT ?? null, C: window.FK_CAMCACHE ?? null }) } catch { return null } })
         const pages = [page]; if (fix) for (let w = 1; w < Math.min(WK, todo.length); w++) { const p2 = await openPage(); await p2.evaluate((x) => { const o = JSON.parse(x); if (o.M) window.FK_FIXMAX = o.M; if (o.K) window.FK_FRAMEKEY = o.K; if (o.S) window.FK_SHOTS = o.S; if (o.A) window.FK_SHOTAT = o.A; if (o.W) window.FK_SHOTWHO = o.W; if (o.O) window.FK_LENSOUT = o.O; if (o.B) window.FK_BGOUT = o.B; if (o.C) window.FK_CAMCACHE = o.C }, fix); pages.push(p2) }
@@ -388,7 +392,7 @@ if (cmd === 'preview') {
         for (const p2 of pages.slice(1)) await p2.close().catch(() => {})
         for (const ev of pieceEv) if (ev) events.push(...ev)
       }
-      for (const [i, [n0, n1]] of PIECES.entries()) { if (WK !== 1 || code !== 0) break
+      for (const [i, [n0, n1]] of DRAWPIECES) { if (WK !== 1 || code !== 0) break
         const seg = pieceFile(i, n0, n1), evf = seg.replace(/\.mp4$/, '.json'); segs.push(seg)
         if (fs.existsSync(seg) && fs.existsSync(evf)) { events.push(...JSON.parse(fs.readFileSync(evf, 'utf8').replace(/^\uFEFF/, ''))); kept += n1 - n0; continue }
         if (kept && !drawn) console.log(`\rcarrying on from ${(n0 / FPS).toFixed(0)}s (the earlier part is already drawn)        `)
