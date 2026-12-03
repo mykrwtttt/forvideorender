@@ -185,7 +185,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan gestures at the camera, explaining the rule"
         },
         {
           "on": "hours",
@@ -211,7 +211,7 @@
             "ryan",
             "toby"
           ],
-          "does": "ryan points at toby and then at the fountain",
+          "does": "ryan grabs toby by the shoulder and shoves him toward the fountain",
           "face": {
             "ryan": "smirk",
             "toby": "worried"
@@ -224,7 +224,7 @@
             "toby",
             "ryan"
           ],
-          "does": "Toby recoils, shocked"
+          "does": "toby stumbles and splashes into the fountain, water spraying up"
         },
         {
           "on": "wet",
@@ -232,7 +232,7 @@
           "who": [
             "toby"
           ],
-          "does": "toby stands soaked with his hair dripping",
+          "does": "toby stands in the fountain, soaked through, hair dripping, gasping",
           "face": "shock"
         }
       ]
@@ -348,7 +348,7 @@
           "who": [
             "hughes"
           ],
-          "does": "Hughes points, sure of it"
+          "does": "hughes gestures warmly at the guests"
         },
         {
           "on": "happy",
@@ -408,7 +408,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan taps his temple, explaining his trick"
         },
         {
           "on": "when",
@@ -455,7 +455,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan steps back, grinning, watching toby get soaked"
         }
       ]
     },
@@ -480,7 +480,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan stands in the shower, goggles on, grinning"
         },
         {
           "on": "goggles",
@@ -488,7 +488,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan adjusts his goggles, waiting for the splash"
         },
         {
           "on": "splash",
@@ -552,7 +552,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan flinches as the plate flies toward his face"
         },
         {
           "on": "splat",
@@ -603,7 +603,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan points at the calendar on his wall"
         },
         {
           "on": "alarm",
@@ -637,7 +637,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan crosses his arms, proud of his record"
         }
       ]
     },
@@ -666,7 +666,7 @@
           "who": [
             "lily"
           ],
-          "does": "Lily recoils, shocked"
+          "does": "lily pops up beside ryan and waves"
         },
         {
           "on": "little",
@@ -674,7 +674,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan glances sideways, annoyed at lily"
         },
         {
           "on": "everywhere",
@@ -709,7 +709,7 @@
             "ryan",
             "lily"
           ],
-          "does": "Ryan recoils, shocked"
+          "does": "ryan tugs at his hoodie, annoyed"
         },
         {
           "on": "copied",
@@ -795,11 +795,12 @@
         },
         {
           "on": "video",
-          "frame": "medium",
+          "frame": "wide",
           "who": [
-            "lily"
+            "lily",
+            "ryan"
           ],
-          "does": "lily jumps up and down clutching the controller, eyes on the screen",
+          "does": "lily and ryan sit side by side on the couch, both holding controllers, eyes on the screen, smiling",
           "face": "happy"
         }
       ]
@@ -881,7 +882,7 @@
           "who": [
             "ryan"
           ],
-          "does": "ryan grabs the arm of the sofa and sits down"
+          "does": "ryan glances toward the hallway where lily usually appears"
         },
         {
           "on": "warm",
@@ -915,7 +916,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan scratches his head, confused, glancing at the door"
         },
         {
           "on": "anyone",
@@ -923,7 +924,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan looks down, remembering lily's smile"
         },
         {
           "on": "snack",
@@ -964,7 +965,7 @@
             "friend2",
             "friend"
           ],
-          "does": "Friend2 recoils, shocked"
+          "does": "friend2 looks around the room, impressed by ryan's place"
         }
       ]
     },
@@ -994,7 +995,7 @@
             "friend",
             "ryan"
           ],
-          "does": "Friend recoils, shocked"
+          "does": "friend flinches as lily knocks"
         },
         {
           "on": "ryan",
@@ -1055,7 +1056,7 @@
             "friend2",
             "friend"
           ],
-          "does": "Friend2 recoils, shocked"
+          "does": "friend2 doubles over laughing while lily stands frozen, holding her controller"
         }
       ]
     },
@@ -1113,7 +1114,7 @@
           "who": [
             "ryan"
           ],
-          "does": "ryan yells with his fists clenched",
+          "does": "ryan yells with his fists clenched, face red",
           "face": "mad"
         },
         {
@@ -1122,7 +1123,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan clenches his fists, regretting every word"
         }
       ]
     },
@@ -1147,7 +1148,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan leans against the door, listening"
         },
         {
           "on": "okay",
@@ -1181,7 +1182,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan checks his watch again, glancing at the door"
         },
         {
           "on": "come",
@@ -1215,7 +1216,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan laughs"
+          "does": "ryan laughs nervously"
         },
         {
           "on": "outside",
@@ -1223,7 +1224,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan laughs"
+          "does": "ryan forces a laugh, then stops"
         },
         {
           "on": "laughing",
@@ -1231,7 +1232,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan laughs"
+          "does": "ryan's laugh fades into silence"
         },
         {
           "on": "smaller",
@@ -1283,7 +1284,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan looks at the goggles, then at the door"
         }
       ]
     },
@@ -1420,7 +1421,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan reads the note, lips moving"
         },
         {
           "on": "plugged",
@@ -1428,7 +1429,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan's hands tremble as he holds the note"
         },
         {
           "on": "care",
@@ -1436,7 +1437,7 @@
           "who": [
             "ryan"
           ],
-          "does": "Ryan points, sure of it"
+          "does": "ryan presses the note to his chest"
         }
       ]
     }
