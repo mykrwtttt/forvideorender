@@ -113,6 +113,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Pieces from every runner
         uses: actions/download-artifact@v4
         with:
@@ -120,11 +123,32 @@ jobs:
           path: out
           merge-multiple: true
 
+      - name: Probe every piece
+        run: |
+          mkdir -p out
+          cd out
+          bad=0
+          for f in .pieces/piece-*.mp4; do
+            if ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height -of csv=p=0 "$f" >/tmp/p.txt 2>/tmp/e.txt; then
+              echo "OK   $(basename $f)  $(cat /tmp/p.txt)"
+            else
+              bad=$((bad+1))
+              echo "BAD  $(basename $f)"
+              cat /tmp/e.txt
+            fi
+          done
+          echo "bad count: $bad"
+          if [ "$bad" -gt 0 ]; then exit 1; fi
+
+      - name: Generate the soundtrack (mix.wav)
+        run: |
+          mkdir -p out
+          node audio/soundtrack.mjs
+          ls -lh out/mix.wav
+
       - name: Stitch and mux
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           cd out
-          echo "piece files on disk: $(ls .pieces/piece-*.mp4 2>/dev/null | wc -l)"
           DUR=$(node -e "const t=require('../voice/timing.json');console.log(Number(t.duration).toFixed(3))")
           echo "video length: $DUR s"
           ls .pieces/piece-*.mp4 | sort > all.txt
