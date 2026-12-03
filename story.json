@@ -176,7 +176,7 @@
           "who": [
             "ryan"
           ],
-          "does": "ryan walks along the sidewalk beside the road and talks to the camera",
+          "does": "ryan stands on the sidewalk beside the road and talks to the camera",
           "face": "determined"
         },
         {
@@ -275,7 +275,7 @@
         },
         {
           "on": "old",
-          "frame": "two",
+          "frame": "medium",
           "who": [
             "hughes",
             "oldlady"
@@ -434,7 +434,7 @@
             "ryan",
             "toby"
           ],
-          "does": "ryan grabs toby by the shoulders and shoves him toward the fountain",
+          "does": "ryan grabs toby by the shoulders and pushes him into the fountain",
           "face": {
             "ryan": "teeth",
             "toby": "scared"
@@ -599,7 +599,7 @@
         },
         {
           "on": "wall",
-          "frame": "low",
+          "frame": "medium",
           "who": [
             "ryan"
           ],
@@ -761,7 +761,7 @@
       "shots": [
         {
           "on": 0,
-          "frame": "two",
+          "frame": "wide",
           "who": [
             "ryan",
             "lily"
