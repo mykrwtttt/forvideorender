@@ -1,0 +1,24 @@
+{
+  "name": "fiction01-remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "remotion render",
+    "still": "remotion still"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.0.4",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.170.0",
+    "postprocessing": "^6.36.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "three": "^0.170.0",
+    "typescript": "^5.6.3"
+  }
+}
