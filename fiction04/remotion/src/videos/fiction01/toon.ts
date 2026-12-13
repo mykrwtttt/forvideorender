@@ -863,9 +863,9 @@ const faceFront = (p: Pen, cx: number, cy: number, W: number, exprIn: ExprIn, fa
       for (let li = 0; li < 3; li++)
         p.stroke([[x + side * (5 + li * 2.4) * u, ey - (5.5 - li * 1.6) * u],
                   [x + side * (9 + li * 2.6) * u, ey - (8.5 - li * 1.8) * u]], 2.1 * u, "#3a2228");
-      const g = p.g; g.save(); g.globalAlpha = 0.5;
-      p.ell(fx + side * 27 * u, cy + 13 * u, 9.5 * u, 5.5 * u, "#f2a0b5", 0);
-      g.globalAlpha = 0.35; p.ell(fx + side * 27 * u, cy + 13 * u, 13 * u, 7.5 * u, "#f6bcc9", 0);
+      const g = p.g; g.save(); g.globalAlpha = 0.78;
+      p.ell(fx + side * 27 * u, cy + 13 * u, 11 * u, 6.5 * u, "#ee8fab", 0);
+      g.globalAlpha = 0.45; p.ell(fx + side * 27 * u, cy + 13 * u, 15 * u, 8.5 * u, "#f6bcc9", 0);
       g.restore();
     }
   }

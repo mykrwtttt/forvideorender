@@ -293,4 +293,53 @@ export function buildSets(R: THREE.Group) {
     box(g, 0.62, 0.5, 0.5, 1.9, 0.25, -1.55, lam("#b08a5a")); box(g, 0.5, 0.42, 0.44, 1.95, 0.71, -1.5, lam("#c09a68"), 0.2);
     box(g, 0.55, 0.45, 0.48, 2.55, 0.23, -1.7, lam("#a87f52"), -0.15);
   }
+
+  // ---------- ENGAGEMENT DRESSING: flowers, props, foreground parallax ----------
+  {
+    // park: flower beds, picnic blanket + ball, kite in tree, foreground lamp/branch
+    const g = new THREE.Group(); g.position.x = SET_X.field; R.add(g);
+    const cols = ["#e87a9a", "#f4d98a", "#e85a4a", "#b48ce8", "#ffffff"];
+    for (let i = 0; i < 26; i++) {
+      const x = -3.4 + (i % 13) * 0.55, z = i < 13 ? -1.55 : 2.15;
+      sph(g, 0.055, x, 0.16, z + ((i * 37) % 10) / 40, lam(cols[i % 5]));
+      cyl(g, 0.012, 0.012, 0.16, x, 0.08, z + ((i * 37) % 10) / 40, lam("#4a7a44"));
+    }
+    const blanket = box(g, 1.5, 0.03, 1.05, 3.3, 0.03, 1.35, lam("#c8553a")); blanket.rotation.y = 0.3;
+    box(g, 1.5, 0.035, 0.24, 3.3, 0.035, 1.35, lam("#f4ecd8")).rotation.y = 0.3;
+    sph(g, 0.17, -2.75, 0.17, 1.7, lam("#e8a83a")); sph(g, 0.17, -2.75, 0.17, 1.7, lam("#c8553a")).scale.set(1, 0.45, 1);
+    const kite = box(g, 0.42, 0.55, 0.03, -3.45, 2.55, -1.25, lam("#e87a9a")); kite.rotation.z = 0.5;
+    cyl(g, 0.04, 0.05, 3.1, -3.9, 1.55, 3.1, lam("#2e3a34")); // foreground lamp (parallax)
+    const lm2 = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.0, 1.6, 1.0) }); glows.push(lm2);
+    sph(g, 0.11, -3.9, 3.18, 3.1, lm2);
+    sph(g, 0.75, 4.35, 3.05, 2.9, lam("#3f6e3c")); sph(g, 0.55, 3.8, 2.8, 3.05, lam("#4a7a44")); // fg branch corner
+  }
+  {
+    // street: flower pots, tea-stall sign, bunting, foreground lamp + bush corner
+    const g = new THREE.Group(); g.position.x = SET_X.street; R.add(g);
+    const cols = ["#e87a9a", "#f4d98a", "#e85a4a", "#ffffff"];
+    for (let i = 0; i < 18; i++) {
+      const x = -4.1 + i * 0.48;
+      if (Math.abs(x + 0.6) < 0.75) continue;
+      sph(g, 0.05, x, 0.13, 0.62 + ((i * 29) % 10) / 50, lam(cols[i % 4]));
+    }
+    for (const x of [-1.55, 0.45]) { cyl(g, 0.17, 0.13, 0.3, x, 0.15, -1.55, lam("#b8623a"));
+      sph(g, 0.21, x, 0.44, -1.55, lam("#4a7a44")); sph(g, 0.07, x + 0.1, 0.56, -1.45, lam("#e87a9a")); }
+    box(g, 1.25, 0.34, 0.05, 3.1, 2.52, -0.95, lam("#f4ecd8")); // tea stall sign board
+    box(g, 1.05, 0.1, 0.06, 3.1, 2.52, -0.94, lam("#c8553a"));
+    for (let i = 0; i < 9; i++) { // bunting across street (foreground-top parallax)
+      const x = -3.6 + i * 0.9, y = 3.15 - Math.sin((i / 8) * Math.PI) * 0.32;
+      const tri = box(g, 0.3, 0.36, 0.02, x, y, 2.85, lam(cols[i % 4])); tri.rotation.z = 0.12 * Math.sin(i * 2.1);
+    }
+    cyl(g, 0.04, 0.05, 3.1, 4.15, 1.55, 3.2, lam("#2e3a34"));
+    const lm3 = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.0, 1.6, 1.0) }); glows.push(lm3);
+    sph(g, 0.11, 4.15, 3.18, 3.2, lm3);
+    sph(g, 0.7, -4.4, 0.42, 3.0, lam("#3f6e3c")); sph(g, 0.5, -3.85, 0.34, 3.15, lam("#4a7a44"));
+  }
+  {
+    // corridor: extra posters + plant + trophy shelf sparkle
+    const g = new THREE.Group(); g.position.x = SET_X.corridor; R.add(g);
+    plane(g, 0.66, 0.88, -3.85, 1.9, -2.44, lam("#ffffff", posterTex("cposter2", "#7a4a3a", "#f0d8a8", 2)));
+    cyl(g, 0.16, 0.12, 0.34, 3.95, 0.17, -1.7, lam("#b8623a"));
+    sph(g, 0.3, 3.95, 0.62, -1.7, lam("#4a7a44")); sph(g, 0.2, 3.75, 0.85, -1.6, lam("#5d8a52"));
+  }
 }

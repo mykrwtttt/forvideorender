@@ -214,15 +214,16 @@ export const stand = (out: Stage, cam: CamInfo, t: number, who: Who, at: V3, o: 
     armK: o.armK, talk: o.talk, lean: o.lean, armRaw: o.armRaw ?? o.armK !== undefined, ...(o.fo ?? {}) };
   const f = Math.round(t * FPS), lead = !who.okey.startsWith("folk") && !o.still && fo.mode !== "fall", ph = who.i * 1.7;
   let sy = o.sy ?? 1, roll = 0;
-  if (lead && !o.fo) {
-    sy += 0.014 * Math.sin((2 * Math.PI * t) / 3.1 + ph);
-    roll += 0.014 * Math.sin((2 * Math.PI * t) / 4.3 + ph);
-    fo.headTilt = (fo.headTilt ?? 0) + Math.round(10 * Math.sin((2 * Math.PI * t) / 5.3 + ph)) / 2 + (who.i % 2 ? 4 : -4);
-    if (o.tilt === undefined) fo.tilt = (who.i % 2 ? 5 : -5) + 2 * Math.sin((2 * Math.PI * t) / 6.1 + ph);
+  if (lead) {
+    // ENGAGEMENT: constant acting — breath/bounce, weight sway, head life (also with rig hands)
+    sy += 0.024 * Math.sin((2 * Math.PI * t) / 2.3 + ph) + 0.01 * Math.abs(Math.sin((2 * Math.PI * t) / 1.15 + ph));
+    roll += 0.024 * Math.sin((2 * Math.PI * t) / 3.4 + ph);
+    fo.headTilt = (fo.headTilt ?? 0) + Math.round(14 * Math.sin((2 * Math.PI * t) / 3.9 + ph)) / 2 + (who.i % 2 ? 4 : -4);
+    if (o.tilt === undefined && o.lean === undefined) fo.tilt = (who.i % 2 ? 5 : -5) + 3.5 * Math.sin((2 * Math.PI * t) / 4.7 + ph);
     if (o.look === undefined) { const slot = Math.floor(t / 1.7 + hh(who.i, 3)); fo.look = [0, 0.35, 0, -0.35][Math.floor(hh(slot, who.i) * 4)]; }
   } else if (fo.mode !== "fall") {
-    sy += 0.008 * Math.sin((2 * Math.PI * t) / 3.4 + ph);
-    roll += 0.007 * Math.sin((2 * Math.PI * t) / 4.9 + ph);
+    sy += 0.014 * Math.sin((2 * Math.PI * t) / 2.6 + ph);
+    roll += 0.013 * Math.sin((2 * Math.PI * t) / 3.8 + ph);
   }
   if (o.laugh !== undefined) { const l = laughAt(f, o.laugh, o.laughFor); sy += l.sy; roll += l.roll; fo.headTilt = (fo.headTilt ?? 0) + l.head; }
   for (const fs of o.swaps ?? []) {
@@ -253,6 +254,7 @@ export const walk = (out: Stage, cam: CamInfo, t: number, who: Who, a: V3, b: V3
   const so: SideOpts = { mode: moving ? "march" : "stand", phase, expr: o.expr ?? "neutral", stomp: 0.55, stride: 0.875 * view.fs, blink: swapLid(t, o.blinks) ?? lidAt(t, who.i), prop: o.prop ?? undefined, drag };
   out.places.push(person(cam, who, x, y, z, view, fo, so, o.scale ?? 1, o.dark ?? 0));
   const pl = out.places[out.places.length - 1];
-  pl.sy = 1 - 0.018 * st + 0.008 * Math.sin((2 * Math.PI * t) / 3.2 + who.i);
+  pl.sy = 1 - 0.032 * st + 0.012 * Math.sin((2 * Math.PI * t) / 2.6 + who.i);
+  pl.roll = (pl.roll ?? 0) + (moving ? 0.02 * Math.sin(4 * Math.PI * phase) : 0.01 * Math.sin((2 * Math.PI * t) / 3.8 + who.i));
   blob(out, x, y, z, o.scale ?? 1);
 };
