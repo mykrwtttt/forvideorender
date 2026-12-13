@@ -1,0 +1,1261 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,58,&H00FFFFFF,&H00FFFF00,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,180,180,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:00.45,Cap,,0,0,0,,{\1c&H00FFFF&}My{\1c&HFFFFFF&} crush shifted two lanes from my
+Dialogue: 0,0:00:00.45,0:00:00.81,Cap,,0,0,0,,My {\1c&H00FFFF&}crush{\1c&HFFFFFF&} shifted two lanes from my
+Dialogue: 0,0:00:00.81,0:00:01.25,Cap,,0,0,0,,My crush {\1c&H00FFFF&}shifted{\1c&HFFFFFF&} two lanes from my
+Dialogue: 0,0:00:01.25,0:00:01.51,Cap,,0,0,0,,My crush shifted {\1c&H00FFFF&}two{\1c&HFFFFFF&} lanes from my
+Dialogue: 0,0:00:01.51,0:00:01.86,Cap,,0,0,0,,My crush shifted two {\1c&H00FFFF&}lanes{\1c&HFFFFFF&} from my
+Dialogue: 0,0:00:01.86,0:00:02.16,Cap,,0,0,0,,My crush shifted two lanes {\1c&H00FFFF&}from{\1c&HFFFFFF&} my
+Dialogue: 0,0:00:02.16,0:00:02.37,Cap,,0,0,0,,My crush shifted two lanes from {\1c&H00FFFF&}my{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.37,0:00:02.81,Cap,,0,0,0,,{\1c&H00FFFF&}house.{\1c&HFFFFFF&} Worst mistake of her life —
+Dialogue: 0,0:00:02.81,0:00:03.17,Cap,,0,0,0,,house. {\1c&H00FFFF&}Worst{\1c&HFFFFFF&} mistake of her life —
+Dialogue: 0,0:00:03.17,0:00:03.61,Cap,,0,0,0,,house. Worst {\1c&H00FFFF&}mistake{\1c&HFFFFFF&} of her life —
+Dialogue: 0,0:00:03.61,0:00:03.82,Cap,,0,0,0,,house. Worst mistake {\1c&H00FFFF&}of{\1c&HFFFFFF&} her life —
+Dialogue: 0,0:00:03.82,0:00:04.07,Cap,,0,0,0,,house. Worst mistake of {\1c&H00FFFF&}her{\1c&HFFFFFF&} life —
+Dialogue: 0,0:00:04.07,0:00:04.38,Cap,,0,0,0,,house. Worst mistake of her {\1c&H00FFFF&}life{\1c&HFFFFFF&} —
+Dialogue: 0,0:00:04.38,0:00:04.48,Cap,,0,0,0,,house. Worst mistake of her life {\1c&H00FFFF&}—{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.48,0:00:04.74,Cap,,0,0,0,,{\1c&H00FFFF&}she{\1c&HFFFFFF&} fell for the most embarrassing boy
+Dialogue: 0,0:00:04.74,0:00:05.04,Cap,,0,0,0,,she {\1c&H00FFFF&}fell{\1c&HFFFFFF&} for the most embarrassing boy
+Dialogue: 0,0:00:05.04,0:00:05.29,Cap,,0,0,0,,she fell {\1c&H00FFFF&}for{\1c&HFFFFFF&} the most embarrassing boy
+Dialogue: 0,0:00:05.29,0:00:05.55,Cap,,0,0,0,,she fell for {\1c&H00FFFF&}the{\1c&HFFFFFF&} most embarrassing boy
+Dialogue: 0,0:00:05.55,0:00:05.85,Cap,,0,0,0,,she fell for the {\1c&H00FFFF&}most{\1c&HFFFFFF&} embarrassing boy
+Dialogue: 0,0:00:05.85,0:00:06.54,Cap,,0,0,0,,she fell for the most {\1c&H00FFFF&}embarrassing{\1c&HFFFFFF&} boy
+Dialogue: 0,0:00:06.54,0:00:06.79,Cap,,0,0,0,,she fell for the most embarrassing {\1c&H00FFFF&}boy{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.79,0:00:07.24,Cap,,0,0,0,,{\1c&H00FFFF&}alive.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:07.45,0:00:07.80,Cap,,0,0,0,,{\1c&H00FFFF&}Every{\1c&HFFFFFF&} morning she told my headphones a
+Dialogue: 0,0:00:07.80,0:00:08.24,Cap,,0,0,0,,Every {\1c&H00FFFF&}morning{\1c&HFFFFFF&} she told my headphones a
+Dialogue: 0,0:00:08.24,0:00:08.48,Cap,,0,0,0,,Every morning {\1c&H00FFFF&}she{\1c&HFFFFFF&} told my headphones a
+Dialogue: 0,0:00:08.48,0:00:08.78,Cap,,0,0,0,,Every morning she {\1c&H00FFFF&}told{\1c&HFFFFFF&} my headphones a
+Dialogue: 0,0:00:08.78,0:00:08.98,Cap,,0,0,0,,Every morning she told {\1c&H00FFFF&}my{\1c&HFFFFFF&} headphones a
+Dialogue: 0,0:00:08.98,0:00:09.56,Cap,,0,0,0,,Every morning she told my {\1c&H00FFFF&}headphones{\1c&HFFFFFF&} a
+Dialogue: 0,0:00:09.56,0:00:09.72,Cap,,0,0,0,,Every morning she told my headphones {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:00:09.72,0:00:10.11,Cap,,0,0,0,,{\1c&H00FFFF&}secret{\1c&HFFFFFF&} she thought I'd never hear.
+Dialogue: 0,0:00:10.11,0:00:10.36,Cap,,0,0,0,,secret {\1c&H00FFFF&}she{\1c&HFFFFFF&} thought I'd never hear.
+Dialogue: 0,0:00:10.36,0:00:10.80,Cap,,0,0,0,,secret she {\1c&H00FFFF&}thought{\1c&HFFFFFF&} I'd never hear.
+Dialogue: 0,0:00:10.80,0:00:11.05,Cap,,0,0,0,,secret she thought {\1c&H00FFFF&}I'd{\1c&HFFFFFF&} never hear.
+Dialogue: 0,0:00:11.05,0:00:11.39,Cap,,0,0,0,,secret she thought I'd {\1c&H00FFFF&}never{\1c&HFFFFFF&} hear.
+Dialogue: 0,0:00:11.39,0:00:11.78,Cap,,0,0,0,,secret she thought I'd never {\1c&H00FFFF&}hear.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.99,0:00:12.59,Cap,,0,0,0,,{\1c&H00FFFF&}Bro...{\1c&HFFFFFF&} I heard everything.
+Dialogue: 0,0:00:12.59,0:00:12.86,Cap,,0,0,0,,Bro... {\1c&H00FFFF&}I{\1c&HFFFFFF&} heard everything.
+Dialogue: 0,0:00:12.86,0:00:13.47,Cap,,0,0,0,,Bro... I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} everything.
+Dialogue: 0,0:00:13.47,0:00:14.66,Cap,,0,0,0,,Bro... I heard {\1c&H00FFFF&}everything.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.18,0:00:15.35,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} answered her eventually.
+Dialogue: 0,0:00:15.35,0:00:15.90,Cap,,0,0,0,,I {\1c&H00FFFF&}answered{\1c&HFFFFFF&} her eventually.
+Dialogue: 0,0:00:15.90,0:00:16.18,Cap,,0,0,0,,I answered {\1c&H00FFFF&}her{\1c&HFFFFFF&} eventually.
+Dialogue: 0,0:00:16.18,0:00:16.94,Cap,,0,0,0,,I answered her {\1c&H00FFFF&}eventually.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:16.94,0:00:17.28,Cap,,0,0,0,,{\1c&H00FFFF&}That{\1c&HFFFFFF&} was the mistake.
+Dialogue: 0,0:00:17.28,0:00:17.56,Cap,,0,0,0,,That {\1c&H00FFFF&}was{\1c&HFFFFFF&} the mistake.
+Dialogue: 0,0:00:17.56,0:00:17.84,Cap,,0,0,0,,That was {\1c&H00FFFF&}the{\1c&HFFFFFF&} mistake.
+Dialogue: 0,0:00:17.84,0:00:18.44,Cap,,0,0,0,,That was the {\1c&H00FFFF&}mistake.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:19.14,0:00:19.33,Cap,,0,0,0,,{\1c&H00FFFF&}It{\1c&HFFFFFF&} started a week earlier, in the
+Dialogue: 0,0:00:19.33,0:00:19.75,Cap,,0,0,0,,It {\1c&H00FFFF&}started{\1c&HFFFFFF&} a week earlier, in the
+Dialogue: 0,0:00:19.75,0:00:19.89,Cap,,0,0,0,,It started {\1c&H00FFFF&}a{\1c&HFFFFFF&} week earlier, in the
+Dialogue: 0,0:00:19.89,0:00:20.17,Cap,,0,0,0,,It started a {\1c&H00FFFF&}week{\1c&HFFFFFF&} earlier, in the
+Dialogue: 0,0:00:20.17,0:00:20.63,Cap,,0,0,0,,It started a week {\1c&H00FFFF&}earlier,{\1c&HFFFFFF&} in the
+Dialogue: 0,0:00:20.63,0:00:20.82,Cap,,0,0,0,,It started a week earlier, {\1c&H00FFFF&}in{\1c&HFFFFFF&} the
+Dialogue: 0,0:00:20.82,0:00:21.06,Cap,,0,0,0,,It started a week earlier, in {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:00:21.06,0:00:21.43,Cap,,0,0,0,,{\1c&H00FFFF&}park.{\1c&HFFFFFF&} I'd liked her for months and
+Dialogue: 0,0:00:21.43,0:00:21.67,Cap,,0,0,0,,park. {\1c&H00FFFF&}I'd{\1c&HFFFFFF&} liked her for months and
+Dialogue: 0,0:00:21.67,0:00:21.99,Cap,,0,0,0,,park. I'd {\1c&H00FFFF&}liked{\1c&HFFFFFF&} her for months and
+Dialogue: 0,0:00:21.99,0:00:22.23,Cap,,0,0,0,,park. I'd liked {\1c&H00FFFF&}her{\1c&HFFFFFF&} for months and
+Dialogue: 0,0:00:22.23,0:00:22.47,Cap,,0,0,0,,park. I'd liked her {\1c&H00FFFF&}for{\1c&HFFFFFF&} months and
+Dialogue: 0,0:00:22.47,0:00:22.84,Cap,,0,0,0,,park. I'd liked her for {\1c&H00FFFF&}months{\1c&HFFFFFF&} and
+Dialogue: 0,0:00:22.84,0:00:23.08,Cap,,0,0,0,,park. I'd liked her for months {\1c&H00FFFF&}and{\1c&HFFFFFF&}
+Dialogue: 0,0:00:23.08,0:00:23.41,Cap,,0,0,0,,{\1c&H00FFFF&}never{\1c&HFFFFFF&} spoken to her.
+Dialogue: 0,0:00:23.41,0:00:23.78,Cap,,0,0,0,,never {\1c&H00FFFF&}spoken{\1c&HFFFFFF&} to her.
+Dialogue: 0,0:00:23.78,0:00:23.97,Cap,,0,0,0,,never spoken {\1c&H00FFFF&}to{\1c&HFFFFFF&} her.
+Dialogue: 0,0:00:23.97,0:00:24.30,Cap,,0,0,0,,never spoken to {\1c&H00FFFF&}her.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.51,0:00:24.81,Cap,,0,0,0,,{\1c&H00FFFF&}That{\1c&HFFFFFF&} evening, for reasons science cannot explain,
+Dialogue: 0,0:00:24.81,0:00:25.31,Cap,,0,0,0,,That {\1c&H00FFFF&}evening,{\1c&HFFFFFF&} for reasons science cannot explain,
+Dialogue: 0,0:00:25.31,0:00:25.57,Cap,,0,0,0,,That evening, {\1c&H00FFFF&}for{\1c&HFFFFFF&} reasons science cannot explain,
+Dialogue: 0,0:00:25.57,0:00:26.03,Cap,,0,0,0,,That evening, for {\1c&H00FFFF&}reasons{\1c&HFFFFFF&} science cannot explain,
+Dialogue: 0,0:00:26.03,0:00:26.48,Cap,,0,0,0,,That evening, for reasons {\1c&H00FFFF&}science{\1c&HFFFFFF&} cannot explain,
+Dialogue: 0,0:00:26.48,0:00:26.89,Cap,,0,0,0,,That evening, for reasons science {\1c&H00FFFF&}cannot{\1c&HFFFFFF&} explain,
+Dialogue: 0,0:00:26.89,0:00:27.39,Cap,,0,0,0,,That evening, for reasons science cannot {\1c&H00FFFF&}explain,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:27.39,0:00:27.55,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} slapped my best friend's butt to
+Dialogue: 0,0:00:27.55,0:00:28.00,Cap,,0,0,0,,I {\1c&H00FFFF&}slapped{\1c&HFFFFFF&} my best friend's butt to
+Dialogue: 0,0:00:28.00,0:00:28.21,Cap,,0,0,0,,I slapped {\1c&H00FFFF&}my{\1c&HFFFFFF&} best friend's butt to
+Dialogue: 0,0:00:28.21,0:00:28.52,Cap,,0,0,0,,I slapped my {\1c&H00FFFF&}best{\1c&HFFFFFF&} friend's butt to
+Dialogue: 0,0:00:28.52,0:00:29.03,Cap,,0,0,0,,I slapped my best {\1c&H00FFFF&}friend's{\1c&HFFFFFF&} butt to
+Dialogue: 0,0:00:29.03,0:00:29.34,Cap,,0,0,0,,I slapped my best friend's {\1c&H00FFFF&}butt{\1c&HFFFFFF&} to
+Dialogue: 0,0:00:29.34,0:00:29.54,Cap,,0,0,0,,I slapped my best friend's butt {\1c&H00FFFF&}to{\1c&HFFFFFF&}
+Dialogue: 0,0:00:29.54,0:00:29.90,Cap,,0,0,0,,{\1c&H00FFFF&}scare{\1c&HFFFFFF&} him.
+Dialogue: 0,0:00:29.90,0:00:30.26,Cap,,0,0,0,,scare {\1c&H00FFFF&}him.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:30.47,0:00:30.66,Cap,,0,0,0,,{\1c&H00FFFF&}He{\1c&HFFFFFF&} screamed like a kettle, chased me
+Dialogue: 0,0:00:30.66,0:00:31.11,Cap,,0,0,0,,He {\1c&H00FFFF&}screamed{\1c&HFFFFFF&} like a kettle, chased me
+Dialogue: 0,0:00:31.11,0:00:31.38,Cap,,0,0,0,,He screamed {\1c&H00FFFF&}like{\1c&HFFFFFF&} a kettle, chased me
+Dialogue: 0,0:00:31.38,0:00:31.52,Cap,,0,0,0,,He screamed like {\1c&H00FFFF&}a{\1c&HFFFFFF&} kettle, chased me
+Dialogue: 0,0:00:31.52,0:00:31.92,Cap,,0,0,0,,He screamed like a {\1c&H00FFFF&}kettle,{\1c&HFFFFFF&} chased me
+Dialogue: 0,0:00:31.92,0:00:32.29,Cap,,0,0,0,,He screamed like a kettle, {\1c&H00FFFF&}chased{\1c&HFFFFFF&} me
+Dialogue: 0,0:00:32.29,0:00:32.47,Cap,,0,0,0,,He screamed like a kettle, chased {\1c&H00FFFF&}me{\1c&HFFFFFF&}
+Dialogue: 0,0:00:32.47,0:00:32.84,Cap,,0,0,0,,{\1c&H00FFFF&}around{\1c&HFFFFFF&} a bench, and I fell face-first
+Dialogue: 0,0:00:32.84,0:00:32.98,Cap,,0,0,0,,around {\1c&H00FFFF&}a{\1c&HFFFFFF&} bench, and I fell face-first
+Dialogue: 0,0:00:32.98,0:00:33.33,Cap,,0,0,0,,around a {\1c&H00FFFF&}bench,{\1c&HFFFFFF&} and I fell face-first
+Dialogue: 0,0:00:33.33,0:00:33.56,Cap,,0,0,0,,around a bench, {\1c&H00FFFF&}and{\1c&HFFFFFF&} I fell face-first
+Dialogue: 0,0:00:33.56,0:00:33.71,Cap,,0,0,0,,around a bench, and {\1c&H00FFFF&}I{\1c&HFFFFFF&} fell face-first
+Dialogue: 0,0:00:33.71,0:00:33.98,Cap,,0,0,0,,around a bench, and I {\1c&H00FFFF&}fell{\1c&HFFFFFF&} face-first
+Dialogue: 0,0:00:33.98,0:00:34.48,Cap,,0,0,0,,around a bench, and I fell {\1c&H00FFFF&}face-first{\1c&HFFFFFF&}
+Dialogue: 0,0:00:34.48,0:00:34.75,Cap,,0,0,0,,{\1c&H00FFFF&}into{\1c&HFFFFFF&} a bush.
+Dialogue: 0,0:00:34.75,0:00:34.89,Cap,,0,0,0,,into {\1c&H00FFFF&}a{\1c&HFFFFFF&} bush.
+Dialogue: 0,0:00:34.89,0:00:35.26,Cap,,0,0,0,,into a {\1c&H00FFFF&}bush.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:35.47,0:00:35.79,Cap,,0,0,0,,{\1c&H00FFFF&}From{\1c&HFFFFFF&} the next bench, someone laughed.
+Dialogue: 0,0:00:35.79,0:00:36.06,Cap,,0,0,0,,From {\1c&H00FFFF&}the{\1c&HFFFFFF&} next bench, someone laughed.
+Dialogue: 0,0:00:36.06,0:00:36.38,Cap,,0,0,0,,From the {\1c&H00FFFF&}next{\1c&HFFFFFF&} bench, someone laughed.
+Dialogue: 0,0:00:36.38,0:00:36.79,Cap,,0,0,0,,From the next {\1c&H00FFFF&}bench,{\1c&HFFFFFF&} someone laughed.
+Dialogue: 0,0:00:36.79,0:00:37.26,Cap,,0,0,0,,From the next bench, {\1c&H00FFFF&}someone{\1c&HFFFFFF&} laughed.
+Dialogue: 0,0:00:37.26,0:00:37.84,Cap,,0,0,0,,From the next bench, someone {\1c&H00FFFF&}laughed.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:37.84,0:00:38.11,Cap,,0,0,0,,{\1c&H00FFFF&}Not{\1c&HFFFFFF&} polite. Full, can't-breathe, holding-her-stomach.
+Dialogue: 0,0:00:38.11,0:00:38.64,Cap,,0,0,0,,Not {\1c&H00FFFF&}polite.{\1c&HFFFFFF&} Full, can't-breathe, holding-her-stomach.
+Dialogue: 0,0:00:38.64,0:00:39.00,Cap,,0,0,0,,Not polite. {\1c&H00FFFF&}Full,{\1c&HFFFFFF&} can't-breathe, holding-her-stomach.
+Dialogue: 0,0:00:39.00,0:00:39.78,Cap,,0,0,0,,Not polite. Full, {\1c&H00FFFF&}can't-breathe,{\1c&HFFFFFF&} holding-her-stomach.
+Dialogue: 0,0:00:39.78,0:00:40.87,Cap,,0,0,0,,Not polite. Full, can't-breathe, {\1c&H00FFFF&}holding-her-stomach.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:40.87,0:00:41.24,Cap,,0,0,0,,{\1c&H00FFFF&}Her.{\1c&HFFFFFF&} "You're the funniest person in this
+Dialogue: 0,0:00:41.24,0:00:41.67,Cap,,0,0,0,,Her. {\1c&H00FFFF&}"You're{\1c&HFFFFFF&} the funniest person in this
+Dialogue: 0,0:00:41.67,0:00:41.94,Cap,,0,0,0,,Her. "You're {\1c&H00FFFF&}the{\1c&HFFFFFF&} funniest person in this
+Dialogue: 0,0:00:41.94,0:00:42.46,Cap,,0,0,0,,Her. "You're the {\1c&H00FFFF&}funniest{\1c&HFFFFFF&} person in this
+Dialogue: 0,0:00:42.46,0:00:42.89,Cap,,0,0,0,,Her. "You're the funniest {\1c&H00FFFF&}person{\1c&HFFFFFF&} in this
+Dialogue: 0,0:00:42.89,0:00:43.10,Cap,,0,0,0,,Her. "You're the funniest person {\1c&H00FFFF&}in{\1c&HFFFFFF&} this
+Dialogue: 0,0:00:43.10,0:00:43.42,Cap,,0,0,0,,Her. "You're the funniest person in {\1c&H00FFFF&}this{\1c&HFFFFFF&}
+Dialogue: 0,0:00:43.42,0:00:43.74,Cap,,0,0,0,,{\1c&H00FFFF&}area,"{\1c&HFFFFFF&} she said.
+Dialogue: 0,0:00:43.74,0:00:44.01,Cap,,0,0,0,,area," {\1c&H00FFFF&}she{\1c&HFFFFFF&} said.
+Dialogue: 0,0:00:44.01,0:00:44.44,Cap,,0,0,0,,area," she {\1c&H00FFFF&}said.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:44.65,0:00:44.98,Cap,,0,0,0,,{\1c&H00FFFF&}"Walk{\1c&HFFFFFF&} with me to school tomorrow?
+Dialogue: 0,0:00:44.98,0:00:45.32,Cap,,0,0,0,,"Walk {\1c&H00FFFF&}with{\1c&HFFFFFF&} me to school tomorrow?
+Dialogue: 0,0:00:45.32,0:00:45.55,Cap,,0,0,0,,"Walk with {\1c&H00FFFF&}me{\1c&HFFFFFF&} to school tomorrow?
+Dialogue: 0,0:00:45.55,0:00:45.77,Cap,,0,0,0,,"Walk with me {\1c&H00FFFF&}to{\1c&HFFFFFF&} school tomorrow?
+Dialogue: 0,0:00:45.77,0:00:46.22,Cap,,0,0,0,,"Walk with me to {\1c&H00FFFF&}school{\1c&HFFFFFF&} tomorrow?
+Dialogue: 0,0:00:46.22,0:00:46.88,Cap,,0,0,0,,"Walk with me to school {\1c&H00FFFF&}tomorrow?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:46.88,0:00:47.44,Cap,,0,0,0,,{\1c&H00FFFF&}Please.{\1c&HFFFFFF&} I don't know anyone here." I
+Dialogue: 0,0:00:47.44,0:00:47.61,Cap,,0,0,0,,Please. {\1c&H00FFFF&}I{\1c&HFFFFFF&} don't know anyone here." I
+Dialogue: 0,0:00:47.61,0:00:48.00,Cap,,0,0,0,,Please. I {\1c&H00FFFF&}don't{\1c&HFFFFFF&} know anyone here." I
+Dialogue: 0,0:00:48.00,0:00:48.34,Cap,,0,0,0,,Please. I don't {\1c&H00FFFF&}know{\1c&HFFFFFF&} anyone here." I
+Dialogue: 0,0:00:48.34,0:00:48.78,Cap,,0,0,0,,Please. I don't know {\1c&H00FFFF&}anyone{\1c&HFFFFFF&} here." I
+Dialogue: 0,0:00:48.78,0:00:49.12,Cap,,0,0,0,,Please. I don't know anyone {\1c&H00FFFF&}here."{\1c&HFFFFFF&} I
+Dialogue: 0,0:00:49.12,0:00:49.29,Cap,,0,0,0,,Please. I don't know anyone here." {\1c&H00FFFF&}I{\1c&HFFFFFF&}
+Dialogue: 0,0:00:49.29,0:00:49.63,Cap,,0,0,0,,{\1c&H00FFFF&}said{\1c&HFFFFFF&} yes so fast my friend called
+Dialogue: 0,0:00:49.63,0:00:49.91,Cap,,0,0,0,,said {\1c&H00FFFF&}yes{\1c&HFFFFFF&} so fast my friend called
+Dialogue: 0,0:00:49.91,0:00:50.14,Cap,,0,0,0,,said yes {\1c&H00FFFF&}so{\1c&HFFFFFF&} fast my friend called
+Dialogue: 0,0:00:50.14,0:00:50.48,Cap,,0,0,0,,said yes so {\1c&H00FFFF&}fast{\1c&HFFFFFF&} my friend called
+Dialogue: 0,0:00:50.48,0:00:50.70,Cap,,0,0,0,,said yes so fast {\1c&H00FFFF&}my{\1c&HFFFFFF&} friend called
+Dialogue: 0,0:00:50.70,0:00:51.15,Cap,,0,0,0,,said yes so fast my {\1c&H00FFFF&}friend{\1c&HFFFFFF&} called
+Dialogue: 0,0:00:51.15,0:00:51.59,Cap,,0,0,0,,said yes so fast my friend {\1c&H00FFFF&}called{\1c&HFFFFFF&}
+Dialogue: 0,0:00:51.59,0:00:51.82,Cap,,0,0,0,,{\1c&H00FFFF&}it{\1c&HFFFFFF&} "medically concerning."
+Dialogue: 0,0:00:51.82,0:00:52.43,Cap,,0,0,0,,it {\1c&H00FFFF&}"medically{\1c&HFFFFFF&} concerning."
+Dialogue: 0,0:00:52.43,0:00:53.09,Cap,,0,0,0,,it "medically {\1c&H00FFFF&}concerning."{\1c&HFFFFFF&}
+Dialogue: 0,0:00:53.79,0:00:54.08,Cap,,0,0,0,,{\1c&H00FFFF&}Next{\1c&HFFFFFF&} morning she was waiting at the
+Dialogue: 0,0:00:54.08,0:00:54.51,Cap,,0,0,0,,Next {\1c&H00FFFF&}morning{\1c&HFFFFFF&} she was waiting at the
+Dialogue: 0,0:00:54.51,0:00:54.75,Cap,,0,0,0,,Next morning {\1c&H00FFFF&}she{\1c&HFFFFFF&} was waiting at the
+Dialogue: 0,0:00:54.75,0:00:55.00,Cap,,0,0,0,,Next morning she {\1c&H00FFFF&}was{\1c&HFFFFFF&} waiting at the
+Dialogue: 0,0:00:55.00,0:00:55.43,Cap,,0,0,0,,Next morning she was {\1c&H00FFFF&}waiting{\1c&HFFFFFF&} at the
+Dialogue: 0,0:00:55.43,0:00:55.63,Cap,,0,0,0,,Next morning she was waiting {\1c&H00FFFF&}at{\1c&HFFFFFF&} the
+Dialogue: 0,0:00:55.63,0:00:55.87,Cap,,0,0,0,,Next morning she was waiting at {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:00:55.87,0:00:56.35,Cap,,0,0,0,,{\1c&H00FFFF&}corner.{\1c&HFFFFFF&} And every morning after.
+Dialogue: 0,0:00:56.35,0:00:56.59,Cap,,0,0,0,,corner. {\1c&H00FFFF&}And{\1c&HFFFFFF&} every morning after.
+Dialogue: 0,0:00:56.59,0:00:56.93,Cap,,0,0,0,,corner. And {\1c&H00FFFF&}every{\1c&HFFFFFF&} morning after.
+Dialogue: 0,0:00:56.93,0:00:57.36,Cap,,0,0,0,,corner. And every {\1c&H00FFFF&}morning{\1c&HFFFFFF&} after.
+Dialogue: 0,0:00:57.36,0:00:57.79,Cap,,0,0,0,,corner. And every morning {\1c&H00FFFF&}after.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:57.79,0:00:58.03,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} talked.
+Dialogue: 0,0:00:58.03,0:00:58.51,Cap,,0,0,0,,She {\1c&H00FFFF&}talked.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:58.72,0:00:58.92,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} produced "hmm," "wow," and once, memorably,
+Dialogue: 0,0:00:58.92,0:00:59.57,Cap,,0,0,0,,I {\1c&H00FFFF&}produced{\1c&HFFFFFF&} "hmm," "wow," and once, memorably,
+Dialogue: 0,0:00:59.57,0:00:59.90,Cap,,0,0,0,,I produced {\1c&H00FFFF&}"hmm,"{\1c&HFFFFFF&} "wow," and once, memorably,
+Dialogue: 0,0:00:59.90,0:01:00.23,Cap,,0,0,0,,I produced "hmm," {\1c&H00FFFF&}"wow,"{\1c&HFFFFFF&} and once, memorably,
+Dialogue: 0,0:01:00.23,0:01:00.56,Cap,,0,0,0,,I produced "hmm," "wow," {\1c&H00FFFF&}and{\1c&HFFFFFF&} once, memorably,
+Dialogue: 0,0:01:00.56,0:01:01.00,Cap,,0,0,0,,I produced "hmm," "wow," and {\1c&H00FFFF&}once,{\1c&HFFFFFF&} memorably,
+Dialogue: 0,0:01:01.00,0:01:01.76,Cap,,0,0,0,,I produced "hmm," "wow," and once, {\1c&H00FFFF&}memorably,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:01.76,0:01:02.16,Cap,,0,0,0,,{\1c&H00FFFF&}"same."{\1c&HFFFFFF&} Day one, trying to walk cool,
+Dialogue: 0,0:01:02.16,0:01:02.49,Cap,,0,0,0,,"same." {\1c&H00FFFF&}Day{\1c&HFFFFFF&} one, trying to walk cool,
+Dialogue: 0,0:01:02.49,0:01:02.87,Cap,,0,0,0,,"same." Day {\1c&H00FFFF&}one,{\1c&HFFFFFF&} trying to walk cool,
+Dialogue: 0,0:01:02.87,0:01:03.39,Cap,,0,0,0,,"same." Day one, {\1c&H00FFFF&}trying{\1c&HFFFFFF&} to walk cool,
+Dialogue: 0,0:01:03.39,0:01:03.65,Cap,,0,0,0,,"same." Day one, trying {\1c&H00FFFF&}to{\1c&HFFFFFF&} walk cool,
+Dialogue: 0,0:01:03.65,0:01:04.05,Cap,,0,0,0,,"same." Day one, trying to {\1c&H00FFFF&}walk{\1c&HFFFFFF&} cool,
+Dialogue: 0,0:01:04.05,0:01:04.49,Cap,,0,0,0,,"same." Day one, trying to walk {\1c&H00FFFF&}cool,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:04.49,0:01:04.69,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} tripped over my own shoelaces.
+Dialogue: 0,0:01:04.69,0:01:05.28,Cap,,0,0,0,,I {\1c&H00FFFF&}tripped{\1c&HFFFFFF&} over my own shoelaces.
+Dialogue: 0,0:01:05.28,0:01:05.67,Cap,,0,0,0,,I tripped {\1c&H00FFFF&}over{\1c&HFFFFFF&} my own shoelaces.
+Dialogue: 0,0:01:05.67,0:01:05.94,Cap,,0,0,0,,I tripped over {\1c&H00FFFF&}my{\1c&HFFFFFF&} own shoelaces.
+Dialogue: 0,0:01:05.94,0:01:06.27,Cap,,0,0,0,,I tripped over my {\1c&H00FFFF&}own{\1c&HFFFFFF&} shoelaces.
+Dialogue: 0,0:01:06.27,0:01:07.10,Cap,,0,0,0,,I tripped over my own {\1c&H00FFFF&}shoelaces.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:07.31,0:01:07.61,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} caught my arm with both hands.
+Dialogue: 0,0:01:07.61,0:01:08.07,Cap,,0,0,0,,She {\1c&H00FFFF&}caught{\1c&HFFFFFF&} my arm with both hands.
+Dialogue: 0,0:01:08.07,0:01:08.31,Cap,,0,0,0,,She caught {\1c&H00FFFF&}my{\1c&HFFFFFF&} arm with both hands.
+Dialogue: 0,0:01:08.31,0:01:08.60,Cap,,0,0,0,,She caught my {\1c&H00FFFF&}arm{\1c&HFFFFFF&} with both hands.
+Dialogue: 0,0:01:08.60,0:01:08.95,Cap,,0,0,0,,She caught my arm {\1c&H00FFFF&}with{\1c&HFFFFFF&} both hands.
+Dialogue: 0,0:01:08.95,0:01:09.30,Cap,,0,0,0,,She caught my arm with {\1c&H00FFFF&}both{\1c&HFFFFFF&} hands.
+Dialogue: 0,0:01:09.30,0:01:09.82,Cap,,0,0,0,,She caught my arm with both {\1c&H00FFFF&}hands.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:09.82,0:01:10.38,Cap,,0,0,0,,{\1c&H00FFFF&}"Careful,{\1c&HFFFFFF&} hero." My ears went red enough
+Dialogue: 0,0:01:10.38,0:01:10.73,Cap,,0,0,0,,"Careful, {\1c&H00FFFF&}hero."{\1c&HFFFFFF&} My ears went red enough
+Dialogue: 0,0:01:10.73,0:01:10.97,Cap,,0,0,0,,"Careful, hero." {\1c&H00FFFF&}My{\1c&HFFFFFF&} ears went red enough
+Dialogue: 0,0:01:10.97,0:01:11.32,Cap,,0,0,0,,"Careful, hero." My {\1c&H00FFFF&}ears{\1c&HFFFFFF&} went red enough
+Dialogue: 0,0:01:11.32,0:01:11.67,Cap,,0,0,0,,"Careful, hero." My ears {\1c&H00FFFF&}went{\1c&HFFFFFF&} red enough
+Dialogue: 0,0:01:11.67,0:01:11.97,Cap,,0,0,0,,"Careful, hero." My ears went {\1c&H00FFFF&}red{\1c&HFFFFFF&} enough
+Dialogue: 0,0:01:11.97,0:01:12.43,Cap,,0,0,0,,"Careful, hero." My ears went red {\1c&H00FFFF&}enough{\1c&HFFFFFF&}
+Dialogue: 0,0:01:12.43,0:01:12.67,Cap,,0,0,0,,{\1c&H00FFFF&}to{\1c&HFFFFFF&} glow.
+Dialogue: 0,0:01:12.67,0:01:13.13,Cap,,0,0,0,,to {\1c&H00FFFF&}glow.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:13.34,0:01:13.58,Cap,,0,0,0,,{\1c&H00FFFF&}Day{\1c&HFFFFFF&} two, I wore my big headphones
+Dialogue: 0,0:01:13.58,0:01:13.87,Cap,,0,0,0,,Day {\1c&H00FFFF&}two,{\1c&HFFFFFF&} I wore my big headphones
+Dialogue: 0,0:01:13.87,0:01:14.02,Cap,,0,0,0,,Day two, {\1c&H00FFFF&}I{\1c&HFFFFFF&} wore my big headphones
+Dialogue: 0,0:01:14.02,0:01:14.32,Cap,,0,0,0,,Day two, I {\1c&H00FFFF&}wore{\1c&HFFFFFF&} my big headphones
+Dialogue: 0,0:01:14.32,0:01:14.52,Cap,,0,0,0,,Day two, I wore {\1c&H00FFFF&}my{\1c&HFFFFFF&} big headphones
+Dialogue: 0,0:01:14.52,0:01:14.77,Cap,,0,0,0,,Day two, I wore my {\1c&H00FFFF&}big{\1c&HFFFFFF&} headphones
+Dialogue: 0,0:01:14.77,0:01:15.35,Cap,,0,0,0,,Day two, I wore my big {\1c&H00FFFF&}headphones{\1c&HFFFFFF&}
+Dialogue: 0,0:01:15.35,0:01:15.55,Cap,,0,0,0,,{\1c&H00FFFF&}to{\1c&HFFFFFF&} look cool. Music off.
+Dialogue: 0,0:01:15.55,0:01:15.84,Cap,,0,0,0,,to {\1c&H00FFFF&}look{\1c&HFFFFFF&} cool. Music off.
+Dialogue: 0,0:01:15.84,0:01:16.23,Cap,,0,0,0,,to look {\1c&H00FFFF&}cool.{\1c&HFFFFFF&} Music off.
+Dialogue: 0,0:01:16.23,0:01:16.58,Cap,,0,0,0,,to look cool. {\1c&H00FFFF&}Music{\1c&HFFFFFF&} off.
+Dialogue: 0,0:01:16.58,0:01:16.92,Cap,,0,0,0,,to look cool. Music {\1c&H00FFFF&}off.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:16.92,0:01:17.17,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} waved a hand in front of
+Dialogue: 0,0:01:17.17,0:01:17.51,Cap,,0,0,0,,She {\1c&H00FFFF&}waved{\1c&HFFFFFF&} a hand in front of
+Dialogue: 0,0:01:17.51,0:01:17.66,Cap,,0,0,0,,She waved {\1c&H00FFFF&}a{\1c&HFFFFFF&} hand in front of
+Dialogue: 0,0:01:17.66,0:01:17.96,Cap,,0,0,0,,She waved a {\1c&H00FFFF&}hand{\1c&HFFFFFF&} in front of
+Dialogue: 0,0:01:17.96,0:01:18.16,Cap,,0,0,0,,She waved a hand {\1c&H00FFFF&}in{\1c&HFFFFFF&} front of
+Dialogue: 0,0:01:18.16,0:01:18.50,Cap,,0,0,0,,She waved a hand in {\1c&H00FFFF&}front{\1c&HFFFFFF&} of
+Dialogue: 0,0:01:18.50,0:01:18.70,Cap,,0,0,0,,She waved a hand in front {\1c&H00FFFF&}of{\1c&HFFFFFF&}
+Dialogue: 0,0:01:18.70,0:01:18.90,Cap,,0,0,0,,{\1c&H00FFFF&}my{\1c&HFFFFFF&} face.
+Dialogue: 0,0:01:18.90,0:01:19.29,Cap,,0,0,0,,my {\1c&H00FFFF&}face.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:19.50,0:01:19.75,Cap,,0,0,0,,{\1c&H00FFFF&}"Can{\1c&HFFFFFF&} you even hear me in those?"
+Dialogue: 0,0:01:19.75,0:01:20.00,Cap,,0,0,0,,"Can {\1c&H00FFFF&}you{\1c&HFFFFFF&} even hear me in those?"
+Dialogue: 0,0:01:20.00,0:01:20.30,Cap,,0,0,0,,"Can you {\1c&H00FFFF&}even{\1c&HFFFFFF&} hear me in those?"
+Dialogue: 0,0:01:20.30,0:01:20.59,Cap,,0,0,0,,"Can you even {\1c&H00FFFF&}hear{\1c&HFFFFFF&} me in those?"
+Dialogue: 0,0:01:20.59,0:01:20.80,Cap,,0,0,0,,"Can you even hear {\1c&H00FFFF&}me{\1c&HFFFFFF&} in those?"
+Dialogue: 0,0:01:20.80,0:01:21.00,Cap,,0,0,0,,"Can you even hear me {\1c&H00FFFF&}in{\1c&HFFFFFF&} those?"
+Dialogue: 0,0:01:21.00,0:01:21.34,Cap,,0,0,0,,"Can you even hear me in {\1c&H00FFFF&}those?"{\1c&HFFFFFF&}
+Dialogue: 0,0:01:21.34,0:01:21.59,Cap,,0,0,0,,{\1c&H00FFFF&}And{\1c&HFFFFFF&} I shook my head.
+Dialogue: 0,0:01:21.59,0:01:21.75,Cap,,0,0,0,,And {\1c&H00FFFF&}I{\1c&HFFFFFF&} shook my head.
+Dialogue: 0,0:01:21.75,0:01:22.09,Cap,,0,0,0,,And I {\1c&H00FFFF&}shook{\1c&HFFFFFF&} my head.
+Dialogue: 0,0:01:22.09,0:01:22.29,Cap,,0,0,0,,And I shook {\1c&H00FFFF&}my{\1c&HFFFFFF&} head.
+Dialogue: 0,0:01:22.29,0:01:22.69,Cap,,0,0,0,,And I shook my {\1c&H00FFFF&}head.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:22.69,0:01:22.98,Cap,,0,0,0,,{\1c&H00FFFF&}No.{\1c&HFFFFFF&} Can't hear.
+Dialogue: 0,0:01:22.98,0:01:23.33,Cap,,0,0,0,,No. {\1c&H00FFFF&}Can't{\1c&HFFFFFF&} hear.
+Dialogue: 0,0:01:23.33,0:01:23.72,Cap,,0,0,0,,No. Can't {\1c&H00FFFF&}hear.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:23.93,0:01:24.40,Cap,,0,0,0,,{\1c&H00FFFF&}Sorry.{\1c&HFFFFFF&} If she thought I couldn't hear,
+Dialogue: 0,0:01:24.40,0:01:24.61,Cap,,0,0,0,,Sorry. {\1c&H00FFFF&}If{\1c&HFFFFFF&} she thought I couldn't hear,
+Dialogue: 0,0:01:24.61,0:01:24.87,Cap,,0,0,0,,Sorry. If {\1c&H00FFFF&}she{\1c&HFFFFFF&} thought I couldn't hear,
+Dialogue: 0,0:01:24.87,0:01:25.34,Cap,,0,0,0,,Sorry. If she {\1c&H00FFFF&}thought{\1c&HFFFFFF&} I couldn't hear,
+Dialogue: 0,0:01:25.34,0:01:25.50,Cap,,0,0,0,,Sorry. If she thought {\1c&H00FFFF&}I{\1c&HFFFFFF&} couldn't hear,
+Dialogue: 0,0:01:25.50,0:01:26.02,Cap,,0,0,0,,Sorry. If she thought I {\1c&H00FFFF&}couldn't{\1c&HFFFFFF&} hear,
+Dialogue: 0,0:01:26.02,0:01:26.37,Cap,,0,0,0,,Sorry. If she thought I couldn't {\1c&H00FFFF&}hear,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:26.37,0:01:26.54,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} couldn't say anything stupid.
+Dialogue: 0,0:01:26.54,0:01:27.05,Cap,,0,0,0,,I {\1c&H00FFFF&}couldn't{\1c&HFFFFFF&} say anything stupid.
+Dialogue: 0,0:01:27.05,0:01:27.32,Cap,,0,0,0,,I couldn't {\1c&H00FFFF&}say{\1c&HFFFFFF&} anything stupid.
+Dialogue: 0,0:01:27.32,0:01:27.83,Cap,,0,0,0,,I couldn't say {\1c&H00FFFF&}anything{\1c&HFFFFFF&} stupid.
+Dialogue: 0,0:01:27.83,0:01:28.35,Cap,,0,0,0,,I couldn't say anything {\1c&H00FFFF&}stupid.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:28.35,0:01:28.61,Cap,,0,0,0,,{\1c&H00FFFF&}Her{\1c&HFFFFFF&} whole face relaxed.
+Dialogue: 0,0:01:28.61,0:01:28.98,Cap,,0,0,0,,Her {\1c&H00FFFF&}whole{\1c&HFFFFFF&} face relaxed.
+Dialogue: 0,0:01:28.98,0:01:29.29,Cap,,0,0,0,,Her whole {\1c&H00FFFF&}face{\1c&HFFFFFF&} relaxed.
+Dialogue: 0,0:01:29.29,0:01:29.86,Cap,,0,0,0,,Her whole face {\1c&H00FFFF&}relaxed.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:30.07,0:01:30.31,Cap,,0,0,0,,{\1c&H00FFFF&}"Oh,{\1c&HFFFFFF&} thank god," she said.
+Dialogue: 0,0:01:30.31,0:01:30.66,Cap,,0,0,0,,"Oh, {\1c&H00FFFF&}thank{\1c&HFFFFFF&} god," she said.
+Dialogue: 0,0:01:30.66,0:01:30.92,Cap,,0,0,0,,"Oh, thank {\1c&H00FFFF&}god,"{\1c&HFFFFFF&} she said.
+Dialogue: 0,0:01:30.92,0:01:31.17,Cap,,0,0,0,,"Oh, thank god," {\1c&H00FFFF&}she{\1c&HFFFFFF&} said.
+Dialogue: 0,0:01:31.17,0:01:31.57,Cap,,0,0,0,,"Oh, thank god," she {\1c&H00FFFF&}said.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:31.57,0:01:31.87,Cap,,0,0,0,,{\1c&H00FFFF&}"Then{\1c&HFFFFFF&} I can talk properly." I have
+Dialogue: 0,0:01:31.87,0:01:32.03,Cap,,0,0,0,,"Then {\1c&H00FFFF&}I{\1c&HFFFFFF&} can talk properly." I have
+Dialogue: 0,0:01:32.03,0:01:32.28,Cap,,0,0,0,,"Then I {\1c&H00FFFF&}can{\1c&HFFFFFF&} talk properly." I have
+Dialogue: 0,0:01:32.28,0:01:32.59,Cap,,0,0,0,,"Then I can {\1c&H00FFFF&}talk{\1c&HFFFFFF&} properly." I have
+Dialogue: 0,0:01:32.59,0:01:33.08,Cap,,0,0,0,,"Then I can talk {\1c&H00FFFF&}properly."{\1c&HFFFFFF&} I have
+Dialogue: 0,0:01:33.08,0:01:33.24,Cap,,0,0,0,,"Then I can talk properly." {\1c&H00FFFF&}I{\1c&HFFFFFF&} have
+Dialogue: 0,0:01:33.24,0:01:33.54,Cap,,0,0,0,,"Then I can talk properly." I {\1c&H00FFFF&}have{\1c&HFFFFFF&}
+Dialogue: 0,0:01:33.54,0:01:33.89,Cap,,0,0,0,,{\1c&H00FFFF&}never{\1c&HFFFFFF&} made a worse decision faster.
+Dialogue: 0,0:01:33.89,0:01:34.20,Cap,,0,0,0,,never {\1c&H00FFFF&}made{\1c&HFFFFFF&} a worse decision faster.
+Dialogue: 0,0:01:34.20,0:01:34.35,Cap,,0,0,0,,never made {\1c&H00FFFF&}a{\1c&HFFFFFF&} worse decision faster.
+Dialogue: 0,0:01:34.35,0:01:34.70,Cap,,0,0,0,,never made a {\1c&H00FFFF&}worse{\1c&HFFFFFF&} decision faster.
+Dialogue: 0,0:01:34.70,0:01:35.20,Cap,,0,0,0,,never made a worse {\1c&H00FFFF&}decision{\1c&HFFFFFF&} faster.
+Dialogue: 0,0:01:35.20,0:01:35.70,Cap,,0,0,0,,never made a worse decision {\1c&H00FFFF&}faster.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:35.91,0:01:36.23,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} she fixed my collar, brushed my
+Dialogue: 0,0:01:36.23,0:01:36.50,Cap,,0,0,0,,Then {\1c&H00FFFF&}she{\1c&HFFFFFF&} fixed my collar, brushed my
+Dialogue: 0,0:01:36.50,0:01:36.88,Cap,,0,0,0,,Then she {\1c&H00FFFF&}fixed{\1c&HFFFFFF&} my collar, brushed my
+Dialogue: 0,0:01:36.88,0:01:37.10,Cap,,0,0,0,,Then she fixed {\1c&H00FFFF&}my{\1c&HFFFFFF&} collar, brushed my
+Dialogue: 0,0:01:37.10,0:01:37.57,Cap,,0,0,0,,Then she fixed my {\1c&H00FFFF&}collar,{\1c&HFFFFFF&} brushed my
+Dialogue: 0,0:01:37.57,0:01:38.05,Cap,,0,0,0,,Then she fixed my collar, {\1c&H00FFFF&}brushed{\1c&HFFFFFF&} my
+Dialogue: 0,0:01:38.05,0:01:38.27,Cap,,0,0,0,,Then she fixed my collar, brushed {\1c&H00FFFF&}my{\1c&HFFFFFF&}
+Dialogue: 0,0:01:38.27,0:01:38.64,Cap,,0,0,0,,{\1c&H00FFFF&}hand,{\1c&HFFFFFF&} and left hers swinging next to
+Dialogue: 0,0:01:38.64,0:01:38.91,Cap,,0,0,0,,hand, {\1c&H00FFFF&}and{\1c&HFFFFFF&} left hers swinging next to
+Dialogue: 0,0:01:38.91,0:01:39.23,Cap,,0,0,0,,hand, and {\1c&H00FFFF&}left{\1c&HFFFFFF&} hers swinging next to
+Dialogue: 0,0:01:39.23,0:01:39.56,Cap,,0,0,0,,hand, and left {\1c&H00FFFF&}hers{\1c&HFFFFFF&} swinging next to
+Dialogue: 0,0:01:39.56,0:01:40.09,Cap,,0,0,0,,hand, and left hers {\1c&H00FFFF&}swinging{\1c&HFFFFFF&} next to
+Dialogue: 0,0:01:40.09,0:01:40.41,Cap,,0,0,0,,hand, and left hers swinging {\1c&H00FFFF&}next{\1c&HFFFFFF&} to
+Dialogue: 0,0:01:40.41,0:01:40.63,Cap,,0,0,0,,hand, and left hers swinging next {\1c&H00FFFF&}to{\1c&HFFFFFF&}
+Dialogue: 0,0:01:40.63,0:01:41.06,Cap,,0,0,0,,{\1c&H00FFFF&}mine.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:41.27,0:01:41.45,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} negotiated with my heartbeat like a
+Dialogue: 0,0:01:41.45,0:01:42.13,Cap,,0,0,0,,I {\1c&H00FFFF&}negotiated{\1c&HFFFFFF&} with my heartbeat like a
+Dialogue: 0,0:01:42.13,0:01:42.47,Cap,,0,0,0,,I negotiated {\1c&H00FFFF&}with{\1c&HFFFFFF&} my heartbeat like a
+Dialogue: 0,0:01:42.47,0:01:42.71,Cap,,0,0,0,,I negotiated with {\1c&H00FFFF&}my{\1c&HFFFFFF&} heartbeat like a
+Dialogue: 0,0:01:42.71,0:01:43.33,Cap,,0,0,0,,I negotiated with my {\1c&H00FFFF&}heartbeat{\1c&HFFFFFF&} like a
+Dialogue: 0,0:01:43.33,0:01:43.67,Cap,,0,0,0,,I negotiated with my heartbeat {\1c&H00FFFF&}like{\1c&HFFFFFF&} a
+Dialogue: 0,0:01:43.67,0:01:43.85,Cap,,0,0,0,,I negotiated with my heartbeat like {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:01:43.85,0:01:44.36,Cap,,0,0,0,,{\1c&H00FFFF&}hostage{\1c&HFFFFFF&} situation.
+Dialogue: 0,0:01:44.36,0:01:45.09,Cap,,0,0,0,,hostage {\1c&H00FFFF&}situation.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:45.79,0:01:46.05,Cap,,0,0,0,,{\1c&H00FFFF&}Day{\1c&HFFFFFF&} three, you already know.
+Dialogue: 0,0:01:46.05,0:01:46.45,Cap,,0,0,0,,Day {\1c&H00FFFF&}three,{\1c&HFFFFFF&} you already know.
+Dialogue: 0,0:01:46.45,0:01:46.71,Cap,,0,0,0,,Day three, {\1c&H00FFFF&}you{\1c&HFFFFFF&} already know.
+Dialogue: 0,0:01:46.71,0:01:47.16,Cap,,0,0,0,,Day three, you {\1c&H00FFFF&}already{\1c&HFFFFFF&} know.
+Dialogue: 0,0:01:47.16,0:01:47.57,Cap,,0,0,0,,Day three, you already {\1c&H00FFFF&}know.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:47.57,0:01:47.83,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} whispered "I love you" to a
+Dialogue: 0,0:01:47.83,0:01:48.39,Cap,,0,0,0,,She {\1c&H00FFFF&}whispered{\1c&HFFFFFF&} "I love you" to a
+Dialogue: 0,0:01:48.39,0:01:48.55,Cap,,0,0,0,,She whispered {\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you" to a
+Dialogue: 0,0:01:48.55,0:01:48.85,Cap,,0,0,0,,She whispered "I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you" to a
+Dialogue: 0,0:01:48.85,0:01:49.11,Cap,,0,0,0,,She whispered "I love {\1c&H00FFFF&}you"{\1c&HFFFFFF&} to a
+Dialogue: 0,0:01:49.11,0:01:49.32,Cap,,0,0,0,,She whispered "I love you" {\1c&H00FFFF&}to{\1c&HFFFFFF&} a
+Dialogue: 0,0:01:49.32,0:01:49.48,Cap,,0,0,0,,She whispered "I love you" to {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:01:49.48,0:01:49.74,Cap,,0,0,0,,{\1c&H00FFFF&}boy{\1c&HFFFFFF&} she thought was deaf to the
+Dialogue: 0,0:01:49.74,0:01:50.00,Cap,,0,0,0,,boy {\1c&H00FFFF&}she{\1c&HFFFFFF&} thought was deaf to the
+Dialogue: 0,0:01:50.00,0:01:50.46,Cap,,0,0,0,,boy she {\1c&H00FFFF&}thought{\1c&HFFFFFF&} was deaf to the
+Dialogue: 0,0:01:50.46,0:01:50.71,Cap,,0,0,0,,boy she thought {\1c&H00FFFF&}was{\1c&HFFFFFF&} deaf to the
+Dialogue: 0,0:01:50.71,0:01:51.02,Cap,,0,0,0,,boy she thought was {\1c&H00FFFF&}deaf{\1c&HFFFFFF&} to the
+Dialogue: 0,0:01:51.02,0:01:51.23,Cap,,0,0,0,,boy she thought was deaf {\1c&H00FFFF&}to{\1c&HFFFFFF&} the
+Dialogue: 0,0:01:51.23,0:01:51.49,Cap,,0,0,0,,boy she thought was deaf to {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:01:51.49,0:01:51.95,Cap,,0,0,0,,{\1c&H00FFFF&}world.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:52.16,0:01:52.33,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} told my best friend that night.
+Dialogue: 0,0:01:52.33,0:01:52.65,Cap,,0,0,0,,I {\1c&H00FFFF&}told{\1c&HFFFFFF&} my best friend that night.
+Dialogue: 0,0:01:52.65,0:01:52.87,Cap,,0,0,0,,I told {\1c&H00FFFF&}my{\1c&HFFFFFF&} best friend that night.
+Dialogue: 0,0:01:52.87,0:01:53.20,Cap,,0,0,0,,I told my {\1c&H00FFFF&}best{\1c&HFFFFFF&} friend that night.
+Dialogue: 0,0:01:53.20,0:01:53.63,Cap,,0,0,0,,I told my best {\1c&H00FFFF&}friend{\1c&HFFFFFF&} that night.
+Dialogue: 0,0:01:53.63,0:01:53.96,Cap,,0,0,0,,I told my best friend {\1c&H00FFFF&}that{\1c&HFFFFFF&} night.
+Dialogue: 0,0:01:53.96,0:01:54.44,Cap,,0,0,0,,I told my best friend that {\1c&H00FFFF&}night.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:54.44,0:01:54.66,Cap,,0,0,0,,{\1c&H00FFFF&}"So{\1c&HFFFFFF&} your crush confessed to you," he
+Dialogue: 0,0:01:54.66,0:01:54.99,Cap,,0,0,0,,"So {\1c&H00FFFF&}your{\1c&HFFFFFF&} crush confessed to you," he
+Dialogue: 0,0:01:54.99,0:01:55.37,Cap,,0,0,0,,"So your {\1c&H00FFFF&}crush{\1c&HFFFFFF&} confessed to you," he
+Dialogue: 0,0:01:55.37,0:01:55.96,Cap,,0,0,0,,"So your crush {\1c&H00FFFF&}confessed{\1c&HFFFFFF&} to you," he
+Dialogue: 0,0:01:55.96,0:01:56.18,Cap,,0,0,0,,"So your crush confessed {\1c&H00FFFF&}to{\1c&HFFFFFF&} you," he
+Dialogue: 0,0:01:56.18,0:01:56.46,Cap,,0,0,0,,"So your crush confessed to {\1c&H00FFFF&}you,"{\1c&HFFFFFF&} he
+Dialogue: 0,0:01:56.46,0:01:56.68,Cap,,0,0,0,,"So your crush confessed to you," {\1c&H00FFFF&}he{\1c&HFFFFFF&}
+Dialogue: 0,0:01:56.68,0:01:57.05,Cap,,0,0,0,,{\1c&H00FFFF&}said,{\1c&HFFFFFF&} "and your response was...
+Dialogue: 0,0:01:57.05,0:01:57.32,Cap,,0,0,0,,said, {\1c&H00FFFF&}"and{\1c&HFFFFFF&} your response was...
+Dialogue: 0,0:01:57.32,0:01:57.65,Cap,,0,0,0,,said, "and {\1c&H00FFFF&}your{\1c&HFFFFFF&} response was...
+Dialogue: 0,0:01:57.65,0:01:58.18,Cap,,0,0,0,,said, "and your {\1c&H00FFFF&}response{\1c&HFFFFFF&} was...
+Dialogue: 0,0:01:58.18,0:01:58.56,Cap,,0,0,0,,said, "and your response {\1c&H00FFFF&}was...{\1c&HFFFFFF&}
+Dialogue: 0,0:01:58.77,0:01:59.19,Cap,,0,0,0,,{\1c&H00FFFF&}walking."{\1c&HFFFFFF&} "I panicked!" "Bro, she's going to
+Dialogue: 0,0:01:59.19,0:01:59.34,Cap,,0,0,0,,walking." {\1c&H00FFFF&}"I{\1c&HFFFFFF&} panicked!" "Bro, she's going to
+Dialogue: 0,0:01:59.34,0:01:59.81,Cap,,0,0,0,,walking." "I {\1c&H00FFFF&}panicked!"{\1c&HFFFFFF&} "Bro, she's going to
+Dialogue: 0,0:01:59.81,0:02:00.08,Cap,,0,0,0,,walking." "I panicked!" {\1c&H00FFFF&}"Bro,{\1c&HFFFFFF&} she's going to
+Dialogue: 0,0:02:00.08,0:02:00.42,Cap,,0,0,0,,walking." "I panicked!" "Bro, {\1c&H00FFFF&}she's{\1c&HFFFFFF&} going to
+Dialogue: 0,0:02:00.42,0:02:00.75,Cap,,0,0,0,,walking." "I panicked!" "Bro, she's {\1c&H00FFFF&}going{\1c&HFFFFFF&} to
+Dialogue: 0,0:02:00.75,0:02:00.94,Cap,,0,0,0,,walking." "I panicked!" "Bro, she's going {\1c&H00FFFF&}to{\1c&HFFFFFF&}
+Dialogue: 0,0:02:00.94,0:02:01.18,Cap,,0,0,0,,{\1c&H00FFFF&}say{\1c&HFFFFFF&} it again tomorrow.
+Dialogue: 0,0:02:01.18,0:02:01.37,Cap,,0,0,0,,say {\1c&H00FFFF&}it{\1c&HFFFFFF&} again tomorrow.
+Dialogue: 0,0:02:01.37,0:02:01.70,Cap,,0,0,0,,say it {\1c&H00FFFF&}again{\1c&HFFFFFF&} tomorrow.
+Dialogue: 0,0:02:01.70,0:02:02.26,Cap,,0,0,0,,say it again {\1c&H00FFFF&}tomorrow.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:02.26,0:02:02.55,Cap,,0,0,0,,{\1c&H00FFFF&}What{\1c&HFFFFFF&} are you going to do, panic
+Dialogue: 0,0:02:02.55,0:02:02.78,Cap,,0,0,0,,What {\1c&H00FFFF&}are{\1c&HFFFFFF&} you going to do, panic
+Dialogue: 0,0:02:02.78,0:02:03.02,Cap,,0,0,0,,What are {\1c&H00FFFF&}you{\1c&HFFFFFF&} going to do, panic
+Dialogue: 0,0:02:03.02,0:02:03.35,Cap,,0,0,0,,What are you {\1c&H00FFFF&}going{\1c&HFFFFFF&} to do, panic
+Dialogue: 0,0:02:03.35,0:02:03.55,Cap,,0,0,0,,What are you going {\1c&H00FFFF&}to{\1c&HFFFFFF&} do, panic
+Dialogue: 0,0:02:03.55,0:02:03.78,Cap,,0,0,0,,What are you going to {\1c&H00FFFF&}do,{\1c&HFFFFFF&} panic
+Dialogue: 0,0:02:03.78,0:02:04.11,Cap,,0,0,0,,What are you going to do, {\1c&H00FFFF&}panic{\1c&HFFFFFF&}
+Dialogue: 0,0:02:04.11,0:02:04.85,Cap,,0,0,0,,{\1c&H00FFFF&}professionally?"{\1c&HFFFFFF&}
+Dialogue: 0,0:02:05.06,0:02:05.35,Cap,,0,0,0,,{\1c&H00FFFF&}Bro,{\1c&HFFFFFF&} you're not in the talking stage.
+Dialogue: 0,0:02:05.35,0:02:05.76,Cap,,0,0,0,,Bro, {\1c&H00FFFF&}you're{\1c&HFFFFFF&} not in the talking stage.
+Dialogue: 0,0:02:05.76,0:02:06.02,Cap,,0,0,0,,Bro, you're {\1c&H00FFFF&}not{\1c&HFFFFFF&} in the talking stage.
+Dialogue: 0,0:02:06.02,0:02:06.22,Cap,,0,0,0,,Bro, you're not {\1c&H00FFFF&}in{\1c&HFFFFFF&} the talking stage.
+Dialogue: 0,0:02:06.22,0:02:06.48,Cap,,0,0,0,,Bro, you're not in {\1c&H00FFFF&}the{\1c&HFFFFFF&} talking stage.
+Dialogue: 0,0:02:06.48,0:02:06.94,Cap,,0,0,0,,Bro, you're not in the {\1c&H00FFFF&}talking{\1c&HFFFFFF&} stage.
+Dialogue: 0,0:02:06.94,0:02:07.39,Cap,,0,0,0,,Bro, you're not in the talking {\1c&H00FFFF&}stage.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:07.39,0:02:07.80,Cap,,0,0,0,,{\1c&H00FFFF&}You're{\1c&HFFFFFF&} in the listening stage.
+Dialogue: 0,0:02:07.80,0:02:08.00,Cap,,0,0,0,,You're {\1c&H00FFFF&}in{\1c&HFFFFFF&} the listening stage.
+Dialogue: 0,0:02:08.00,0:02:08.26,Cap,,0,0,0,,You're in {\1c&H00FFFF&}the{\1c&HFFFFFF&} listening stage.
+Dialogue: 0,0:02:08.26,0:02:08.81,Cap,,0,0,0,,You're in the {\1c&H00FFFF&}listening{\1c&HFFFFFF&} stage.
+Dialogue: 0,0:02:08.81,0:02:09.27,Cap,,0,0,0,,You're in the listening {\1c&H00FFFF&}stage.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:09.27,0:02:09.92,Cap,,0,0,0,,{\1c&H00FFFF&}Literally.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:10.13,0:02:10.41,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} did. Every morning:
+Dialogue: 0,0:02:10.41,0:02:10.80,Cap,,0,0,0,,She {\1c&H00FFFF&}did.{\1c&HFFFFFF&} Every morning:
+Dialogue: 0,0:02:10.80,0:02:11.19,Cap,,0,0,0,,She did. {\1c&H00FFFF&}Every{\1c&HFFFFFF&} morning:
+Dialogue: 0,0:02:11.19,0:02:11.69,Cap,,0,0,0,,She did. Every {\1c&H00FFFF&}morning:{\1c&HFFFFFF&}
+Dialogue: 0,0:02:11.69,0:02:11.86,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you," then her entire day.
+Dialogue: 0,0:02:11.86,0:02:12.19,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you," then her entire day.
+Dialogue: 0,0:02:12.19,0:02:12.48,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you,"{\1c&HFFFFFF&} then her entire day.
+Dialogue: 0,0:02:12.48,0:02:12.81,Cap,,0,0,0,,"I love you," {\1c&H00FFFF&}then{\1c&HFFFFFF&} her entire day.
+Dialogue: 0,0:02:12.81,0:02:13.09,Cap,,0,0,0,,"I love you," then {\1c&H00FFFF&}her{\1c&HFFFFFF&} entire day.
+Dialogue: 0,0:02:13.09,0:02:13.53,Cap,,0,0,0,,"I love you," then her {\1c&H00FFFF&}entire{\1c&HFFFFFF&} day.
+Dialogue: 0,0:02:13.53,0:02:13.92,Cap,,0,0,0,,"I love you," then her entire {\1c&H00FFFF&}day.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:13.92,0:02:14.37,Cap,,0,0,0,,{\1c&H00FFFF&}Failed{\1c&HFFFFFF&} maths. Told her mom about me.
+Dialogue: 0,0:02:14.37,0:02:14.86,Cap,,0,0,0,,Failed {\1c&H00FFFF&}maths.{\1c&HFFFFFF&} Told her mom about me.
+Dialogue: 0,0:02:14.86,0:02:15.20,Cap,,0,0,0,,Failed maths. {\1c&H00FFFF&}Told{\1c&HFFFFFF&} her mom about me.
+Dialogue: 0,0:02:15.20,0:02:15.48,Cap,,0,0,0,,Failed maths. Told {\1c&H00FFFF&}her{\1c&HFFFFFF&} mom about me.
+Dialogue: 0,0:02:15.48,0:02:15.76,Cap,,0,0,0,,Failed maths. Told her {\1c&H00FFFF&}mom{\1c&HFFFFFF&} about me.
+Dialogue: 0,0:02:15.76,0:02:16.15,Cap,,0,0,0,,Failed maths. Told her mom {\1c&H00FFFF&}about{\1c&HFFFFFF&} me.
+Dialogue: 0,0:02:16.15,0:02:16.48,Cap,,0,0,0,,Failed maths. Told her mom about {\1c&H00FFFF&}me.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:16.69,0:02:16.95,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} soft-launched me to her mom before
+Dialogue: 0,0:02:16.95,0:02:17.65,Cap,,0,0,0,,She {\1c&H00FFFF&}soft-launched{\1c&HFFFFFF&} me to her mom before
+Dialogue: 0,0:02:17.65,0:02:17.86,Cap,,0,0,0,,She soft-launched {\1c&H00FFFF&}me{\1c&HFFFFFF&} to her mom before
+Dialogue: 0,0:02:17.86,0:02:18.06,Cap,,0,0,0,,She soft-launched me {\1c&H00FFFF&}to{\1c&HFFFFFF&} her mom before
+Dialogue: 0,0:02:18.06,0:02:18.32,Cap,,0,0,0,,She soft-launched me to {\1c&H00FFFF&}her{\1c&HFFFFFF&} mom before
+Dialogue: 0,0:02:18.32,0:02:18.58,Cap,,0,0,0,,She soft-launched me to her {\1c&H00FFFF&}mom{\1c&HFFFFFF&} before
+Dialogue: 0,0:02:18.58,0:02:18.98,Cap,,0,0,0,,She soft-launched me to her mom {\1c&H00FFFF&}before{\1c&HFFFFFF&}
+Dialogue: 0,0:02:18.98,0:02:19.14,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} even knew we were a thing.
+Dialogue: 0,0:02:19.14,0:02:19.44,Cap,,0,0,0,,I {\1c&H00FFFF&}even{\1c&HFFFFFF&} knew we were a thing.
+Dialogue: 0,0:02:19.44,0:02:19.75,Cap,,0,0,0,,I even {\1c&H00FFFF&}knew{\1c&HFFFFFF&} we were a thing.
+Dialogue: 0,0:02:19.75,0:02:19.96,Cap,,0,0,0,,I even knew {\1c&H00FFFF&}we{\1c&HFFFFFF&} were a thing.
+Dialogue: 0,0:02:19.96,0:02:20.26,Cap,,0,0,0,,I even knew we {\1c&H00FFFF&}were{\1c&HFFFFFF&} a thing.
+Dialogue: 0,0:02:20.26,0:02:20.42,Cap,,0,0,0,,I even knew we were {\1c&H00FFFF&}a{\1c&HFFFFFF&} thing.
+Dialogue: 0,0:02:20.42,0:02:20.87,Cap,,0,0,0,,I even knew we were a {\1c&H00FFFF&}thing.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:21.08,0:02:21.43,Cap,,0,0,0,,{\1c&H00FFFF&}One{\1c&HFFFFFF&} terrible song, sung badly into my
+Dialogue: 0,0:02:21.43,0:02:22.13,Cap,,0,0,0,,One {\1c&H00FFFF&}terrible{\1c&HFFFFFF&} song, sung badly into my
+Dialogue: 0,0:02:22.13,0:02:22.60,Cap,,0,0,0,,One terrible {\1c&H00FFFF&}song,{\1c&HFFFFFF&} sung badly into my
+Dialogue: 0,0:02:22.60,0:02:23.02,Cap,,0,0,0,,One terrible song, {\1c&H00FFFF&}sung{\1c&HFFFFFF&} badly into my
+Dialogue: 0,0:02:23.02,0:02:23.51,Cap,,0,0,0,,One terrible song, sung {\1c&H00FFFF&}badly{\1c&HFFFFFF&} into my
+Dialogue: 0,0:02:23.51,0:02:23.93,Cap,,0,0,0,,One terrible song, sung badly {\1c&H00FFFF&}into{\1c&HFFFFFF&} my
+Dialogue: 0,0:02:23.93,0:02:24.21,Cap,,0,0,0,,One terrible song, sung badly into {\1c&H00FFFF&}my{\1c&HFFFFFF&}
+Dialogue: 0,0:02:24.21,0:02:24.90,Cap,,0,0,0,,{\1c&H00FFFF&}earcup.{\1c&HFFFFFF&} Day six, hiccups attacked mid-confession.
+Dialogue: 0,0:02:24.90,0:02:25.26,Cap,,0,0,0,,earcup. {\1c&H00FFFF&}Day{\1c&HFFFFFF&} six, hiccups attacked mid-confession.
+Dialogue: 0,0:02:25.26,0:02:25.66,Cap,,0,0,0,,earcup. Day {\1c&H00FFFF&}six,{\1c&HFFFFFF&} hiccups attacked mid-confession.
+Dialogue: 0,0:02:25.66,0:02:26.29,Cap,,0,0,0,,earcup. Day six, {\1c&H00FFFF&}hiccups{\1c&HFFFFFF&} attacked mid-confession.
+Dialogue: 0,0:02:26.29,0:02:26.98,Cap,,0,0,0,,earcup. Day six, hiccups {\1c&H00FFFF&}attacked{\1c&HFFFFFF&} mid-confession.
+Dialogue: 0,0:02:26.98,0:02:28.14,Cap,,0,0,0,,earcup. Day six, hiccups attacked {\1c&H00FFFF&}mid-confession.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:28.14,0:02:28.36,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love—" HIC. "—you." She giggled.
+Dialogue: 0,0:02:28.36,0:02:28.78,Cap,,0,0,0,,"I {\1c&H00FFFF&}love—"{\1c&HFFFFFF&} HIC. "—you." She giggled.
+Dialogue: 0,0:02:28.78,0:02:29.27,Cap,,0,0,0,,"I love—" {\1c&H00FFFF&}HIC.{\1c&HFFFFFF&} "—you." She giggled.
+Dialogue: 0,0:02:29.27,0:02:29.62,Cap,,0,0,0,,"I love—" HIC. {\1c&H00FFFF&}"—you."{\1c&HFFFFFF&} She giggled.
+Dialogue: 0,0:02:29.62,0:02:29.97,Cap,,0,0,0,,"I love—" HIC. "—you." {\1c&H00FFFF&}She{\1c&HFFFFFF&} giggled.
+Dialogue: 0,0:02:29.97,0:02:30.73,Cap,,0,0,0,,"I love—" HIC. "—you." She {\1c&H00FFFF&}giggled.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:30.73,0:02:31.15,Cap,,0,0,0,,{\1c&H00FFFF&}"Even{\1c&HFFFFFF&} your hiccups answer me." If only
+Dialogue: 0,0:02:31.15,0:02:31.57,Cap,,0,0,0,,"Even {\1c&H00FFFF&}your{\1c&HFFFFFF&} hiccups answer me." If only
+Dialogue: 0,0:02:31.57,0:02:32.20,Cap,,0,0,0,,"Even your {\1c&H00FFFF&}hiccups{\1c&HFFFFFF&} answer me." If only
+Dialogue: 0,0:02:32.20,0:02:32.75,Cap,,0,0,0,,"Even your hiccups {\1c&H00FFFF&}answer{\1c&HFFFFFF&} me." If only
+Dialogue: 0,0:02:32.75,0:02:33.04,Cap,,0,0,0,,"Even your hiccups answer {\1c&H00FFFF&}me."{\1c&HFFFFFF&} If only
+Dialogue: 0,0:02:33.04,0:02:33.32,Cap,,0,0,0,,"Even your hiccups answer me." {\1c&H00FFFF&}If{\1c&HFFFFFF&} only
+Dialogue: 0,0:02:33.32,0:02:33.74,Cap,,0,0,0,,"Even your hiccups answer me." If {\1c&H00FFFF&}only{\1c&HFFFFFF&}
+Dialogue: 0,0:02:33.74,0:02:34.09,Cap,,0,0,0,,{\1c&H00FFFF&}she{\1c&HFFFFFF&} knew.
+Dialogue: 0,0:02:34.09,0:02:34.65,Cap,,0,0,0,,she {\1c&H00FFFF&}knew.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:34.86,0:02:35.16,Cap,,0,0,0,,{\1c&H00FFFF&}Some{\1c&HFFFFFF&} days she fed me tiffin off
+Dialogue: 0,0:02:35.16,0:02:35.47,Cap,,0,0,0,,Some {\1c&H00FFFF&}days{\1c&HFFFFFF&} she fed me tiffin off
+Dialogue: 0,0:02:35.47,0:02:35.73,Cap,,0,0,0,,Some days {\1c&H00FFFF&}she{\1c&HFFFFFF&} fed me tiffin off
+Dialogue: 0,0:02:35.73,0:02:35.98,Cap,,0,0,0,,Some days she {\1c&H00FFFF&}fed{\1c&HFFFFFF&} me tiffin off
+Dialogue: 0,0:02:35.98,0:02:36.19,Cap,,0,0,0,,Some days she fed {\1c&H00FFFF&}me{\1c&HFFFFFF&} tiffin off
+Dialogue: 0,0:02:36.19,0:02:36.60,Cap,,0,0,0,,Some days she fed me {\1c&H00FFFF&}tiffin{\1c&HFFFFFF&} off
+Dialogue: 0,0:02:36.60,0:02:36.86,Cap,,0,0,0,,Some days she fed me tiffin {\1c&H00FFFF&}off{\1c&HFFFFFF&}
+Dialogue: 0,0:02:36.86,0:02:37.11,Cap,,0,0,0,,{\1c&H00FFFF&}her{\1c&HFFFFFF&} spoon in public, like we were
+Dialogue: 0,0:02:37.11,0:02:37.47,Cap,,0,0,0,,her {\1c&H00FFFF&}spoon{\1c&HFFFFFF&} in public, like we were
+Dialogue: 0,0:02:37.47,0:02:37.68,Cap,,0,0,0,,her spoon {\1c&H00FFFF&}in{\1c&HFFFFFF&} public, like we were
+Dialogue: 0,0:02:37.68,0:02:38.12,Cap,,0,0,0,,her spoon in {\1c&H00FFFF&}public,{\1c&HFFFFFF&} like we were
+Dialogue: 0,0:02:38.12,0:02:38.43,Cap,,0,0,0,,her spoon in public, {\1c&H00FFFF&}like{\1c&HFFFFFF&} we were
+Dialogue: 0,0:02:38.43,0:02:38.64,Cap,,0,0,0,,her spoon in public, like {\1c&H00FFFF&}we{\1c&HFFFFFF&} were
+Dialogue: 0,0:02:38.64,0:02:38.94,Cap,,0,0,0,,her spoon in public, like we {\1c&H00FFFF&}were{\1c&HFFFFFF&}
+Dialogue: 0,0:02:38.94,0:02:39.40,Cap,,0,0,0,,{\1c&H00FFFF&}already{\1c&HFFFFFF&} something.
+Dialogue: 0,0:02:39.40,0:02:40.05,Cap,,0,0,0,,already {\1c&H00FFFF&}something.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:40.26,0:02:40.59,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} came the park bench day.
+Dialogue: 0,0:02:40.59,0:02:40.92,Cap,,0,0,0,,Then {\1c&H00FFFF&}came{\1c&HFFFFFF&} the park bench day.
+Dialogue: 0,0:02:40.92,0:02:41.20,Cap,,0,0,0,,Then came {\1c&H00FFFF&}the{\1c&HFFFFFF&} park bench day.
+Dialogue: 0,0:02:41.20,0:02:41.53,Cap,,0,0,0,,Then came the {\1c&H00FFFF&}park{\1c&HFFFFFF&} bench day.
+Dialogue: 0,0:02:41.53,0:02:41.91,Cap,,0,0,0,,Then came the park {\1c&H00FFFF&}bench{\1c&HFFFFFF&} day.
+Dialogue: 0,0:02:41.91,0:02:42.29,Cap,,0,0,0,,Then came the park bench {\1c&H00FFFF&}day.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:42.29,0:02:42.57,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} patted her lap.
+Dialogue: 0,0:02:42.57,0:02:43.00,Cap,,0,0,0,,She {\1c&H00FFFF&}patted{\1c&HFFFFFF&} her lap.
+Dialogue: 0,0:02:43.00,0:02:43.28,Cap,,0,0,0,,She patted {\1c&H00FFFF&}her{\1c&HFFFFFF&} lap.
+Dialogue: 0,0:02:43.28,0:02:43.66,Cap,,0,0,0,,She patted her {\1c&H00FFFF&}lap.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:43.66,0:02:43.94,Cap,,0,0,0,,{\1c&H00FFFF&}"You{\1c&HFFFFFF&} look dead. Sleep here, headphone boy.
+Dialogue: 0,0:02:43.94,0:02:44.27,Cap,,0,0,0,,"You {\1c&H00FFFF&}look{\1c&HFFFFFF&} dead. Sleep here, headphone boy.
+Dialogue: 0,0:02:44.27,0:02:44.71,Cap,,0,0,0,,"You look {\1c&H00FFFF&}dead.{\1c&HFFFFFF&} Sleep here, headphone boy.
+Dialogue: 0,0:02:44.71,0:02:45.09,Cap,,0,0,0,,"You look dead. {\1c&H00FFFF&}Sleep{\1c&HFFFFFF&} here, headphone boy.
+Dialogue: 0,0:02:45.09,0:02:45.46,Cap,,0,0,0,,"You look dead. Sleep {\1c&H00FFFF&}here,{\1c&HFFFFFF&} headphone boy.
+Dialogue: 0,0:02:45.46,0:02:46.06,Cap,,0,0,0,,"You look dead. Sleep here, {\1c&H00FFFF&}headphone{\1c&HFFFFFF&} boy.
+Dialogue: 0,0:02:46.06,0:02:46.44,Cap,,0,0,0,,"You look dead. Sleep here, headphone {\1c&H00FFFF&}boy.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:46.65,0:02:46.99,Cap,,0,0,0,,{\1c&H00FFFF&}Five{\1c&HFFFFFF&} minutes." My head.
+Dialogue: 0,0:02:46.99,0:02:47.50,Cap,,0,0,0,,Five {\1c&H00FFFF&}minutes."{\1c&HFFFFFF&} My head.
+Dialogue: 0,0:02:47.50,0:02:47.74,Cap,,0,0,0,,Five minutes." {\1c&H00FFFF&}My{\1c&HFFFFFF&} head.
+Dialogue: 0,0:02:47.74,0:02:48.19,Cap,,0,0,0,,Five minutes." My {\1c&H00FFFF&}head.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:48.19,0:02:48.42,Cap,,0,0,0,,{\1c&H00FFFF&}On{\1c&HFFFFFF&} her lap. In public.
+Dialogue: 0,0:02:48.42,0:02:48.71,Cap,,0,0,0,,On {\1c&H00FFFF&}her{\1c&HFFFFFF&} lap. In public.
+Dialogue: 0,0:02:48.71,0:02:49.11,Cap,,0,0,0,,On her {\1c&H00FFFF&}lap.{\1c&HFFFFFF&} In public.
+Dialogue: 0,0:02:49.11,0:02:49.34,Cap,,0,0,0,,On her lap. {\1c&H00FFFF&}In{\1c&HFFFFFF&} public.
+Dialogue: 0,0:02:49.34,0:02:49.91,Cap,,0,0,0,,On her lap. In {\1c&H00FFFF&}public.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:49.91,0:02:50.08,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} lay down like a man defusing
+Dialogue: 0,0:02:50.08,0:02:50.37,Cap,,0,0,0,,I {\1c&H00FFFF&}lay{\1c&HFFFFFF&} down like a man defusing
+Dialogue: 0,0:02:50.37,0:02:50.72,Cap,,0,0,0,,I lay {\1c&H00FFFF&}down{\1c&HFFFFFF&} like a man defusing
+Dialogue: 0,0:02:50.72,0:02:51.06,Cap,,0,0,0,,I lay down {\1c&H00FFFF&}like{\1c&HFFFFFF&} a man defusing
+Dialogue: 0,0:02:51.06,0:02:51.24,Cap,,0,0,0,,I lay down like {\1c&H00FFFF&}a{\1c&HFFFFFF&} man defusing
+Dialogue: 0,0:02:51.24,0:02:51.52,Cap,,0,0,0,,I lay down like a {\1c&H00FFFF&}man{\1c&HFFFFFF&} defusing
+Dialogue: 0,0:02:51.52,0:02:52.09,Cap,,0,0,0,,I lay down like a man {\1c&H00FFFF&}defusing{\1c&HFFFFFF&}
+Dialogue: 0,0:02:52.09,0:02:52.27,Cap,,0,0,0,,{\1c&H00FFFF&}a{\1c&HFFFFFF&} bomb with his face.
+Dialogue: 0,0:02:52.27,0:02:52.61,Cap,,0,0,0,,a {\1c&H00FFFF&}bomb{\1c&HFFFFFF&} with his face.
+Dialogue: 0,0:02:52.61,0:02:52.95,Cap,,0,0,0,,a bomb {\1c&H00FFFF&}with{\1c&HFFFFFF&} his face.
+Dialogue: 0,0:02:52.95,0:02:53.24,Cap,,0,0,0,,a bomb with {\1c&H00FFFF&}his{\1c&HFFFFFF&} face.
+Dialogue: 0,0:02:53.24,0:02:53.69,Cap,,0,0,0,,a bomb with his {\1c&H00FFFF&}face.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:53.90,0:02:54.18,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} hummed, played with my hair, and
+Dialogue: 0,0:02:54.18,0:02:54.65,Cap,,0,0,0,,She {\1c&H00FFFF&}hummed,{\1c&HFFFFFF&} played with my hair, and
+Dialogue: 0,0:02:54.65,0:02:55.08,Cap,,0,0,0,,She hummed, {\1c&H00FFFF&}played{\1c&HFFFFFF&} with my hair, and
+Dialogue: 0,0:02:55.08,0:02:55.41,Cap,,0,0,0,,She hummed, played {\1c&H00FFFF&}with{\1c&HFFFFFF&} my hair, and
+Dialogue: 0,0:02:55.41,0:02:55.63,Cap,,0,0,0,,She hummed, played with {\1c&H00FFFF&}my{\1c&HFFFFFF&} hair, and
+Dialogue: 0,0:02:55.63,0:02:56.00,Cap,,0,0,0,,She hummed, played with my {\1c&H00FFFF&}hair,{\1c&HFFFFFF&} and
+Dialogue: 0,0:02:56.00,0:02:56.27,Cap,,0,0,0,,She hummed, played with my hair, {\1c&H00FFFF&}and{\1c&HFFFFFF&}
+Dialogue: 0,0:02:56.27,0:02:56.54,Cap,,0,0,0,,{\1c&H00FFFF&}for{\1c&HFFFFFF&} forty perfect seconds, I understood why
+Dialogue: 0,0:02:56.54,0:02:56.92,Cap,,0,0,0,,for {\1c&H00FFFF&}forty{\1c&HFFFFFF&} perfect seconds, I understood why
+Dialogue: 0,0:02:56.92,0:02:57.40,Cap,,0,0,0,,for forty {\1c&H00FFFF&}perfect{\1c&HFFFFFF&} seconds, I understood why
+Dialogue: 0,0:02:57.40,0:02:57.93,Cap,,0,0,0,,for forty perfect {\1c&H00FFFF&}seconds,{\1c&HFFFFFF&} I understood why
+Dialogue: 0,0:02:57.93,0:02:58.10,Cap,,0,0,0,,for forty perfect seconds, {\1c&H00FFFF&}I{\1c&HFFFFFF&} understood why
+Dialogue: 0,0:02:58.10,0:02:58.74,Cap,,0,0,0,,for forty perfect seconds, I {\1c&H00FFFF&}understood{\1c&HFFFFFF&} why
+Dialogue: 0,0:02:58.74,0:02:59.01,Cap,,0,0,0,,for forty perfect seconds, I understood {\1c&H00FFFF&}why{\1c&HFFFFFF&}
+Dialogue: 0,0:02:59.01,0:02:59.44,Cap,,0,0,0,,{\1c&H00FFFF&}people{\1c&HFFFFFF&} write poems.
+Dialogue: 0,0:02:59.44,0:02:59.82,Cap,,0,0,0,,people {\1c&H00FFFF&}write{\1c&HFFFFFF&} poems.
+Dialogue: 0,0:02:59.82,0:03:00.31,Cap,,0,0,0,,people write {\1c&H00FFFF&}poems.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:00.51,0:03:00.88,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} my stomach, which has never respected
+Dialogue: 0,0:03:00.88,0:03:01.13,Cap,,0,0,0,,Then {\1c&H00FFFF&}my{\1c&HFFFFFF&} stomach, which has never respected
+Dialogue: 0,0:03:01.13,0:03:01.72,Cap,,0,0,0,,Then my {\1c&H00FFFF&}stomach,{\1c&HFFFFFF&} which has never respected
+Dialogue: 0,0:03:01.72,0:03:02.14,Cap,,0,0,0,,Then my stomach, {\1c&H00FFFF&}which{\1c&HFFFFFF&} has never respected
+Dialogue: 0,0:03:02.14,0:03:02.45,Cap,,0,0,0,,Then my stomach, which {\1c&H00FFFF&}has{\1c&HFFFFFF&} never respected
+Dialogue: 0,0:03:02.45,0:03:02.87,Cap,,0,0,0,,Then my stomach, which has {\1c&H00FFFF&}never{\1c&HFFFFFF&} respected
+Dialogue: 0,0:03:02.87,0:03:03.53,Cap,,0,0,0,,Then my stomach, which has never {\1c&H00FFFF&}respected{\1c&HFFFFFF&}
+Dialogue: 0,0:03:03.53,0:03:03.83,Cap,,0,0,0,,{\1c&H00FFFF&}me,{\1c&HFFFFFF&} made a sound.
+Dialogue: 0,0:03:03.83,0:03:04.19,Cap,,0,0,0,,me, {\1c&H00FFFF&}made{\1c&HFFFFFF&} a sound.
+Dialogue: 0,0:03:04.19,0:03:04.38,Cap,,0,0,0,,me, made {\1c&H00FFFF&}a{\1c&HFFFFFF&} sound.
+Dialogue: 0,0:03:04.38,0:03:04.92,Cap,,0,0,0,,me, made a {\1c&H00FFFF&}sound.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:04.92,0:03:05.23,Cap,,0,0,0,,{\1c&H00FFFF&}Not{\1c&HFFFFFF&} loud. Worse.
+Dialogue: 0,0:03:05.23,0:03:05.71,Cap,,0,0,0,,Not {\1c&H00FFFF&}loud.{\1c&HFFFFFF&} Worse.
+Dialogue: 0,0:03:05.71,0:03:06.25,Cap,,0,0,0,,Not loud. {\1c&H00FFFF&}Worse.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:06.46,0:03:07.00,Cap,,0,0,0,,{\1c&H00FFFF&}Clear.{\1c&HFFFFFF&} In the silence.
+Dialogue: 0,0:03:07.00,0:03:07.25,Cap,,0,0,0,,Clear. {\1c&H00FFFF&}In{\1c&HFFFFFF&} the silence.
+Dialogue: 0,0:03:07.25,0:03:07.56,Cap,,0,0,0,,Clear. In {\1c&H00FFFF&}the{\1c&HFFFFFF&} silence.
+Dialogue: 0,0:03:07.56,0:03:08.22,Cap,,0,0,0,,Clear. In the {\1c&H00FFFF&}silence.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:08.22,0:03:08.46,Cap,,0,0,0,,{\1c&H00FFFF&}On{\1c&HFFFFFF&} her lap. I froze.
+Dialogue: 0,0:03:08.46,0:03:08.77,Cap,,0,0,0,,On {\1c&H00FFFF&}her{\1c&HFFFFFF&} lap. I froze.
+Dialogue: 0,0:03:08.77,0:03:09.19,Cap,,0,0,0,,On her {\1c&H00FFFF&}lap.{\1c&HFFFFFF&} I froze.
+Dialogue: 0,0:03:09.19,0:03:09.38,Cap,,0,0,0,,On her lap. {\1c&H00FFFF&}I{\1c&HFFFFFF&} froze.
+Dialogue: 0,0:03:09.38,0:03:09.92,Cap,,0,0,0,,On her lap. I {\1c&H00FFFF&}froze.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:09.92,0:03:10.40,Cap,,0,0,0,,{\1c&H00FFFF&}Statue{\1c&HFFFFFF&} mode. If I don't react, it
+Dialogue: 0,0:03:10.40,0:03:10.89,Cap,,0,0,0,,Statue {\1c&H00FFFF&}mode.{\1c&HFFFFFF&} If I don't react, it
+Dialogue: 0,0:03:10.89,0:03:11.13,Cap,,0,0,0,,Statue mode. {\1c&H00FFFF&}If{\1c&HFFFFFF&} I don't react, it
+Dialogue: 0,0:03:11.13,0:03:11.32,Cap,,0,0,0,,Statue mode. If {\1c&H00FFFF&}I{\1c&HFFFFFF&} don't react, it
+Dialogue: 0,0:03:11.32,0:03:11.74,Cap,,0,0,0,,Statue mode. If I {\1c&H00FFFF&}don't{\1c&HFFFFFF&} react, it
+Dialogue: 0,0:03:11.74,0:03:12.21,Cap,,0,0,0,,Statue mode. If I don't {\1c&H00FFFF&}react,{\1c&HFFFFFF&} it
+Dialogue: 0,0:03:12.21,0:03:12.46,Cap,,0,0,0,,Statue mode. If I don't react, {\1c&H00FFFF&}it{\1c&HFFFFFF&}
+Dialogue: 0,0:03:12.46,0:03:12.94,Cap,,0,0,0,,{\1c&H00FFFF&}didn't{\1c&HFFFFFF&} happen.
+Dialogue: 0,0:03:12.94,0:03:13.54,Cap,,0,0,0,,didn't {\1c&H00FFFF&}happen.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:13.75,0:03:14.05,Cap,,0,0,0,,{\1c&H00FFFF&}That{\1c&HFFFFFF&} was the plan.
+Dialogue: 0,0:03:14.05,0:03:14.29,Cap,,0,0,0,,That {\1c&H00FFFF&}was{\1c&HFFFFFF&} the plan.
+Dialogue: 0,0:03:14.29,0:03:14.54,Cap,,0,0,0,,That was {\1c&H00FFFF&}the{\1c&HFFFFFF&} plan.
+Dialogue: 0,0:03:14.54,0:03:14.93,Cap,,0,0,0,,That was the {\1c&H00FFFF&}plan.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:14.93,0:03:15.18,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} shook with silent laughter, leaned to
+Dialogue: 0,0:03:15.18,0:03:15.52,Cap,,0,0,0,,She {\1c&H00FFFF&}shook{\1c&HFFFFFF&} with silent laughter, leaned to
+Dialogue: 0,0:03:15.52,0:03:15.81,Cap,,0,0,0,,She shook {\1c&H00FFFF&}with{\1c&HFFFFFF&} silent laughter, leaned to
+Dialogue: 0,0:03:15.81,0:03:16.20,Cap,,0,0,0,,She shook with {\1c&H00FFFF&}silent{\1c&HFFFFFF&} laughter, leaned to
+Dialogue: 0,0:03:16.20,0:03:16.72,Cap,,0,0,0,,She shook with silent {\1c&H00FFFF&}laughter,{\1c&HFFFFFF&} leaned to
+Dialogue: 0,0:03:16.72,0:03:17.11,Cap,,0,0,0,,She shook with silent laughter, {\1c&H00FFFF&}leaned{\1c&HFFFFFF&} to
+Dialogue: 0,0:03:17.11,0:03:17.31,Cap,,0,0,0,,She shook with silent laughter, leaned {\1c&H00FFFF&}to{\1c&HFFFFFF&}
+Dialogue: 0,0:03:17.31,0:03:17.51,Cap,,0,0,0,,{\1c&H00FFFF&}my{\1c&HFFFFFF&} earcup, and whispered, "I heard that."
+Dialogue: 0,0:03:17.51,0:03:17.94,Cap,,0,0,0,,my {\1c&H00FFFF&}earcup,{\1c&HFFFFFF&} and whispered, "I heard that."
+Dialogue: 0,0:03:17.94,0:03:18.19,Cap,,0,0,0,,my earcup, {\1c&H00FFFF&}and{\1c&HFFFFFF&} whispered, "I heard that."
+Dialogue: 0,0:03:18.19,0:03:18.76,Cap,,0,0,0,,my earcup, and {\1c&H00FFFF&}whispered,{\1c&HFFFFFF&} "I heard that."
+Dialogue: 0,0:03:18.76,0:03:18.91,Cap,,0,0,0,,my earcup, and whispered, {\1c&H00FFFF&}"I{\1c&HFFFFFF&} heard that."
+Dialogue: 0,0:03:18.91,0:03:19.25,Cap,,0,0,0,,my earcup, and whispered, "I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} that."
+Dialogue: 0,0:03:19.25,0:03:19.54,Cap,,0,0,0,,my earcup, and whispered, "I heard {\1c&H00FFFF&}that."{\1c&HFFFFFF&}
+Dialogue: 0,0:03:19.75,0:03:20.02,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} thought I couldn't hear her teasing
+Dialogue: 0,0:03:20.02,0:03:20.50,Cap,,0,0,0,,She {\1c&H00FFFF&}thought{\1c&HFFFFFF&} I couldn't hear her teasing
+Dialogue: 0,0:03:20.50,0:03:20.67,Cap,,0,0,0,,She thought {\1c&H00FFFF&}I{\1c&HFFFFFF&} couldn't hear her teasing
+Dialogue: 0,0:03:20.67,0:03:21.20,Cap,,0,0,0,,She thought I {\1c&H00FFFF&}couldn't{\1c&HFFFFFF&} hear her teasing
+Dialogue: 0,0:03:21.20,0:03:21.52,Cap,,0,0,0,,She thought I couldn't {\1c&H00FFFF&}hear{\1c&HFFFFFF&} her teasing
+Dialogue: 0,0:03:21.52,0:03:21.79,Cap,,0,0,0,,She thought I couldn't hear {\1c&H00FFFF&}her{\1c&HFFFFFF&} teasing
+Dialogue: 0,0:03:21.79,0:03:22.27,Cap,,0,0,0,,She thought I couldn't hear her {\1c&H00FFFF&}teasing{\1c&HFFFFFF&}
+Dialogue: 0,0:03:22.27,0:03:22.60,Cap,,0,0,0,,{\1c&H00FFFF&}me.{\1c&HFFFFFF&} I heard it in my soul.
+Dialogue: 0,0:03:22.60,0:03:22.76,Cap,,0,0,0,,me. {\1c&H00FFFF&}I{\1c&HFFFFFF&} heard it in my soul.
+Dialogue: 0,0:03:22.76,0:03:23.14,Cap,,0,0,0,,me. I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} it in my soul.
+Dialogue: 0,0:03:23.14,0:03:23.36,Cap,,0,0,0,,me. I heard {\1c&H00FFFF&}it{\1c&HFFFFFF&} in my soul.
+Dialogue: 0,0:03:23.36,0:03:23.57,Cap,,0,0,0,,me. I heard it {\1c&H00FFFF&}in{\1c&HFFFFFF&} my soul.
+Dialogue: 0,0:03:23.57,0:03:23.79,Cap,,0,0,0,,me. I heard it in {\1c&H00FFFF&}my{\1c&HFFFFFF&} soul.
+Dialogue: 0,0:03:23.79,0:03:24.22,Cap,,0,0,0,,me. I heard it in my {\1c&H00FFFF&}soul.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:24.43,0:03:24.76,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} I sat up.
+Dialogue: 0,0:03:24.76,0:03:24.93,Cap,,0,0,0,,Then {\1c&H00FFFF&}I{\1c&HFFFFFF&} sat up.
+Dialogue: 0,0:03:24.93,0:03:25.20,Cap,,0,0,0,,Then I {\1c&H00FFFF&}sat{\1c&HFFFFFF&} up.
+Dialogue: 0,0:03:25.20,0:03:25.53,Cap,,0,0,0,,Then I sat {\1c&H00FFFF&}up.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:25.53,0:03:25.81,Cap,,0,0,0,,{\1c&H00FFFF&}I'd{\1c&HFFFFFF&} drooled on her lap too.
+Dialogue: 0,0:03:25.81,0:03:26.29,Cap,,0,0,0,,I'd {\1c&H00FFFF&}drooled{\1c&HFFFFFF&} on her lap too.
+Dialogue: 0,0:03:26.29,0:03:26.52,Cap,,0,0,0,,I'd drooled {\1c&H00FFFF&}on{\1c&HFFFFFF&} her lap too.
+Dialogue: 0,0:03:26.52,0:03:26.79,Cap,,0,0,0,,I'd drooled on {\1c&H00FFFF&}her{\1c&HFFFFFF&} lap too.
+Dialogue: 0,0:03:26.79,0:03:27.07,Cap,,0,0,0,,I'd drooled on her {\1c&H00FFFF&}lap{\1c&HFFFFFF&} too.
+Dialogue: 0,0:03:27.07,0:03:27.45,Cap,,0,0,0,,I'd drooled on her lap {\1c&H00FFFF&}too.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:27.45,0:03:28.04,Cap,,0,0,0,,{\1c&H00FFFF&}"Headphone{\1c&HFFFFFF&} boy drools." I wanted the bench
+Dialogue: 0,0:03:28.04,0:03:28.32,Cap,,0,0,0,,"Headphone {\1c&H00FFFF&}boy{\1c&HFFFFFF&} drools." I wanted the bench
+Dialogue: 0,0:03:28.32,0:03:28.75,Cap,,0,0,0,,"Headphone boy {\1c&H00FFFF&}drools."{\1c&HFFFFFF&} I wanted the bench
+Dialogue: 0,0:03:28.75,0:03:28.92,Cap,,0,0,0,,"Headphone boy drools." {\1c&H00FFFF&}I{\1c&HFFFFFF&} wanted the bench
+Dialogue: 0,0:03:28.92,0:03:29.36,Cap,,0,0,0,,"Headphone boy drools." I {\1c&H00FFFF&}wanted{\1c&HFFFFFF&} the bench
+Dialogue: 0,0:03:29.36,0:03:29.63,Cap,,0,0,0,,"Headphone boy drools." I wanted {\1c&H00FFFF&}the{\1c&HFFFFFF&} bench
+Dialogue: 0,0:03:29.63,0:03:30.01,Cap,,0,0,0,,"Headphone boy drools." I wanted the {\1c&H00FFFF&}bench{\1c&HFFFFFF&}
+Dialogue: 0,0:03:30.01,0:03:30.24,Cap,,0,0,0,,{\1c&H00FFFF&}to{\1c&HFFFFFF&} eat me.
+Dialogue: 0,0:03:30.24,0:03:30.51,Cap,,0,0,0,,to {\1c&H00FFFF&}eat{\1c&HFFFFFF&} me.
+Dialogue: 0,0:03:30.51,0:03:30.84,Cap,,0,0,0,,to eat {\1c&H00FFFF&}me.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:31.05,0:03:31.43,Cap,,0,0,0,,{\1c&H00FFFF&}Daily{\1c&HFFFFFF&} confessions, lap privileges, tiffin off her
+Dialogue: 0,0:03:31.43,0:03:32.18,Cap,,0,0,0,,Daily {\1c&H00FFFF&}confessions,{\1c&HFFFFFF&} lap privileges, tiffin off her
+Dialogue: 0,0:03:32.18,0:03:32.45,Cap,,0,0,0,,Daily confessions, {\1c&H00FFFF&}lap{\1c&HFFFFFF&} privileges, tiffin off her
+Dialogue: 0,0:03:32.45,0:03:33.15,Cap,,0,0,0,,Daily confessions, lap {\1c&H00FFFF&}privileges,{\1c&HFFFFFF&} tiffin off her
+Dialogue: 0,0:03:33.15,0:03:33.58,Cap,,0,0,0,,Daily confessions, lap privileges, {\1c&H00FFFF&}tiffin{\1c&HFFFFFF&} off her
+Dialogue: 0,0:03:33.58,0:03:33.86,Cap,,0,0,0,,Daily confessions, lap privileges, tiffin {\1c&H00FFFF&}off{\1c&HFFFFFF&} her
+Dialogue: 0,0:03:33.86,0:03:34.14,Cap,,0,0,0,,Daily confessions, lap privileges, tiffin off {\1c&H00FFFF&}her{\1c&HFFFFFF&}
+Dialogue: 0,0:03:34.14,0:03:34.52,Cap,,0,0,0,,{\1c&H00FFFF&}spoon{\1c&HFFFFFF&} — and I was still acting
+Dialogue: 0,0:03:34.52,0:03:34.64,Cap,,0,0,0,,spoon {\1c&H00FFFF&}—{\1c&HFFFFFF&} and I was still acting
+Dialogue: 0,0:03:34.64,0:03:34.91,Cap,,0,0,0,,spoon — {\1c&H00FFFF&}and{\1c&HFFFFFF&} I was still acting
+Dialogue: 0,0:03:34.91,0:03:35.08,Cap,,0,0,0,,spoon — and {\1c&H00FFFF&}I{\1c&HFFFFFF&} was still acting
+Dialogue: 0,0:03:35.08,0:03:35.36,Cap,,0,0,0,,spoon — and I {\1c&H00FFFF&}was{\1c&HFFFFFF&} still acting
+Dialogue: 0,0:03:35.36,0:03:35.74,Cap,,0,0,0,,spoon — and I was {\1c&H00FFFF&}still{\1c&HFFFFFF&} acting
+Dialogue: 0,0:03:35.74,0:03:36.18,Cap,,0,0,0,,spoon — and I was still {\1c&H00FFFF&}acting{\1c&HFFFFFF&}
+Dialogue: 0,0:03:36.18,0:03:36.51,Cap,,0,0,0,,{\1c&H00FFFF&}like{\1c&HFFFFFF&} an NPC.
+Dialogue: 0,0:03:36.51,0:03:36.73,Cap,,0,0,0,,like {\1c&H00FFFF&}an{\1c&HFFFFFF&} NPC.
+Dialogue: 0,0:03:36.73,0:03:37.12,Cap,,0,0,0,,like an {\1c&H00FFFF&}NPC.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:37.81,0:03:38.23,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} the confessions changed.
+Dialogue: 0,0:03:38.23,0:03:38.58,Cap,,0,0,0,,Then {\1c&H00FFFF&}the{\1c&HFFFFFF&} confessions changed.
+Dialogue: 0,0:03:38.58,0:03:39.47,Cap,,0,0,0,,Then the {\1c&H00FFFF&}confessions{\1c&HFFFFFF&} changed.
+Dialogue: 0,0:03:39.47,0:03:40.22,Cap,,0,0,0,,Then the confessions {\1c&H00FFFF&}changed.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:40.75,0:03:41.05,Cap,,0,0,0,,{\1c&H00FFFF&}Day{\1c&HFFFFFF&} nine, she wasn't laughing.
+Dialogue: 0,0:03:41.05,0:03:41.45,Cap,,0,0,0,,Day {\1c&H00FFFF&}nine,{\1c&HFFFFFF&} she wasn't laughing.
+Dialogue: 0,0:03:41.45,0:03:41.75,Cap,,0,0,0,,Day nine, {\1c&H00FFFF&}she{\1c&HFFFFFF&} wasn't laughing.
+Dialogue: 0,0:03:41.75,0:03:42.22,Cap,,0,0,0,,Day nine, she {\1c&H00FFFF&}wasn't{\1c&HFFFFFF&} laughing.
+Dialogue: 0,0:03:42.22,0:03:42.93,Cap,,0,0,0,,Day nine, she wasn't {\1c&H00FFFF&}laughing.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:42.93,0:03:43.11,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you. My parents fought all
+Dialogue: 0,0:03:43.11,0:03:43.47,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you. My parents fought all
+Dialogue: 0,0:03:43.47,0:03:43.88,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you.{\1c&HFFFFFF&} My parents fought all
+Dialogue: 0,0:03:43.88,0:03:44.13,Cap,,0,0,0,,"I love you. {\1c&H00FFFF&}My{\1c&HFFFFFF&} parents fought all
+Dialogue: 0,0:03:44.13,0:03:44.66,Cap,,0,0,0,,"I love you. My {\1c&H00FFFF&}parents{\1c&HFFFFFF&} fought all
+Dialogue: 0,0:03:44.66,0:03:45.13,Cap,,0,0,0,,"I love you. My parents {\1c&H00FFFF&}fought{\1c&HFFFFFF&} all
+Dialogue: 0,0:03:45.13,0:03:45.43,Cap,,0,0,0,,"I love you. My parents fought {\1c&H00FFFF&}all{\1c&HFFFFFF&}
+Dialogue: 0,0:03:45.43,0:03:45.96,Cap,,0,0,0,,{\1c&H00FFFF&}night.{\1c&HFFFFFF&} I pretended to sleep so they'd
+Dialogue: 0,0:03:45.96,0:03:46.14,Cap,,0,0,0,,night. {\1c&H00FFFF&}I{\1c&HFFFFFF&} pretended to sleep so they'd
+Dialogue: 0,0:03:46.14,0:03:46.79,Cap,,0,0,0,,night. I {\1c&H00FFFF&}pretended{\1c&HFFFFFF&} to sleep so they'd
+Dialogue: 0,0:03:46.79,0:03:47.03,Cap,,0,0,0,,night. I pretended {\1c&H00FFFF&}to{\1c&HFFFFFF&} sleep so they'd
+Dialogue: 0,0:03:47.03,0:03:47.45,Cap,,0,0,0,,night. I pretended to {\1c&H00FFFF&}sleep{\1c&HFFFFFF&} so they'd
+Dialogue: 0,0:03:47.45,0:03:47.69,Cap,,0,0,0,,night. I pretended to sleep {\1c&H00FFFF&}so{\1c&HFFFFFF&} they'd
+Dialogue: 0,0:03:47.69,0:03:48.16,Cap,,0,0,0,,night. I pretended to sleep so {\1c&H00FFFF&}they'd{\1c&HFFFFFF&}
+Dialogue: 0,0:03:48.16,0:03:48.52,Cap,,0,0,0,,{\1c&H00FFFF&}stop."{\1c&HFFFFFF&}
+Dialogue: 0,0:03:48.73,0:03:49.04,Cap,,0,0,0,,{\1c&H00FFFF&}Day{\1c&HFFFFFF&} eleven: "I love you.
+Dialogue: 0,0:03:49.04,0:03:49.53,Cap,,0,0,0,,Day {\1c&H00FFFF&}eleven:{\1c&HFFFFFF&} "I love you.
+Dialogue: 0,0:03:49.53,0:03:49.72,Cap,,0,0,0,,Day eleven: {\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you.
+Dialogue: 0,0:03:49.72,0:03:50.10,Cap,,0,0,0,,Day eleven: "I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you.
+Dialogue: 0,0:03:50.10,0:03:50.53,Cap,,0,0,0,,Day eleven: "I love {\1c&H00FFFF&}you.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:50.53,0:03:51.20,Cap,,0,0,0,,{\1c&H00FFFF&}Sometimes{\1c&HFFFFFF&} I think if I disappeared, the
+Dialogue: 0,0:03:51.20,0:03:51.39,Cap,,0,0,0,,Sometimes {\1c&H00FFFF&}I{\1c&HFFFFFF&} think if I disappeared, the
+Dialogue: 0,0:03:51.39,0:03:51.82,Cap,,0,0,0,,Sometimes I {\1c&H00FFFF&}think{\1c&HFFFFFF&} if I disappeared, the
+Dialogue: 0,0:03:51.82,0:03:52.08,Cap,,0,0,0,,Sometimes I think {\1c&H00FFFF&}if{\1c&HFFFFFF&} I disappeared, the
+Dialogue: 0,0:03:52.08,0:03:52.27,Cap,,0,0,0,,Sometimes I think if {\1c&H00FFFF&}I{\1c&HFFFFFF&} disappeared, the
+Dialogue: 0,0:03:52.27,0:03:53.11,Cap,,0,0,0,,Sometimes I think if I {\1c&H00FFFF&}disappeared,{\1c&HFFFFFF&} the
+Dialogue: 0,0:03:53.11,0:03:53.42,Cap,,0,0,0,,Sometimes I think if I disappeared, {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:03:53.42,0:03:53.85,Cap,,0,0,0,,{\1c&H00FFFF&}house{\1c&HFFFFFF&} would be quieter.
+Dialogue: 0,0:03:53.85,0:03:54.29,Cap,,0,0,0,,house {\1c&H00FFFF&}would{\1c&HFFFFFF&} be quieter.
+Dialogue: 0,0:03:54.29,0:03:54.54,Cap,,0,0,0,,house would {\1c&H00FFFF&}be{\1c&HFFFFFF&} quieter.
+Dialogue: 0,0:03:54.54,0:03:55.21,Cap,,0,0,0,,house would be {\1c&H00FFFF&}quieter.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:55.42,0:03:55.79,Cap,,0,0,0,,{\1c&H00FFFF&}Don't{\1c&HFFFFFF&} worry. I just needed to say
+Dialogue: 0,0:03:55.79,0:03:56.26,Cap,,0,0,0,,Don't {\1c&H00FFFF&}worry.{\1c&HFFFFFF&} I just needed to say
+Dialogue: 0,0:03:56.26,0:03:56.43,Cap,,0,0,0,,Don't worry. {\1c&H00FFFF&}I{\1c&HFFFFFF&} just needed to say
+Dialogue: 0,0:03:56.43,0:03:56.75,Cap,,0,0,0,,Don't worry. I {\1c&H00FFFF&}just{\1c&HFFFFFF&} needed to say
+Dialogue: 0,0:03:56.75,0:03:57.17,Cap,,0,0,0,,Don't worry. I just {\1c&H00FFFF&}needed{\1c&HFFFFFF&} to say
+Dialogue: 0,0:03:57.17,0:03:57.39,Cap,,0,0,0,,Don't worry. I just needed {\1c&H00FFFF&}to{\1c&HFFFFFF&} say
+Dialogue: 0,0:03:57.39,0:03:57.66,Cap,,0,0,0,,Don't worry. I just needed to {\1c&H00FFFF&}say{\1c&HFFFFFF&}
+Dialogue: 0,0:03:57.66,0:03:57.87,Cap,,0,0,0,,{\1c&H00FFFF&}it{\1c&HFFFFFF&} to someone who can't hear." I
+Dialogue: 0,0:03:57.87,0:03:58.09,Cap,,0,0,0,,it {\1c&H00FFFF&}to{\1c&HFFFFFF&} someone who can't hear." I
+Dialogue: 0,0:03:58.09,0:03:58.56,Cap,,0,0,0,,it to {\1c&H00FFFF&}someone{\1c&HFFFFFF&} who can't hear." I
+Dialogue: 0,0:03:58.56,0:03:58.83,Cap,,0,0,0,,it to someone {\1c&H00FFFF&}who{\1c&HFFFFFF&} can't hear." I
+Dialogue: 0,0:03:58.83,0:03:59.20,Cap,,0,0,0,,it to someone who {\1c&H00FFFF&}can't{\1c&HFFFFFF&} hear." I
+Dialogue: 0,0:03:59.20,0:03:59.52,Cap,,0,0,0,,it to someone who can't {\1c&H00FFFF&}hear."{\1c&HFFFFFF&} I
+Dialogue: 0,0:03:59.52,0:03:59.69,Cap,,0,0,0,,it to someone who can't hear." {\1c&H00FFFF&}I{\1c&HFFFFFF&}
+Dialogue: 0,0:03:59.69,0:03:59.96,Cap,,0,0,0,,{\1c&H00FFFF&}was{\1c&HFFFFFF&} the wall she told the truth
+Dialogue: 0,0:03:59.96,0:04:00.23,Cap,,0,0,0,,was {\1c&H00FFFF&}the{\1c&HFFFFFF&} wall she told the truth
+Dialogue: 0,0:04:00.23,0:04:00.55,Cap,,0,0,0,,was the {\1c&H00FFFF&}wall{\1c&HFFFFFF&} she told the truth
+Dialogue: 0,0:04:00.55,0:04:00.81,Cap,,0,0,0,,was the wall {\1c&H00FFFF&}she{\1c&HFFFFFF&} told the truth
+Dialogue: 0,0:04:00.81,0:04:01.13,Cap,,0,0,0,,was the wall she {\1c&H00FFFF&}told{\1c&HFFFFFF&} the truth
+Dialogue: 0,0:04:01.13,0:04:01.40,Cap,,0,0,0,,was the wall she told {\1c&H00FFFF&}the{\1c&HFFFFFF&} truth
+Dialogue: 0,0:04:01.40,0:04:01.77,Cap,,0,0,0,,was the wall she told the {\1c&H00FFFF&}truth{\1c&HFFFFFF&}
+Dialogue: 0,0:04:01.77,0:04:02.09,Cap,,0,0,0,,{\1c&H00FFFF&}to.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:02.30,0:04:02.59,Cap,,0,0,0,,{\1c&H00FFFF&}One{\1c&HFFFFFF&} grey morning she rested her head
+Dialogue: 0,0:04:02.59,0:04:02.94,Cap,,0,0,0,,One {\1c&H00FFFF&}grey{\1c&HFFFFFF&} morning she rested her head
+Dialogue: 0,0:04:02.94,0:04:03.45,Cap,,0,0,0,,One grey {\1c&H00FFFF&}morning{\1c&HFFFFFF&} she rested her head
+Dialogue: 0,0:04:03.45,0:04:03.74,Cap,,0,0,0,,One grey morning {\1c&H00FFFF&}she{\1c&HFFFFFF&} rested her head
+Dialogue: 0,0:04:03.74,0:04:04.20,Cap,,0,0,0,,One grey morning she {\1c&H00FFFF&}rested{\1c&HFFFFFF&} her head
+Dialogue: 0,0:04:04.20,0:04:04.49,Cap,,0,0,0,,One grey morning she rested {\1c&H00FFFF&}her{\1c&HFFFFFF&} head
+Dialogue: 0,0:04:04.49,0:04:04.83,Cap,,0,0,0,,One grey morning she rested her {\1c&H00FFFF&}head{\1c&HFFFFFF&}
+Dialogue: 0,0:04:04.83,0:04:05.07,Cap,,0,0,0,,{\1c&H00FFFF&}on{\1c&HFFFFFF&} my shoulder, her whole weight on
+Dialogue: 0,0:04:05.07,0:04:05.30,Cap,,0,0,0,,on {\1c&H00FFFF&}my{\1c&HFFFFFF&} shoulder, her whole weight on
+Dialogue: 0,0:04:05.30,0:04:05.91,Cap,,0,0,0,,on my {\1c&H00FFFF&}shoulder,{\1c&HFFFFFF&} her whole weight on
+Dialogue: 0,0:04:05.91,0:04:06.20,Cap,,0,0,0,,on my shoulder, {\1c&H00FFFF&}her{\1c&HFFFFFF&} whole weight on
+Dialogue: 0,0:04:06.20,0:04:06.60,Cap,,0,0,0,,on my shoulder, her {\1c&H00FFFF&}whole{\1c&HFFFFFF&} weight on
+Dialogue: 0,0:04:06.60,0:04:07.06,Cap,,0,0,0,,on my shoulder, her whole {\1c&H00FFFF&}weight{\1c&HFFFFFF&} on
+Dialogue: 0,0:04:07.06,0:04:07.29,Cap,,0,0,0,,on my shoulder, her whole weight {\1c&H00FFFF&}on{\1c&HFFFFFF&}
+Dialogue: 0,0:04:07.29,0:04:07.64,Cap,,0,0,0,,{\1c&H00FFFF&}me.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:07.85,0:04:08.05,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} walked slower so it would last,
+Dialogue: 0,0:04:08.05,0:04:08.56,Cap,,0,0,0,,I {\1c&H00FFFF&}walked{\1c&HFFFFFF&} slower so it would last,
+Dialogue: 0,0:04:08.56,0:04:09.07,Cap,,0,0,0,,I walked {\1c&H00FFFF&}slower{\1c&HFFFFFF&} so it would last,
+Dialogue: 0,0:04:09.07,0:04:09.33,Cap,,0,0,0,,I walked slower {\1c&H00FFFF&}so{\1c&HFFFFFF&} it would last,
+Dialogue: 0,0:04:09.33,0:04:09.59,Cap,,0,0,0,,I walked slower so {\1c&H00FFFF&}it{\1c&HFFFFFF&} would last,
+Dialogue: 0,0:04:09.59,0:04:10.04,Cap,,0,0,0,,I walked slower so it {\1c&H00FFFF&}would{\1c&HFFFFFF&} last,
+Dialogue: 0,0:04:10.04,0:04:10.47,Cap,,0,0,0,,I walked slower so it would {\1c&H00FFFF&}last,{\1c&HFFFFFF&}
+Dialogue: 0,0:04:10.47,0:04:10.79,Cap,,0,0,0,,{\1c&H00FFFF&}and{\1c&HFFFFFF&} hated myself for enjoying a sad
+Dialogue: 0,0:04:10.79,0:04:11.24,Cap,,0,0,0,,and {\1c&H00FFFF&}hated{\1c&HFFFFFF&} myself for enjoying a sad
+Dialogue: 0,0:04:11.24,0:04:11.75,Cap,,0,0,0,,and hated {\1c&H00FFFF&}myself{\1c&HFFFFFF&} for enjoying a sad
+Dialogue: 0,0:04:11.75,0:04:12.07,Cap,,0,0,0,,and hated myself {\1c&H00FFFF&}for{\1c&HFFFFFF&} enjoying a sad
+Dialogue: 0,0:04:12.07,0:04:12.71,Cap,,0,0,0,,and hated myself for {\1c&H00FFFF&}enjoying{\1c&HFFFFFF&} a sad
+Dialogue: 0,0:04:12.71,0:04:12.91,Cap,,0,0,0,,and hated myself for enjoying {\1c&H00FFFF&}a{\1c&HFFFFFF&} sad
+Dialogue: 0,0:04:12.91,0:04:13.23,Cap,,0,0,0,,and hated myself for enjoying a {\1c&H00FFFF&}sad{\1c&HFFFFFF&}
+Dialogue: 0,0:04:13.23,0:04:13.68,Cap,,0,0,0,,{\1c&H00FFFF&}day.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:13.89,0:04:14.08,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} knew her better than anyone alive,
+Dialogue: 0,0:04:14.08,0:04:14.44,Cap,,0,0,0,,I {\1c&H00FFFF&}knew{\1c&HFFFFFF&} her better than anyone alive,
+Dialogue: 0,0:04:14.44,0:04:14.75,Cap,,0,0,0,,I knew {\1c&H00FFFF&}her{\1c&HFFFFFF&} better than anyone alive,
+Dialogue: 0,0:04:14.75,0:04:15.23,Cap,,0,0,0,,I knew her {\1c&H00FFFF&}better{\1c&HFFFFFF&} than anyone alive,
+Dialogue: 0,0:04:15.23,0:04:15.60,Cap,,0,0,0,,I knew her better {\1c&H00FFFF&}than{\1c&HFFFFFF&} anyone alive,
+Dialogue: 0,0:04:15.60,0:04:16.08,Cap,,0,0,0,,I knew her better than {\1c&H00FFFF&}anyone{\1c&HFFFFFF&} alive,
+Dialogue: 0,0:04:16.08,0:04:16.56,Cap,,0,0,0,,I knew her better than anyone {\1c&H00FFFF&}alive,{\1c&HFFFFFF&}
+Dialogue: 0,0:04:16.56,0:04:16.86,Cap,,0,0,0,,{\1c&H00FFFF&}and{\1c&HFFFFFF&} she didn't know I knew.
+Dialogue: 0,0:04:16.86,0:04:17.17,Cap,,0,0,0,,and {\1c&H00FFFF&}she{\1c&HFFFFFF&} didn't know I knew.
+Dialogue: 0,0:04:17.17,0:04:17.65,Cap,,0,0,0,,and she {\1c&H00FFFF&}didn't{\1c&HFFFFFF&} know I knew.
+Dialogue: 0,0:04:17.65,0:04:18.02,Cap,,0,0,0,,and she didn't {\1c&H00FFFF&}know{\1c&HFFFFFF&} I knew.
+Dialogue: 0,0:04:18.02,0:04:18.21,Cap,,0,0,0,,and she didn't know {\1c&H00FFFF&}I{\1c&HFFFFFF&} knew.
+Dialogue: 0,0:04:18.21,0:04:18.69,Cap,,0,0,0,,and she didn't know I {\1c&H00FFFF&}knew.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:18.69,0:04:19.12,Cap,,0,0,0,,{\1c&H00FFFF&}Every{\1c&HFFFFFF&} day: tomorrow I'll say it back.
+Dialogue: 0,0:04:19.12,0:04:19.42,Cap,,0,0,0,,Every {\1c&H00FFFF&}day:{\1c&HFFFFFF&} tomorrow I'll say it back.
+Dialogue: 0,0:04:19.42,0:04:20.03,Cap,,0,0,0,,Every day: {\1c&H00FFFF&}tomorrow{\1c&HFFFFFF&} I'll say it back.
+Dialogue: 0,0:04:20.03,0:04:20.39,Cap,,0,0,0,,Every day: tomorrow {\1c&H00FFFF&}I'll{\1c&HFFFFFF&} say it back.
+Dialogue: 0,0:04:20.39,0:04:20.70,Cap,,0,0,0,,Every day: tomorrow I'll {\1c&H00FFFF&}say{\1c&HFFFFFF&} it back.
+Dialogue: 0,0:04:20.70,0:04:20.95,Cap,,0,0,0,,Every day: tomorrow I'll say {\1c&H00FFFF&}it{\1c&HFFFFFF&} back.
+Dialogue: 0,0:04:20.95,0:04:21.43,Cap,,0,0,0,,Every day: tomorrow I'll say it {\1c&H00FFFF&}back.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:21.64,0:04:22.26,Cap,,0,0,0,,{\1c&H00FFFF&}Tomorrow{\1c&HFFFFFF&} kept not coming.
+Dialogue: 0,0:04:22.26,0:04:22.63,Cap,,0,0,0,,Tomorrow {\1c&H00FFFF&}kept{\1c&HFFFFFF&} not coming.
+Dialogue: 0,0:04:22.63,0:04:22.95,Cap,,0,0,0,,Tomorrow kept {\1c&H00FFFF&}not{\1c&HFFFFFF&} coming.
+Dialogue: 0,0:04:22.95,0:04:23.56,Cap,,0,0,0,,Tomorrow kept not {\1c&H00FFFF&}coming.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:23.56,0:04:23.82,Cap,,0,0,0,,{\1c&H00FFFF&}My{\1c&HFFFFFF&} best friend stopped joking around day
+Dialogue: 0,0:04:23.82,0:04:24.19,Cap,,0,0,0,,My {\1c&H00FFFF&}best{\1c&HFFFFFF&} friend stopped joking around day
+Dialogue: 0,0:04:24.19,0:04:24.69,Cap,,0,0,0,,My best {\1c&H00FFFF&}friend{\1c&HFFFFFF&} stopped joking around day
+Dialogue: 0,0:04:24.69,0:04:25.24,Cap,,0,0,0,,My best friend {\1c&H00FFFF&}stopped{\1c&HFFFFFF&} joking around day
+Dialogue: 0,0:04:25.24,0:04:25.74,Cap,,0,0,0,,My best friend stopped {\1c&H00FFFF&}joking{\1c&HFFFFFF&} around day
+Dialogue: 0,0:04:25.74,0:04:26.23,Cap,,0,0,0,,My best friend stopped joking {\1c&H00FFFF&}around{\1c&HFFFFFF&} day
+Dialogue: 0,0:04:26.23,0:04:26.55,Cap,,0,0,0,,My best friend stopped joking around {\1c&H00FFFF&}day{\1c&HFFFFFF&}
+Dialogue: 0,0:04:26.55,0:04:27.17,Cap,,0,0,0,,{\1c&H00FFFF&}twelve.{\1c&HFFFFFF&} "Bro. She's not confessing to you.
+Dialogue: 0,0:04:27.17,0:04:27.60,Cap,,0,0,0,,twelve. {\1c&H00FFFF&}"Bro.{\1c&HFFFFFF&} She's not confessing to you.
+Dialogue: 0,0:04:27.60,0:04:28.04,Cap,,0,0,0,,twelve. "Bro. {\1c&H00FFFF&}She's{\1c&HFFFFFF&} not confessing to you.
+Dialogue: 0,0:04:28.04,0:04:28.35,Cap,,0,0,0,,twelve. "Bro. She's {\1c&H00FFFF&}not{\1c&HFFFFFF&} confessing to you.
+Dialogue: 0,0:04:28.35,0:04:29.09,Cap,,0,0,0,,twelve. "Bro. She's not {\1c&H00FFFF&}confessing{\1c&HFFFFFF&} to you.
+Dialogue: 0,0:04:29.09,0:04:29.34,Cap,,0,0,0,,twelve. "Bro. She's not confessing {\1c&H00FFFF&}to{\1c&HFFFFFF&} you.
+Dialogue: 0,0:04:29.34,0:04:29.78,Cap,,0,0,0,,twelve. "Bro. She's not confessing to {\1c&H00FFFF&}you.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:29.99,0:04:30.37,Cap,,0,0,0,,{\1c&H00FFFF&}She's{\1c&HFFFFFF&} confessing to the headphones.
+Dialogue: 0,0:04:30.37,0:04:31.01,Cap,,0,0,0,,She's {\1c&H00FFFF&}confessing{\1c&HFFFFFF&} to the headphones.
+Dialogue: 0,0:04:31.01,0:04:31.23,Cap,,0,0,0,,She's confessing {\1c&H00FFFF&}to{\1c&HFFFFFF&} the headphones.
+Dialogue: 0,0:04:31.23,0:04:31.50,Cap,,0,0,0,,She's confessing to {\1c&H00FFFF&}the{\1c&HFFFFFF&} headphones.
+Dialogue: 0,0:04:31.50,0:04:32.25,Cap,,0,0,0,,She's confessing to the {\1c&H00FFFF&}headphones.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:32.25,0:04:32.52,Cap,,0,0,0,,{\1c&H00FFFF&}The{\1c&HFFFFFF&} longer you wait, the more it
+Dialogue: 0,0:04:32.52,0:04:32.95,Cap,,0,0,0,,The {\1c&H00FFFF&}longer{\1c&HFFFFFF&} you wait, the more it
+Dialogue: 0,0:04:32.95,0:04:33.23,Cap,,0,0,0,,The longer {\1c&H00FFFF&}you{\1c&HFFFFFF&} wait, the more it
+Dialogue: 0,0:04:33.23,0:04:33.59,Cap,,0,0,0,,The longer you {\1c&H00FFFF&}wait,{\1c&HFFFFFF&} the more it
+Dialogue: 0,0:04:33.59,0:04:33.87,Cap,,0,0,0,,The longer you wait, {\1c&H00FFFF&}the{\1c&HFFFFFF&} more it
+Dialogue: 0,0:04:33.87,0:04:34.19,Cap,,0,0,0,,The longer you wait, the {\1c&H00FFFF&}more{\1c&HFFFFFF&} it
+Dialogue: 0,0:04:34.19,0:04:34.42,Cap,,0,0,0,,The longer you wait, the more {\1c&H00FFFF&}it{\1c&HFFFFFF&}
+Dialogue: 0,0:04:34.42,0:04:34.79,Cap,,0,0,0,,{\1c&H00FFFF&}feels{\1c&HFFFFFF&} like a lie."
+Dialogue: 0,0:04:34.79,0:04:35.12,Cap,,0,0,0,,feels {\1c&H00FFFF&}like{\1c&HFFFFFF&} a lie."
+Dialogue: 0,0:04:35.12,0:04:35.29,Cap,,0,0,0,,feels like {\1c&H00FFFF&}a{\1c&HFFFFFF&} lie."
+Dialogue: 0,0:04:35.29,0:04:35.56,Cap,,0,0,0,,feels like a {\1c&H00FFFF&}lie."{\1c&HFFFFFF&}
+Dialogue: 0,0:04:35.77,0:04:36.13,Cap,,0,0,0,,{\1c&H00FFFF&}He{\1c&HFFFFFF&} was right.
+Dialogue: 0,0:04:36.13,0:04:36.57,Cap,,0,0,0,,He {\1c&H00FFFF&}was{\1c&HFFFFFF&} right.
+Dialogue: 0,0:04:36.57,0:04:37.35,Cap,,0,0,0,,He was {\1c&H00FFFF&}right.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:38.16,0:04:38.35,Cap,,0,0,0,,{\1c&H00FFFF&}So{\1c&HFFFFFF&} I made a plan.
+Dialogue: 0,0:04:38.35,0:04:38.50,Cap,,0,0,0,,So {\1c&H00FFFF&}I{\1c&HFFFFFF&} made a plan.
+Dialogue: 0,0:04:38.50,0:04:38.78,Cap,,0,0,0,,So I {\1c&H00FFFF&}made{\1c&HFFFFFF&} a plan.
+Dialogue: 0,0:04:38.78,0:04:38.93,Cap,,0,0,0,,So I made {\1c&H00FFFF&}a{\1c&HFFFFFF&} plan.
+Dialogue: 0,0:04:38.93,0:04:39.30,Cap,,0,0,0,,So I made a {\1c&H00FFFF&}plan.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:39.30,0:04:39.71,Cap,,0,0,0,,{\1c&H00FFFF&}Friday,{\1c&HFFFFFF&} headphones off before she could speak,
+Dialogue: 0,0:04:39.71,0:04:40.26,Cap,,0,0,0,,Friday, {\1c&H00FFFF&}headphones{\1c&HFFFFFF&} off before she could speak,
+Dialogue: 0,0:04:40.26,0:04:40.50,Cap,,0,0,0,,Friday, headphones {\1c&H00FFFF&}off{\1c&HFFFFFF&} before she could speak,
+Dialogue: 0,0:04:40.50,0:04:40.87,Cap,,0,0,0,,Friday, headphones off {\1c&H00FFFF&}before{\1c&HFFFFFF&} she could speak,
+Dialogue: 0,0:04:40.87,0:04:41.10,Cap,,0,0,0,,Friday, headphones off before {\1c&H00FFFF&}she{\1c&HFFFFFF&} could speak,
+Dialogue: 0,0:04:41.10,0:04:41.43,Cap,,0,0,0,,Friday, headphones off before she {\1c&H00FFFF&}could{\1c&HFFFFFF&} speak,
+Dialogue: 0,0:04:41.43,0:04:41.79,Cap,,0,0,0,,Friday, headphones off before she could {\1c&H00FFFF&}speak,{\1c&HFFFFFF&}
+Dialogue: 0,0:04:41.79,0:04:42.03,Cap,,0,0,0,,{\1c&H00FFFF&}and{\1c&HFFFFFF&} I'd say it first.
+Dialogue: 0,0:04:42.03,0:04:42.27,Cap,,0,0,0,,and {\1c&H00FFFF&}I'd{\1c&HFFFFFF&} say it first.
+Dialogue: 0,0:04:42.27,0:04:42.50,Cap,,0,0,0,,and I'd {\1c&H00FFFF&}say{\1c&HFFFFFF&} it first.
+Dialogue: 0,0:04:42.50,0:04:42.69,Cap,,0,0,0,,and I'd say {\1c&H00FFFF&}it{\1c&HFFFFFF&} first.
+Dialogue: 0,0:04:42.69,0:04:43.11,Cap,,0,0,0,,and I'd say it {\1c&H00FFFF&}first.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:43.32,0:04:43.73,Cap,,0,0,0,,{\1c&H00FFFF&}Friday{\1c&HFFFFFF&} came. She was bouncing on her
+Dialogue: 0,0:04:43.73,0:04:44.14,Cap,,0,0,0,,Friday {\1c&H00FFFF&}came.{\1c&HFFFFFF&} She was bouncing on her
+Dialogue: 0,0:04:44.14,0:04:44.39,Cap,,0,0,0,,Friday came. {\1c&H00FFFF&}She{\1c&HFFFFFF&} was bouncing on her
+Dialogue: 0,0:04:44.39,0:04:44.65,Cap,,0,0,0,,Friday came. She {\1c&H00FFFF&}was{\1c&HFFFFFF&} bouncing on her
+Dialogue: 0,0:04:44.65,0:04:45.16,Cap,,0,0,0,,Friday came. She was {\1c&H00FFFF&}bouncing{\1c&HFFFFFF&} on her
+Dialogue: 0,0:04:45.16,0:04:45.37,Cap,,0,0,0,,Friday came. She was bouncing {\1c&H00FFFF&}on{\1c&HFFFFFF&} her
+Dialogue: 0,0:04:45.37,0:04:45.63,Cap,,0,0,0,,Friday came. She was bouncing on {\1c&H00FFFF&}her{\1c&HFFFFFF&}
+Dialogue: 0,0:04:45.63,0:04:46.04,Cap,,0,0,0,,{\1c&H00FFFF&}toes.{\1c&HFFFFFF&} "I love you," she said, before
+Dialogue: 0,0:04:46.04,0:04:46.20,Cap,,0,0,0,,toes. {\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you," she said, before
+Dialogue: 0,0:04:46.20,0:04:46.50,Cap,,0,0,0,,toes. "I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you," she said, before
+Dialogue: 0,0:04:46.50,0:04:46.76,Cap,,0,0,0,,toes. "I love {\1c&H00FFFF&}you,"{\1c&HFFFFFF&} she said, before
+Dialogue: 0,0:04:46.76,0:04:47.02,Cap,,0,0,0,,toes. "I love you," {\1c&H00FFFF&}she{\1c&HFFFFFF&} said, before
+Dialogue: 0,0:04:47.02,0:04:47.37,Cap,,0,0,0,,toes. "I love you," she {\1c&H00FFFF&}said,{\1c&HFFFFFF&} before
+Dialogue: 0,0:04:47.37,0:04:47.78,Cap,,0,0,0,,toes. "I love you," she said, {\1c&H00FFFF&}before{\1c&HFFFFFF&}
+Dialogue: 0,0:04:47.78,0:04:48.04,Cap,,0,0,0,,{\1c&H00FFFF&}I'd{\1c&HFFFFFF&} even reached her.
+Dialogue: 0,0:04:48.04,0:04:48.35,Cap,,0,0,0,,I'd {\1c&H00FFFF&}even{\1c&HFFFFFF&} reached her.
+Dialogue: 0,0:04:48.35,0:04:48.80,Cap,,0,0,0,,I'd even {\1c&H00FFFF&}reached{\1c&HFFFFFF&} her.
+Dialogue: 0,0:04:48.80,0:04:49.16,Cap,,0,0,0,,I'd even reached {\1c&H00FFFF&}her.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:49.37,0:04:49.73,Cap,,0,0,0,,{\1c&H00FFFF&}"Also,{\1c&HFFFFFF&} I got selected for the dance
+Dialogue: 0,0:04:49.73,0:04:49.89,Cap,,0,0,0,,"Also, {\1c&H00FFFF&}I{\1c&HFFFFFF&} got selected for the dance
+Dialogue: 0,0:04:49.89,0:04:50.16,Cap,,0,0,0,,"Also, I {\1c&H00FFFF&}got{\1c&HFFFFFF&} selected for the dance
+Dialogue: 0,0:04:50.16,0:04:50.68,Cap,,0,0,0,,"Also, I got {\1c&H00FFFF&}selected{\1c&HFFFFFF&} for the dance
+Dialogue: 0,0:04:50.68,0:04:50.95,Cap,,0,0,0,,"Also, I got selected {\1c&H00FFFF&}for{\1c&HFFFFFF&} the dance
+Dialogue: 0,0:04:50.95,0:04:51.21,Cap,,0,0,0,,"Also, I got selected for {\1c&H00FFFF&}the{\1c&HFFFFFF&} dance
+Dialogue: 0,0:04:51.21,0:04:51.58,Cap,,0,0,0,,"Also, I got selected for the {\1c&H00FFFF&}dance{\1c&HFFFFFF&}
+Dialogue: 0,0:04:51.58,0:04:52.35,Cap,,0,0,0,,{\1c&H00FFFF&}performance.{\1c&HFFFFFF&} Front row!" The headphones stayed on.
+Dialogue: 0,0:04:52.35,0:04:52.72,Cap,,0,0,0,,performance. {\1c&H00FFFF&}Front{\1c&HFFFFFF&} row!" The headphones stayed on.
+Dialogue: 0,0:04:52.72,0:04:52.99,Cap,,0,0,0,,performance. Front {\1c&H00FFFF&}row!"{\1c&HFFFFFF&} The headphones stayed on.
+Dialogue: 0,0:04:52.99,0:04:53.25,Cap,,0,0,0,,performance. Front row!" {\1c&H00FFFF&}The{\1c&HFFFFFF&} headphones stayed on.
+Dialogue: 0,0:04:53.25,0:04:53.88,Cap,,0,0,0,,performance. Front row!" The {\1c&H00FFFF&}headphones{\1c&HFFFFFF&} stayed on.
+Dialogue: 0,0:04:53.88,0:04:54.30,Cap,,0,0,0,,performance. Front row!" The headphones {\1c&H00FFFF&}stayed{\1c&HFFFFFF&} on.
+Dialogue: 0,0:04:54.30,0:04:54.61,Cap,,0,0,0,,performance. Front row!" The headphones stayed {\1c&H00FFFF&}on.{\1c&HFFFFFF&}
+Dialogue: 0,0:04:54.82,0:04:55.44,Cap,,0,0,0,,{\1c&H00FFFF&}Cowardice:{\1c&HFFFFFF&} undefeated. Saturday my best friend played
+Dialogue: 0,0:04:55.44,0:04:56.23,Cap,,0,0,0,,Cowardice: {\1c&H00FFFF&}undefeated.{\1c&HFFFFFF&} Saturday my best friend played
+Dialogue: 0,0:04:56.23,0:04:56.79,Cap,,0,0,0,,Cowardice: undefeated. {\1c&H00FFFF&}Saturday{\1c&HFFFFFF&} my best friend played
+Dialogue: 0,0:04:56.79,0:04:57.02,Cap,,0,0,0,,Cowardice: undefeated. Saturday {\1c&H00FFFF&}my{\1c&HFFFFFF&} best friend played
+Dialogue: 0,0:04:57.02,0:04:57.36,Cap,,0,0,0,,Cowardice: undefeated. Saturday my {\1c&H00FFFF&}best{\1c&HFFFFFF&} friend played
+Dialogue: 0,0:04:57.36,0:04:57.82,Cap,,0,0,0,,Cowardice: undefeated. Saturday my best {\1c&H00FFFF&}friend{\1c&HFFFFFF&} played
+Dialogue: 0,0:04:57.82,0:04:58.27,Cap,,0,0,0,,Cowardice: undefeated. Saturday my best friend {\1c&H00FFFF&}played{\1c&HFFFFFF&}
+Dialogue: 0,0:04:58.27,0:04:58.56,Cap,,0,0,0,,{\1c&H00FFFF&}her{\1c&HFFFFFF&} part. "Oh, you could hear me
+Dialogue: 0,0:04:58.56,0:04:59.01,Cap,,0,0,0,,her {\1c&H00FFFF&}part.{\1c&HFFFFFF&} "Oh, you could hear me
+Dialogue: 0,0:04:59.01,0:04:59.29,Cap,,0,0,0,,her part. {\1c&H00FFFF&}"Oh,{\1c&HFFFFFF&} you could hear me
+Dialogue: 0,0:04:59.29,0:04:59.58,Cap,,0,0,0,,her part. "Oh, {\1c&H00FFFF&}you{\1c&HFFFFFF&} could hear me
+Dialogue: 0,0:04:59.58,0:04:59.97,Cap,,0,0,0,,her part. "Oh, you {\1c&H00FFFF&}could{\1c&HFFFFFF&} hear me
+Dialogue: 0,0:04:59.97,0:05:00.32,Cap,,0,0,0,,her part. "Oh, you could {\1c&H00FFFF&}hear{\1c&HFFFFFF&} me
+Dialogue: 0,0:05:00.32,0:05:00.55,Cap,,0,0,0,,her part. "Oh, you could hear {\1c&H00FFFF&}me{\1c&HFFFFFF&}
+Dialogue: 0,0:05:00.55,0:05:00.84,Cap,,0,0,0,,{\1c&H00FFFF&}all{\1c&HFFFFFF&} along?"
+Dialogue: 0,0:05:00.84,0:05:01.23,Cap,,0,0,0,,all {\1c&H00FFFF&}along?"{\1c&HFFFFFF&}
+Dialogue: 0,0:05:01.44,0:05:01.71,Cap,,0,0,0,,{\1c&H00FFFF&}he{\1c&HFFFFFF&} squeaked. "How romantic, you lying statue."
+Dialogue: 0,0:05:01.71,0:05:02.48,Cap,,0,0,0,,he {\1c&H00FFFF&}squeaked.{\1c&HFFFFFF&} "How romantic, you lying statue."
+Dialogue: 0,0:05:02.48,0:05:02.81,Cap,,0,0,0,,he squeaked. {\1c&H00FFFF&}"How{\1c&HFFFFFF&} romantic, you lying statue."
+Dialogue: 0,0:05:02.81,0:05:03.51,Cap,,0,0,0,,he squeaked. "How {\1c&H00FFFF&}romantic,{\1c&HFFFFFF&} you lying statue."
+Dialogue: 0,0:05:03.51,0:05:03.84,Cap,,0,0,0,,he squeaked. "How romantic, {\1c&H00FFFF&}you{\1c&HFFFFFF&} lying statue."
+Dialogue: 0,0:05:03.84,0:05:04.30,Cap,,0,0,0,,he squeaked. "How romantic, you {\1c&H00FFFF&}lying{\1c&HFFFFFF&} statue."
+Dialogue: 0,0:05:04.30,0:05:04.82,Cap,,0,0,0,,he squeaked. "How romantic, you lying {\1c&H00FFFF&}statue."{\1c&HFFFFFF&}
+Dialogue: 0,0:05:05.03,0:05:05.66,Cap,,0,0,0,,{\1c&H00FFFF&}Monday.{\1c&HFFFFFF&} Whatever happens.
+Dialogue: 0,0:05:05.66,0:05:06.29,Cap,,0,0,0,,Monday. {\1c&H00FFFF&}Whatever{\1c&HFFFFFF&} happens.
+Dialogue: 0,0:05:06.29,0:05:06.98,Cap,,0,0,0,,Monday. Whatever {\1c&H00FFFF&}happens.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:07.50,0:05:07.78,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} waited at the corner with two
+Dialogue: 0,0:05:07.78,0:05:08.22,Cap,,0,0,0,,She {\1c&H00FFFF&}waited{\1c&HFFFFFF&} at the corner with two
+Dialogue: 0,0:05:08.22,0:05:08.45,Cap,,0,0,0,,She waited {\1c&H00FFFF&}at{\1c&HFFFFFF&} the corner with two
+Dialogue: 0,0:05:08.45,0:05:08.73,Cap,,0,0,0,,She waited at {\1c&H00FFFF&}the{\1c&HFFFFFF&} corner with two
+Dialogue: 0,0:05:08.73,0:05:09.18,Cap,,0,0,0,,She waited at the {\1c&H00FFFF&}corner{\1c&HFFFFFF&} with two
+Dialogue: 0,0:05:09.18,0:05:09.51,Cap,,0,0,0,,She waited at the corner {\1c&H00FFFF&}with{\1c&HFFFFFF&} two
+Dialogue: 0,0:05:09.51,0:05:09.79,Cap,,0,0,0,,She waited at the corner with {\1c&H00FFFF&}two{\1c&HFFFFFF&}
+Dialogue: 0,0:05:09.79,0:05:10.24,Cap,,0,0,0,,{\1c&H00FFFF&}teas.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:10.76,0:05:10.93,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you," she said, handing me
+Dialogue: 0,0:05:10.93,0:05:11.25,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you," she said, handing me
+Dialogue: 0,0:05:11.25,0:05:11.52,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you,"{\1c&HFFFFFF&} she said, handing me
+Dialogue: 0,0:05:11.52,0:05:11.80,Cap,,0,0,0,,"I love you," {\1c&H00FFFF&}she{\1c&HFFFFFF&} said, handing me
+Dialogue: 0,0:05:11.80,0:05:12.16,Cap,,0,0,0,,"I love you," she {\1c&H00FFFF&}said,{\1c&HFFFFFF&} handing me
+Dialogue: 0,0:05:12.16,0:05:12.64,Cap,,0,0,0,,"I love you," she said, {\1c&H00FFFF&}handing{\1c&HFFFFFF&} me
+Dialogue: 0,0:05:12.64,0:05:12.86,Cap,,0,0,0,,"I love you," she said, handing {\1c&H00FFFF&}me{\1c&HFFFFFF&}
+Dialogue: 0,0:05:12.86,0:05:13.29,Cap,,0,0,0,,{\1c&H00FFFF&}mine.{\1c&HFFFFFF&} "You look like you didn't sleep.
+Dialogue: 0,0:05:13.29,0:05:13.57,Cap,,0,0,0,,mine. {\1c&H00FFFF&}"You{\1c&HFFFFFF&} look like you didn't sleep.
+Dialogue: 0,0:05:13.57,0:05:13.89,Cap,,0,0,0,,mine. "You {\1c&H00FFFF&}look{\1c&HFFFFFF&} like you didn't sleep.
+Dialogue: 0,0:05:13.89,0:05:14.21,Cap,,0,0,0,,mine. "You look {\1c&H00FFFF&}like{\1c&HFFFFFF&} you didn't sleep.
+Dialogue: 0,0:05:14.21,0:05:14.49,Cap,,0,0,0,,mine. "You look like {\1c&H00FFFF&}you{\1c&HFFFFFF&} didn't sleep.
+Dialogue: 0,0:05:14.49,0:05:14.92,Cap,,0,0,0,,mine. "You look like you {\1c&H00FFFF&}didn't{\1c&HFFFFFF&} sleep.
+Dialogue: 0,0:05:14.92,0:05:15.40,Cap,,0,0,0,,mine. "You look like you didn't {\1c&H00FFFF&}sleep.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:15.61,0:05:15.89,Cap,,0,0,0,,{\1c&H00FFFF&}Good{\1c&HFFFFFF&} thing you can't hear me." My
+Dialogue: 0,0:05:15.89,0:05:16.22,Cap,,0,0,0,,Good {\1c&H00FFFF&}thing{\1c&HFFFFFF&} you can't hear me." My
+Dialogue: 0,0:05:16.22,0:05:16.46,Cap,,0,0,0,,Good thing {\1c&H00FFFF&}you{\1c&HFFFFFF&} can't hear me." My
+Dialogue: 0,0:05:16.46,0:05:16.79,Cap,,0,0,0,,Good thing you {\1c&H00FFFF&}can't{\1c&HFFFFFF&} hear me." My
+Dialogue: 0,0:05:16.79,0:05:17.08,Cap,,0,0,0,,Good thing you can't {\1c&H00FFFF&}hear{\1c&HFFFFFF&} me." My
+Dialogue: 0,0:05:17.08,0:05:17.27,Cap,,0,0,0,,Good thing you can't hear {\1c&H00FFFF&}me."{\1c&HFFFFFF&} My
+Dialogue: 0,0:05:17.27,0:05:17.46,Cap,,0,0,0,,Good thing you can't hear me." {\1c&H00FFFF&}My{\1c&HFFFFFF&}
+Dialogue: 0,0:05:17.46,0:05:17.79,Cap,,0,0,0,,{\1c&H00FFFF&}hands{\1c&HFFFFFF&} shook. She wiped a drop off
+Dialogue: 0,0:05:17.79,0:05:18.22,Cap,,0,0,0,,hands {\1c&H00FFFF&}shook.{\1c&HFFFFFF&} She wiped a drop off
+Dialogue: 0,0:05:18.22,0:05:18.46,Cap,,0,0,0,,hands shook. {\1c&H00FFFF&}She{\1c&HFFFFFF&} wiped a drop off
+Dialogue: 0,0:05:18.46,0:05:18.79,Cap,,0,0,0,,hands shook. She {\1c&H00FFFF&}wiped{\1c&HFFFFFF&} a drop off
+Dialogue: 0,0:05:18.79,0:05:18.93,Cap,,0,0,0,,hands shook. She wiped {\1c&H00FFFF&}a{\1c&HFFFFFF&} drop off
+Dialogue: 0,0:05:18.93,0:05:19.22,Cap,,0,0,0,,hands shook. She wiped a {\1c&H00FFFF&}drop{\1c&HFFFFFF&} off
+Dialogue: 0,0:05:19.22,0:05:19.46,Cap,,0,0,0,,hands shook. She wiped a drop {\1c&H00FFFF&}off{\1c&HFFFFFF&}
+Dialogue: 0,0:05:19.46,0:05:19.65,Cap,,0,0,0,,{\1c&H00FFFF&}my{\1c&HFFFFFF&} chin with her thumb.
+Dialogue: 0,0:05:19.65,0:05:19.93,Cap,,0,0,0,,my {\1c&H00FFFF&}chin{\1c&HFFFFFF&} with her thumb.
+Dialogue: 0,0:05:19.93,0:05:20.22,Cap,,0,0,0,,my chin {\1c&H00FFFF&}with{\1c&HFFFFFF&} her thumb.
+Dialogue: 0,0:05:20.22,0:05:20.46,Cap,,0,0,0,,my chin with {\1c&H00FFFF&}her{\1c&HFFFFFF&} thumb.
+Dialogue: 0,0:05:20.46,0:05:20.88,Cap,,0,0,0,,my chin with her {\1c&H00FFFF&}thumb.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:21.09,0:05:21.56,Cap,,0,0,0,,{\1c&H00FFFF&}"Messy,"{\1c&HFFFFFF&} she whispered. I gulped the tea
+Dialogue: 0,0:05:21.56,0:05:21.90,Cap,,0,0,0,,"Messy," {\1c&H00FFFF&}she{\1c&HFFFFFF&} whispered. I gulped the tea
+Dialogue: 0,0:05:21.90,0:05:22.76,Cap,,0,0,0,,"Messy," she {\1c&H00FFFF&}whispered.{\1c&HFFFFFF&} I gulped the tea
+Dialogue: 0,0:05:22.76,0:05:22.97,Cap,,0,0,0,,"Messy," she whispered. {\1c&H00FFFF&}I{\1c&HFFFFFF&} gulped the tea
+Dialogue: 0,0:05:22.97,0:05:23.51,Cap,,0,0,0,,"Messy," she whispered. I {\1c&H00FFFF&}gulped{\1c&HFFFFFF&} the tea
+Dialogue: 0,0:05:23.51,0:05:23.85,Cap,,0,0,0,,"Messy," she whispered. I gulped {\1c&H00FFFF&}the{\1c&HFFFFFF&} tea
+Dialogue: 0,0:05:23.85,0:05:24.19,Cap,,0,0,0,,"Messy," she whispered. I gulped the {\1c&H00FFFF&}tea{\1c&HFFFFFF&}
+Dialogue: 0,0:05:24.19,0:05:24.53,Cap,,0,0,0,,{\1c&H00FFFF&}and{\1c&HFFFFFF&} burped. Loud. In the silence.
+Dialogue: 0,0:05:24.53,0:05:25.20,Cap,,0,0,0,,and {\1c&H00FFFF&}burped.{\1c&HFFFFFF&} Loud. In the silence.
+Dialogue: 0,0:05:25.20,0:05:25.73,Cap,,0,0,0,,and burped. {\1c&H00FFFF&}Loud.{\1c&HFFFFFF&} In the silence.
+Dialogue: 0,0:05:25.73,0:05:26.01,Cap,,0,0,0,,and burped. Loud. {\1c&H00FFFF&}In{\1c&HFFFFFF&} the silence.
+Dialogue: 0,0:05:26.01,0:05:26.35,Cap,,0,0,0,,and burped. Loud. In {\1c&H00FFFF&}the{\1c&HFFFFFF&} silence.
+Dialogue: 0,0:05:26.35,0:05:27.08,Cap,,0,0,0,,and burped. Loud. In the {\1c&H00FFFF&}silence.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:27.08,0:05:27.42,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} burst out laughing.
+Dialogue: 0,0:05:27.42,0:05:27.89,Cap,,0,0,0,,She {\1c&H00FFFF&}burst{\1c&HFFFFFF&} out laughing.
+Dialogue: 0,0:05:27.89,0:05:28.23,Cap,,0,0,0,,She burst {\1c&H00FFFF&}out{\1c&HFFFFFF&} laughing.
+Dialogue: 0,0:05:28.23,0:05:29.03,Cap,,0,0,0,,She burst out {\1c&H00FFFF&}laughing.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:29.24,0:05:29.85,Cap,,0,0,0,,{\1c&H00FFFF&}"Wow.{\1c&HFFFFFF&} Romantic." Even my body confessed before
+Dialogue: 0,0:05:29.85,0:05:30.71,Cap,,0,0,0,,"Wow. {\1c&H00FFFF&}Romantic."{\1c&HFFFFFF&} Even my body confessed before
+Dialogue: 0,0:05:30.71,0:05:31.23,Cap,,0,0,0,,"Wow. Romantic." {\1c&H00FFFF&}Even{\1c&HFFFFFF&} my body confessed before
+Dialogue: 0,0:05:31.23,0:05:31.58,Cap,,0,0,0,,"Wow. Romantic." Even {\1c&H00FFFF&}my{\1c&HFFFFFF&} body confessed before
+Dialogue: 0,0:05:31.58,0:05:32.11,Cap,,0,0,0,,"Wow. Romantic." Even my {\1c&H00FFFF&}body{\1c&HFFFFFF&} confessed before
+Dialogue: 0,0:05:32.11,0:05:33.05,Cap,,0,0,0,,"Wow. Romantic." Even my body {\1c&H00FFFF&}confessed{\1c&HFFFFFF&} before
+Dialogue: 0,0:05:33.05,0:05:33.74,Cap,,0,0,0,,"Wow. Romantic." Even my body confessed {\1c&H00FFFF&}before{\1c&HFFFFFF&}
+Dialogue: 0,0:05:33.74,0:05:34.26,Cap,,0,0,0,,{\1c&H00FFFF&}me.{\1c&HFFFFFF&} And I knew:
+Dialogue: 0,0:05:34.26,0:05:34.70,Cap,,0,0,0,,me. {\1c&H00FFFF&}And{\1c&HFFFFFF&} I knew:
+Dialogue: 0,0:05:34.70,0:05:34.97,Cap,,0,0,0,,me. And {\1c&H00FFFF&}I{\1c&HFFFFFF&} knew:
+Dialogue: 0,0:05:34.97,0:05:35.49,Cap,,0,0,0,,me. And I {\1c&H00FFFF&}knew:{\1c&HFFFFFF&}
+Dialogue: 0,0:05:35.49,0:05:36.27,Cap,,0,0,0,,{\1c&H00FFFF&}today.{\1c&HFFFFFF&} Not tomorrow.
+Dialogue: 0,0:05:36.27,0:05:36.70,Cap,,0,0,0,,today. {\1c&H00FFFF&}Not{\1c&HFFFFFF&} tomorrow.
+Dialogue: 0,0:05:36.70,0:05:37.73,Cap,,0,0,0,,today. Not {\1c&H00FFFF&}tomorrow.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:37.94,0:05:38.44,Cap,,0,0,0,,{\1c&H00FFFF&}Today,{\1c&HFFFFFF&} or I don't deserve any of
+Dialogue: 0,0:05:38.44,0:05:38.70,Cap,,0,0,0,,Today, {\1c&H00FFFF&}or{\1c&HFFFFFF&} I don't deserve any of
+Dialogue: 0,0:05:38.70,0:05:38.90,Cap,,0,0,0,,Today, or {\1c&H00FFFF&}I{\1c&HFFFFFF&} don't deserve any of
+Dialogue: 0,0:05:38.90,0:05:39.35,Cap,,0,0,0,,Today, or I {\1c&H00FFFF&}don't{\1c&HFFFFFF&} deserve any of
+Dialogue: 0,0:05:39.35,0:05:39.92,Cap,,0,0,0,,Today, or I don't {\1c&H00FFFF&}deserve{\1c&HFFFFFF&} any of
+Dialogue: 0,0:05:39.92,0:05:40.25,Cap,,0,0,0,,Today, or I don't deserve {\1c&H00FFFF&}any{\1c&HFFFFFF&} of
+Dialogue: 0,0:05:40.25,0:05:40.51,Cap,,0,0,0,,Today, or I don't deserve any {\1c&H00FFFF&}of{\1c&HFFFFFF&}
+Dialogue: 0,0:05:40.51,0:05:40.90,Cap,,0,0,0,,{\1c&H00FFFF&}it.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:41.59,0:05:41.77,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} took the headphones off.
+Dialogue: 0,0:05:41.77,0:05:42.10,Cap,,0,0,0,,I {\1c&H00FFFF&}took{\1c&HFFFFFF&} the headphones off.
+Dialogue: 0,0:05:42.10,0:05:42.38,Cap,,0,0,0,,I took {\1c&H00FFFF&}the{\1c&HFFFFFF&} headphones off.
+Dialogue: 0,0:05:42.38,0:05:43.03,Cap,,0,0,0,,I took the {\1c&H00FFFF&}headphones{\1c&HFFFFFF&} off.
+Dialogue: 0,0:05:43.03,0:05:43.41,Cap,,0,0,0,,I took the headphones {\1c&H00FFFF&}off.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:43.99,0:05:44.42,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} blinked. "Wait. You can—"
+Dialogue: 0,0:05:44.42,0:05:45.34,Cap,,0,0,0,,She {\1c&H00FFFF&}blinked.{\1c&HFFFFFF&} "Wait. You can—"
+Dialogue: 0,0:05:45.34,0:05:46.01,Cap,,0,0,0,,She blinked. {\1c&H00FFFF&}"Wait.{\1c&HFFFFFF&} You can—"
+Dialogue: 0,0:05:46.01,0:05:46.43,Cap,,0,0,0,,She blinked. "Wait. {\1c&H00FFFF&}You{\1c&HFFFFFF&} can—"
+Dialogue: 0,0:05:46.43,0:05:46.86,Cap,,0,0,0,,She blinked. "Wait. You {\1c&H00FFFF&}can—"{\1c&HFFFFFF&}
+Dialogue: 0,0:05:47.38,0:05:47.70,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you too."
+Dialogue: 0,0:05:47.70,0:05:48.32,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you too."
+Dialogue: 0,0:05:48.32,0:05:48.84,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you{\1c&HFFFFFF&} too."
+Dialogue: 0,0:05:48.84,0:05:49.35,Cap,,0,0,0,,"I love you {\1c&H00FFFF&}too."{\1c&HFFFFFF&}
+Dialogue: 0,0:05:50.28,0:05:50.62,Cap,,0,0,0,,{\1c&H00FFFF&}Just{\1c&HFFFFFF&} that, tea in hand, on the
+Dialogue: 0,0:05:50.62,0:05:51.00,Cap,,0,0,0,,Just {\1c&H00FFFF&}that,{\1c&HFFFFFF&} tea in hand, on the
+Dialogue: 0,0:05:51.00,0:05:51.28,Cap,,0,0,0,,Just that, {\1c&H00FFFF&}tea{\1c&HFFFFFF&} in hand, on the
+Dialogue: 0,0:05:51.28,0:05:51.51,Cap,,0,0,0,,Just that, tea {\1c&H00FFFF&}in{\1c&HFFFFFF&} hand, on the
+Dialogue: 0,0:05:51.51,0:05:51.89,Cap,,0,0,0,,Just that, tea in {\1c&H00FFFF&}hand,{\1c&HFFFFFF&} on the
+Dialogue: 0,0:05:51.89,0:05:52.11,Cap,,0,0,0,,Just that, tea in hand, {\1c&H00FFFF&}on{\1c&HFFFFFF&} the
+Dialogue: 0,0:05:52.11,0:05:52.40,Cap,,0,0,0,,Just that, tea in hand, on {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:05:52.40,0:05:52.95,Cap,,0,0,0,,{\1c&H00FFFF&}corner.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:53.16,0:05:53.34,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} could hear you," I said.
+Dialogue: 0,0:05:53.34,0:05:53.76,Cap,,0,0,0,,"I {\1c&H00FFFF&}could{\1c&HFFFFFF&} hear you," I said.
+Dialogue: 0,0:05:53.76,0:05:54.12,Cap,,0,0,0,,"I could {\1c&H00FFFF&}hear{\1c&HFFFFFF&} you," I said.
+Dialogue: 0,0:05:54.12,0:05:54.43,Cap,,0,0,0,,"I could hear {\1c&H00FFFF&}you,"{\1c&HFFFFFF&} I said.
+Dialogue: 0,0:05:54.43,0:05:54.61,Cap,,0,0,0,,"I could hear you," {\1c&H00FFFF&}I{\1c&HFFFFFF&} said.
+Dialogue: 0,0:05:54.61,0:05:55.09,Cap,,0,0,0,,"I could hear you," I {\1c&H00FFFF&}said.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:55.09,0:05:55.51,Cap,,0,0,0,,{\1c&H00FFFF&}"Every{\1c&HFFFFFF&} day. The maths test.
+Dialogue: 0,0:05:55.51,0:05:55.93,Cap,,0,0,0,,"Every {\1c&H00FFFF&}day.{\1c&HFFFFFF&} The maths test.
+Dialogue: 0,0:05:55.93,0:05:56.23,Cap,,0,0,0,,"Every day. {\1c&H00FFFF&}The{\1c&HFFFFFF&} maths test.
+Dialogue: 0,0:05:56.23,0:05:56.65,Cap,,0,0,0,,"Every day. The {\1c&H00FFFF&}maths{\1c&HFFFFFF&} test.
+Dialogue: 0,0:05:56.65,0:05:57.13,Cap,,0,0,0,,"Every day. The maths {\1c&H00FFFF&}test.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:57.13,0:05:57.49,Cap,,0,0,0,,{\1c&H00FFFF&}Your{\1c&HFFFFFF&} parents. The singing.
+Dialogue: 0,0:05:57.49,0:05:58.14,Cap,,0,0,0,,Your {\1c&H00FFFF&}parents.{\1c&HFFFFFF&} The singing.
+Dialogue: 0,0:05:58.14,0:05:58.44,Cap,,0,0,0,,Your parents. {\1c&H00FFFF&}The{\1c&HFFFFFF&} singing.
+Dialogue: 0,0:05:58.44,0:05:59.09,Cap,,0,0,0,,Your parents. The {\1c&H00FFFF&}singing.{\1c&HFFFFFF&}
+Dialogue: 0,0:05:59.30,0:05:59.60,Cap,,0,0,0,,{\1c&H00FFFF&}All{\1c&HFFFFFF&} of it. I was too scared
+Dialogue: 0,0:05:59.60,0:05:59.83,Cap,,0,0,0,,All {\1c&H00FFFF&}of{\1c&HFFFFFF&} it. I was too scared
+Dialogue: 0,0:05:59.83,0:06:00.18,Cap,,0,0,0,,All of {\1c&H00FFFF&}it.{\1c&HFFFFFF&} I was too scared
+Dialogue: 0,0:06:00.18,0:06:00.36,Cap,,0,0,0,,All of it. {\1c&H00FFFF&}I{\1c&HFFFFFF&} was too scared
+Dialogue: 0,0:06:00.36,0:06:00.66,Cap,,0,0,0,,All of it. I {\1c&H00FFFF&}was{\1c&HFFFFFF&} too scared
+Dialogue: 0,0:06:00.66,0:06:00.95,Cap,,0,0,0,,All of it. I was {\1c&H00FFFF&}too{\1c&HFFFFFF&} scared
+Dialogue: 0,0:06:00.95,0:06:01.41,Cap,,0,0,0,,All of it. I was too {\1c&H00FFFF&}scared{\1c&HFFFFFF&}
+Dialogue: 0,0:06:01.41,0:06:01.65,Cap,,0,0,0,,{\1c&H00FFFF&}to{\1c&HFFFFFF&} say it back, and I'm sorry.
+Dialogue: 0,0:06:01.65,0:06:01.94,Cap,,0,0,0,,to {\1c&H00FFFF&}say{\1c&HFFFFFF&} it back, and I'm sorry.
+Dialogue: 0,0:06:01.94,0:06:02.18,Cap,,0,0,0,,to say {\1c&H00FFFF&}it{\1c&HFFFFFF&} back, and I'm sorry.
+Dialogue: 0,0:06:02.18,0:06:02.57,Cap,,0,0,0,,to say it {\1c&H00FFFF&}back,{\1c&HFFFFFF&} and I'm sorry.
+Dialogue: 0,0:06:02.57,0:06:02.87,Cap,,0,0,0,,to say it back, {\1c&H00FFFF&}and{\1c&HFFFFFF&} I'm sorry.
+Dialogue: 0,0:06:02.87,0:06:03.16,Cap,,0,0,0,,to say it back, and {\1c&H00FFFF&}I'm{\1c&HFFFFFF&} sorry.
+Dialogue: 0,0:06:03.16,0:06:03.68,Cap,,0,0,0,,to say it back, and I'm {\1c&H00FFFF&}sorry.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:03.89,0:06:04.20,Cap,,0,0,0,,{\1c&H00FFFF&}But{\1c&HFFFFFF&} I love you too.
+Dialogue: 0,0:06:04.20,0:06:04.40,Cap,,0,0,0,,But {\1c&H00FFFF&}I{\1c&HFFFFFF&} love you too.
+Dialogue: 0,0:06:04.40,0:06:04.77,Cap,,0,0,0,,But I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you too.
+Dialogue: 0,0:06:04.77,0:06:05.09,Cap,,0,0,0,,But I love {\1c&H00FFFF&}you{\1c&HFFFFFF&} too.
+Dialogue: 0,0:06:05.09,0:06:05.53,Cap,,0,0,0,,But I love you {\1c&H00FFFF&}too.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:05.53,0:06:05.72,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} think I loved you from the
+Dialogue: 0,0:06:05.72,0:06:06.16,Cap,,0,0,0,,I {\1c&H00FFFF&}think{\1c&HFFFFFF&} I loved you from the
+Dialogue: 0,0:06:06.16,0:06:06.35,Cap,,0,0,0,,I think {\1c&H00FFFF&}I{\1c&HFFFFFF&} loved you from the
+Dialogue: 0,0:06:06.35,0:06:06.79,Cap,,0,0,0,,I think I {\1c&H00FFFF&}loved{\1c&HFFFFFF&} you from the
+Dialogue: 0,0:06:06.79,0:06:07.10,Cap,,0,0,0,,I think I loved {\1c&H00FFFF&}you{\1c&HFFFFFF&} from the
+Dialogue: 0,0:06:07.10,0:06:07.48,Cap,,0,0,0,,I think I loved you {\1c&H00FFFF&}from{\1c&HFFFFFF&} the
+Dialogue: 0,0:06:07.48,0:06:07.79,Cap,,0,0,0,,I think I loved you from {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:06:07.79,0:06:08.17,Cap,,0,0,0,,{\1c&H00FFFF&}park."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:08.47,0:06:09.00,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} stared.
+Dialogue: 0,0:06:09.00,0:06:10.04,Cap,,0,0,0,,She {\1c&H00FFFF&}stared.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:10.25,0:06:10.51,Cap,,0,0,0,,{\1c&H00FFFF&}One{\1c&HFFFFFF&} second. Two. I prepared to be
+Dialogue: 0,0:06:10.51,0:06:11.01,Cap,,0,0,0,,One {\1c&H00FFFF&}second.{\1c&HFFFFFF&} Two. I prepared to be
+Dialogue: 0,0:06:11.01,0:06:11.36,Cap,,0,0,0,,One second. {\1c&H00FFFF&}Two.{\1c&HFFFFFF&} I prepared to be
+Dialogue: 0,0:06:11.36,0:06:11.52,Cap,,0,0,0,,One second. Two. {\1c&H00FFFF&}I{\1c&HFFFFFF&} prepared to be
+Dialogue: 0,0:06:11.52,0:06:12.02,Cap,,0,0,0,,One second. Two. I {\1c&H00FFFF&}prepared{\1c&HFFFFFF&} to be
+Dialogue: 0,0:06:12.02,0:06:12.22,Cap,,0,0,0,,One second. Two. I prepared {\1c&H00FFFF&}to{\1c&HFFFFFF&} be
+Dialogue: 0,0:06:12.22,0:06:12.43,Cap,,0,0,0,,One second. Two. I prepared to {\1c&H00FFFF&}be{\1c&HFFFFFF&}
+Dialogue: 0,0:06:12.43,0:06:12.98,Cap,,0,0,0,,{\1c&H00FFFF&}slapped.{\1c&HFFFFFF&} I had it coming.
+Dialogue: 0,0:06:12.98,0:06:13.13,Cap,,0,0,0,,slapped. {\1c&H00FFFF&}I{\1c&HFFFFFF&} had it coming.
+Dialogue: 0,0:06:13.13,0:06:13.39,Cap,,0,0,0,,slapped. I {\1c&H00FFFF&}had{\1c&HFFFFFF&} it coming.
+Dialogue: 0,0:06:13.39,0:06:13.59,Cap,,0,0,0,,slapped. I had {\1c&H00FFFF&}it{\1c&HFFFFFF&} coming.
+Dialogue: 0,0:06:13.59,0:06:14.09,Cap,,0,0,0,,slapped. I had it {\1c&H00FFFF&}coming.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:14.09,0:06:14.40,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} she laughed, the park laugh, can't-breathe,
+Dialogue: 0,0:06:14.40,0:06:14.65,Cap,,0,0,0,,Then {\1c&H00FFFF&}she{\1c&HFFFFFF&} laughed, the park laugh, can't-breathe,
+Dialogue: 0,0:06:14.65,0:06:15.14,Cap,,0,0,0,,Then she {\1c&H00FFFF&}laughed,{\1c&HFFFFFF&} the park laugh, can't-breathe,
+Dialogue: 0,0:06:15.14,0:06:15.39,Cap,,0,0,0,,Then she laughed, {\1c&H00FFFF&}the{\1c&HFFFFFF&} park laugh, can't-breathe,
+Dialogue: 0,0:06:15.39,0:06:15.70,Cap,,0,0,0,,Then she laughed, the {\1c&H00FFFF&}park{\1c&HFFFFFF&} laugh, can't-breathe,
+Dialogue: 0,0:06:15.70,0:06:16.09,Cap,,0,0,0,,Then she laughed, the park {\1c&H00FFFF&}laugh,{\1c&HFFFFFF&} can't-breathe,
+Dialogue: 0,0:06:16.09,0:06:16.82,Cap,,0,0,0,,Then she laughed, the park laugh, {\1c&H00FFFF&}can't-breathe,{\1c&HFFFFFF&}
+Dialogue: 0,0:06:16.82,0:06:17.18,Cap,,0,0,0,,{\1c&H00FFFF&}right{\1c&HFFFFFF&} there on the street.
+Dialogue: 0,0:06:17.18,0:06:17.53,Cap,,0,0,0,,right {\1c&H00FFFF&}there{\1c&HFFFFFF&} on the street.
+Dialogue: 0,0:06:17.53,0:06:17.74,Cap,,0,0,0,,right there {\1c&H00FFFF&}on{\1c&HFFFFFF&} the street.
+Dialogue: 0,0:06:17.74,0:06:17.99,Cap,,0,0,0,,right there on {\1c&H00FFFF&}the{\1c&HFFFFFF&} street.
+Dialogue: 0,0:06:17.99,0:06:18.49,Cap,,0,0,0,,right there on the {\1c&H00FFFF&}street.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:19.54,0:06:19.84,Cap,,0,0,0,,{\1c&H00FFFF&}"You{\1c&HFFFFFF&} heard the singing?
+Dialogue: 0,0:06:19.84,0:06:20.26,Cap,,0,0,0,,"You {\1c&H00FFFF&}heard{\1c&HFFFFFF&} the singing?
+Dialogue: 0,0:06:20.26,0:06:20.56,Cap,,0,0,0,,"You heard {\1c&H00FFFF&}the{\1c&HFFFFFF&} singing?
+Dialogue: 0,0:06:20.56,0:06:21.22,Cap,,0,0,0,,"You heard the {\1c&H00FFFF&}singing?{\1c&HFFFFFF&}
+Dialogue: 0,0:06:21.22,0:06:21.46,Cap,,0,0,0,,{\1c&H00FFFF&}Oh{\1c&HFFFFFF&} my god. You heard the SINGING."
+Dialogue: 0,0:06:21.46,0:06:21.71,Cap,,0,0,0,,Oh {\1c&H00FFFF&}my{\1c&HFFFFFF&} god. You heard the SINGING."
+Dialogue: 0,0:06:21.71,0:06:22.13,Cap,,0,0,0,,Oh my {\1c&H00FFFF&}god.{\1c&HFFFFFF&} You heard the SINGING."
+Dialogue: 0,0:06:22.13,0:06:22.43,Cap,,0,0,0,,Oh my god. {\1c&H00FFFF&}You{\1c&HFFFFFF&} heard the SINGING."
+Dialogue: 0,0:06:22.43,0:06:22.85,Cap,,0,0,0,,Oh my god. You {\1c&H00FFFF&}heard{\1c&HFFFFFF&} the SINGING."
+Dialogue: 0,0:06:22.85,0:06:23.16,Cap,,0,0,0,,Oh my god. You heard {\1c&H00FFFF&}the{\1c&HFFFFFF&} SINGING."
+Dialogue: 0,0:06:23.16,0:06:23.69,Cap,,0,0,0,,Oh my god. You heard the {\1c&H00FFFF&}SINGING."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:23.69,0:06:24.11,Cap,,0,0,0,,{\1c&H00FFFF&}"Every{\1c&HFFFFFF&} note. It was terrible."
+Dialogue: 0,0:06:24.11,0:06:24.59,Cap,,0,0,0,,"Every {\1c&H00FFFF&}note.{\1c&HFFFFFF&} It was terrible."
+Dialogue: 0,0:06:24.59,0:06:24.84,Cap,,0,0,0,,"Every note. {\1c&H00FFFF&}It{\1c&HFFFFFF&} was terrible."
+Dialogue: 0,0:06:24.84,0:06:25.14,Cap,,0,0,0,,"Every note. It {\1c&H00FFFF&}was{\1c&HFFFFFF&} terrible."
+Dialogue: 0,0:06:25.14,0:06:25.74,Cap,,0,0,0,,"Every note. It was {\1c&H00FFFF&}terrible."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:25.94,0:06:26.15,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} know!" Crying and laughing, she grabbed
+Dialogue: 0,0:06:26.15,0:06:26.54,Cap,,0,0,0,,"I {\1c&H00FFFF&}know!"{\1c&HFFFFFF&} Crying and laughing, she grabbed
+Dialogue: 0,0:06:26.54,0:06:27.06,Cap,,0,0,0,,"I know!" {\1c&H00FFFF&}Crying{\1c&HFFFFFF&} and laughing, she grabbed
+Dialogue: 0,0:06:27.06,0:06:27.39,Cap,,0,0,0,,"I know!" Crying {\1c&H00FFFF&}and{\1c&HFFFFFF&} laughing, she grabbed
+Dialogue: 0,0:06:27.39,0:06:28.08,Cap,,0,0,0,,"I know!" Crying and {\1c&H00FFFF&}laughing,{\1c&HFFFFFF&} she grabbed
+Dialogue: 0,0:06:28.08,0:06:28.41,Cap,,0,0,0,,"I know!" Crying and laughing, {\1c&H00FFFF&}she{\1c&HFFFFFF&} grabbed
+Dialogue: 0,0:06:28.41,0:06:29.00,Cap,,0,0,0,,"I know!" Crying and laughing, she {\1c&H00FFFF&}grabbed{\1c&HFFFFFF&}
+Dialogue: 0,0:06:29.00,0:06:29.26,Cap,,0,0,0,,{\1c&H00FFFF&}my{\1c&HFFFFFF&} sleeve. "Say it again.
+Dialogue: 0,0:06:29.26,0:06:29.91,Cap,,0,0,0,,my {\1c&H00FFFF&}sleeve.{\1c&HFFFFFF&} "Say it again.
+Dialogue: 0,0:06:29.91,0:06:30.24,Cap,,0,0,0,,my sleeve. {\1c&H00FFFF&}"Say{\1c&HFFFFFF&} it again.
+Dialogue: 0,0:06:30.24,0:06:30.50,Cap,,0,0,0,,my sleeve. "Say {\1c&H00FFFF&}it{\1c&HFFFFFF&} again.
+Dialogue: 0,0:06:30.50,0:06:31.08,Cap,,0,0,0,,my sleeve. "Say it {\1c&H00FFFF&}again.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:31.08,0:06:31.67,Cap,,0,0,0,,{\1c&H00FFFF&}Without{\1c&HFFFFFF&} the headphones."
+Dialogue: 0,0:06:31.67,0:06:31.99,Cap,,0,0,0,,Without {\1c&H00FFFF&}the{\1c&HFFFFFF&} headphones."
+Dialogue: 0,0:06:31.99,0:06:32.77,Cap,,0,0,0,,Without the {\1c&H00FFFF&}headphones."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:32.98,0:06:33.35,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you."
+Dialogue: 0,0:06:33.35,0:06:34.07,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you."
+Dialogue: 0,0:06:34.07,0:06:34.67,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:34.88,0:06:35.85,Cap,,0,0,0,,{\1c&H00FFFF&}"Again."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:36.06,0:06:36.39,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you."
+Dialogue: 0,0:06:36.39,0:06:37.05,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you."
+Dialogue: 0,0:06:37.05,0:06:37.59,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you."{\1c&HFFFFFF&}
+Dialogue: 0,0:06:37.80,0:06:38.07,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} stepped into the morning light and
+Dialogue: 0,0:06:38.07,0:06:38.55,Cap,,0,0,0,,She {\1c&H00FFFF&}stepped{\1c&HFFFFFF&} into the morning light and
+Dialogue: 0,0:06:38.55,0:06:38.88,Cap,,0,0,0,,She stepped {\1c&H00FFFF&}into{\1c&HFFFFFF&} the morning light and
+Dialogue: 0,0:06:38.88,0:06:39.15,Cap,,0,0,0,,She stepped into {\1c&H00FFFF&}the{\1c&HFFFFFF&} morning light and
+Dialogue: 0,0:06:39.15,0:06:39.62,Cap,,0,0,0,,She stepped into the {\1c&H00FFFF&}morning{\1c&HFFFFFF&} light and
+Dialogue: 0,0:06:39.62,0:06:40.00,Cap,,0,0,0,,She stepped into the morning {\1c&H00FFFF&}light{\1c&HFFFFFF&} and
+Dialogue: 0,0:06:40.00,0:06:40.27,Cap,,0,0,0,,She stepped into the morning light {\1c&H00FFFF&}and{\1c&HFFFFFF&}
+Dialogue: 0,0:06:40.27,0:06:40.75,Cap,,0,0,0,,{\1c&H00FFFF&}started{\1c&HFFFFFF&} dancing, tea in one hand, spinning,
+Dialogue: 0,0:06:40.75,0:06:41.27,Cap,,0,0,0,,started {\1c&H00FFFF&}dancing,{\1c&HFFFFFF&} tea in one hand, spinning,
+Dialogue: 0,0:06:41.27,0:06:41.54,Cap,,0,0,0,,started dancing, {\1c&H00FFFF&}tea{\1c&HFFFFFF&} in one hand, spinning,
+Dialogue: 0,0:06:41.54,0:06:41.76,Cap,,0,0,0,,started dancing, tea {\1c&H00FFFF&}in{\1c&HFFFFFF&} one hand, spinning,
+Dialogue: 0,0:06:41.76,0:06:42.03,Cap,,0,0,0,,started dancing, tea in {\1c&H00FFFF&}one{\1c&HFFFFFF&} hand, spinning,
+Dialogue: 0,0:06:42.03,0:06:42.39,Cap,,0,0,0,,started dancing, tea in one {\1c&H00FFFF&}hand,{\1c&HFFFFFF&} spinning,
+Dialogue: 0,0:06:42.39,0:06:42.96,Cap,,0,0,0,,started dancing, tea in one hand, {\1c&H00FFFF&}spinning,{\1c&HFFFFFF&}
+Dialogue: 0,0:06:42.96,0:06:43.54,Cap,,0,0,0,,{\1c&H00FFFF&}laughing,{\1c&HFFFFFF&} saying "he heard me" to nobody
+Dialogue: 0,0:06:43.54,0:06:43.96,Cap,,0,0,0,,laughing, {\1c&H00FFFF&}saying{\1c&HFFFFFF&} "he heard me" to nobody
+Dialogue: 0,0:06:43.96,0:06:44.18,Cap,,0,0,0,,laughing, saying {\1c&H00FFFF&}"he{\1c&HFFFFFF&} heard me" to nobody
+Dialogue: 0,0:06:44.18,0:06:44.56,Cap,,0,0,0,,laughing, saying "he {\1c&H00FFFF&}heard{\1c&HFFFFFF&} me" to nobody
+Dialogue: 0,0:06:44.56,0:06:44.77,Cap,,0,0,0,,laughing, saying "he heard {\1c&H00FFFF&}me"{\1c&HFFFFFF&} to nobody
+Dialogue: 0,0:06:44.77,0:06:44.99,Cap,,0,0,0,,laughing, saying "he heard me" {\1c&H00FFFF&}to{\1c&HFFFFFF&} nobody
+Dialogue: 0,0:06:44.99,0:06:45.42,Cap,,0,0,0,,laughing, saying "he heard me" to {\1c&H00FFFF&}nobody{\1c&HFFFFFF&}
+Dialogue: 0,0:06:45.42,0:06:45.69,Cap,,0,0,0,,{\1c&H00FFFF&}and{\1c&HFFFFFF&} everybody.
+Dialogue: 0,0:06:45.69,0:06:46.38,Cap,,0,0,0,,and {\1c&H00FFFF&}everybody.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:47.07,0:06:47.38,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} was still dancing when she stepped
+Dialogue: 0,0:06:47.38,0:06:47.68,Cap,,0,0,0,,She {\1c&H00FFFF&}was{\1c&HFFFFFF&} still dancing when she stepped
+Dialogue: 0,0:06:47.68,0:06:48.10,Cap,,0,0,0,,She was {\1c&H00FFFF&}still{\1c&HFFFFFF&} dancing when she stepped
+Dialogue: 0,0:06:48.10,0:06:48.64,Cap,,0,0,0,,She was still {\1c&H00FFFF&}dancing{\1c&HFFFFFF&} when she stepped
+Dialogue: 0,0:06:48.64,0:06:49.01,Cap,,0,0,0,,She was still dancing {\1c&H00FFFF&}when{\1c&HFFFFFF&} she stepped
+Dialogue: 0,0:06:49.01,0:06:49.31,Cap,,0,0,0,,She was still dancing when {\1c&H00FFFF&}she{\1c&HFFFFFF&} stepped
+Dialogue: 0,0:06:49.31,0:06:49.85,Cap,,0,0,0,,She was still dancing when she {\1c&H00FFFF&}stepped{\1c&HFFFFFF&}
+Dialogue: 0,0:06:49.85,0:06:50.15,Cap,,0,0,0,,{\1c&H00FFFF&}off{\1c&HFFFFFF&} the pavement. I heard the horn
+Dialogue: 0,0:06:50.15,0:06:50.46,Cap,,0,0,0,,off {\1c&H00FFFF&}the{\1c&HFFFFFF&} pavement. I heard the horn
+Dialogue: 0,0:06:50.46,0:06:51.17,Cap,,0,0,0,,off the {\1c&H00FFFF&}pavement.{\1c&HFFFFFF&} I heard the horn
+Dialogue: 0,0:06:51.17,0:06:51.36,Cap,,0,0,0,,off the pavement. {\1c&H00FFFF&}I{\1c&HFFFFFF&} heard the horn
+Dialogue: 0,0:06:51.36,0:06:51.78,Cap,,0,0,0,,off the pavement. I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} the horn
+Dialogue: 0,0:06:51.78,0:06:52.09,Cap,,0,0,0,,off the pavement. I heard {\1c&H00FFFF&}the{\1c&HFFFFFF&} horn
+Dialogue: 0,0:06:52.09,0:06:52.45,Cap,,0,0,0,,off the pavement. I heard the {\1c&H00FFFF&}horn{\1c&HFFFFFF&}
+Dialogue: 0,0:06:52.45,0:06:52.93,Cap,,0,0,0,,{\1c&H00FFFF&}before{\1c&HFFFFFF&} I understood it.
+Dialogue: 0,0:06:52.93,0:06:53.12,Cap,,0,0,0,,before {\1c&H00FFFF&}I{\1c&HFFFFFF&} understood it.
+Dialogue: 0,0:06:53.12,0:06:53.83,Cap,,0,0,0,,before I {\1c&H00FFFF&}understood{\1c&HFFFFFF&} it.
+Dialogue: 0,0:06:53.83,0:06:54.20,Cap,,0,0,0,,before I understood {\1c&H00FFFF&}it.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:54.40,0:06:54.63,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} remember the headlights.
+Dialogue: 0,0:06:54.63,0:06:55.37,Cap,,0,0,0,,I {\1c&H00FFFF&}remember{\1c&HFFFFFF&} the headlights.
+Dialogue: 0,0:06:55.37,0:06:55.74,Cap,,0,0,0,,I remember {\1c&H00FFFF&}the{\1c&HFFFFFF&} headlights.
+Dialogue: 0,0:06:55.74,0:06:56.76,Cap,,0,0,0,,I remember the {\1c&H00FFFF&}headlights.{\1c&HFFFFFF&}
+Dialogue: 0,0:06:56.76,0:06:57.14,Cap,,0,0,0,,{\1c&H00FFFF&}Her{\1c&HFFFFFF&} turning toward the sound, still smiling,
+Dialogue: 0,0:06:57.14,0:06:57.80,Cap,,0,0,0,,Her {\1c&H00FFFF&}turning{\1c&HFFFFFF&} toward the sound, still smiling,
+Dialogue: 0,0:06:57.80,0:06:58.39,Cap,,0,0,0,,Her turning {\1c&H00FFFF&}toward{\1c&HFFFFFF&} the sound, still smiling,
+Dialogue: 0,0:06:58.39,0:06:58.76,Cap,,0,0,0,,Her turning toward {\1c&H00FFFF&}the{\1c&HFFFFFF&} sound, still smiling,
+Dialogue: 0,0:06:58.76,0:06:59.34,Cap,,0,0,0,,Her turning toward the {\1c&H00FFFF&}sound,{\1c&HFFFFFF&} still smiling,
+Dialogue: 0,0:06:59.34,0:06:59.85,Cap,,0,0,0,,Her turning toward the sound, {\1c&H00FFFF&}still{\1c&HFFFFFF&} smiling,
+Dialogue: 0,0:06:59.85,0:07:00.57,Cap,,0,0,0,,Her turning toward the sound, still {\1c&H00FFFF&}smiling,{\1c&HFFFFFF&}
+Dialogue: 0,0:07:00.57,0:07:01.02,Cap,,0,0,0,,{\1c&H00FFFF&}like{\1c&HFFFFFF&} the morning couldn't do that to
+Dialogue: 0,0:07:01.02,0:07:01.39,Cap,,0,0,0,,like {\1c&H00FFFF&}the{\1c&HFFFFFF&} morning couldn't do that to
+Dialogue: 0,0:07:01.39,0:07:02.05,Cap,,0,0,0,,like the {\1c&H00FFFF&}morning{\1c&HFFFFFF&} couldn't do that to
+Dialogue: 0,0:07:02.05,0:07:02.78,Cap,,0,0,0,,like the morning {\1c&H00FFFF&}couldn't{\1c&HFFFFFF&} do that to
+Dialogue: 0,0:07:02.78,0:07:03.09,Cap,,0,0,0,,like the morning couldn't {\1c&H00FFFF&}do{\1c&HFFFFFF&} that to
+Dialogue: 0,0:07:03.09,0:07:03.53,Cap,,0,0,0,,like the morning couldn't do {\1c&H00FFFF&}that{\1c&HFFFFFF&} to
+Dialogue: 0,0:07:03.53,0:07:03.83,Cap,,0,0,0,,like the morning couldn't do that {\1c&H00FFFF&}to{\1c&HFFFFFF&}
+Dialogue: 0,0:07:03.83,0:07:04.35,Cap,,0,0,0,,{\1c&H00FFFF&}her.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:04.56,0:07:04.81,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} remember shouting her name.
+Dialogue: 0,0:07:04.81,0:07:05.62,Cap,,0,0,0,,I {\1c&H00FFFF&}remember{\1c&HFFFFFF&} shouting her name.
+Dialogue: 0,0:07:05.62,0:07:06.43,Cap,,0,0,0,,I remember {\1c&H00FFFF&}shouting{\1c&HFFFFFF&} her name.
+Dialogue: 0,0:07:06.43,0:07:06.84,Cap,,0,0,0,,I remember shouting {\1c&H00FFFF&}her{\1c&HFFFFFF&} name.
+Dialogue: 0,0:07:06.84,0:07:07.49,Cap,,0,0,0,,I remember shouting her {\1c&H00FFFF&}name.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:10.10,0:07:10.51,Cap,,0,0,0,,{\1c&H00FFFF&}Then{\1c&HFFFFFF&} there was no music in the
+Dialogue: 0,0:07:10.51,0:07:10.99,Cap,,0,0,0,,Then {\1c&H00FFFF&}there{\1c&HFFFFFF&} was no music in the
+Dialogue: 0,0:07:10.99,0:07:11.34,Cap,,0,0,0,,Then there {\1c&H00FFFF&}was{\1c&HFFFFFF&} no music in the
+Dialogue: 0,0:07:11.34,0:07:11.62,Cap,,0,0,0,,Then there was {\1c&H00FFFF&}no{\1c&HFFFFFF&} music in the
+Dialogue: 0,0:07:11.62,0:07:12.10,Cap,,0,0,0,,Then there was no {\1c&H00FFFF&}music{\1c&HFFFFFF&} in the
+Dialogue: 0,0:07:12.10,0:07:12.38,Cap,,0,0,0,,Then there was no music {\1c&H00FFFF&}in{\1c&HFFFFFF&} the
+Dialogue: 0,0:07:12.38,0:07:12.73,Cap,,0,0,0,,Then there was no music in {\1c&H00FFFF&}the{\1c&HFFFFFF&}
+Dialogue: 0,0:07:12.73,0:07:13.35,Cap,,0,0,0,,{\1c&H00FFFF&}world.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:13.56,0:07:13.95,Cap,,0,0,0,,{\1c&H00FFFF&}Just{\1c&HFFFFFF&} my headphones on the road, people
+Dialogue: 0,0:07:13.95,0:07:14.22,Cap,,0,0,0,,Just {\1c&H00FFFF&}my{\1c&HFFFFFF&} headphones on the road, people
+Dialogue: 0,0:07:14.22,0:07:14.99,Cap,,0,0,0,,Just my {\1c&H00FFFF&}headphones{\1c&HFFFFFF&} on the road, people
+Dialogue: 0,0:07:14.99,0:07:15.26,Cap,,0,0,0,,Just my headphones {\1c&H00FFFF&}on{\1c&HFFFFFF&} the road, people
+Dialogue: 0,0:07:15.26,0:07:15.59,Cap,,0,0,0,,Just my headphones on {\1c&H00FFFF&}the{\1c&HFFFFFF&} road, people
+Dialogue: 0,0:07:15.59,0:07:16.04,Cap,,0,0,0,,Just my headphones on the {\1c&H00FFFF&}road,{\1c&HFFFFFF&} people
+Dialogue: 0,0:07:16.04,0:07:16.56,Cap,,0,0,0,,Just my headphones on the road, {\1c&H00FFFF&}people{\1c&HFFFFFF&}
+Dialogue: 0,0:07:16.56,0:07:17.20,Cap,,0,0,0,,{\1c&H00FFFF&}running,{\1c&HFFFFFF&} someone holding me back by my
+Dialogue: 0,0:07:17.20,0:07:17.78,Cap,,0,0,0,,running, {\1c&H00FFFF&}someone{\1c&HFFFFFF&} holding me back by my
+Dialogue: 0,0:07:17.78,0:07:18.37,Cap,,0,0,0,,running, someone {\1c&H00FFFF&}holding{\1c&HFFFFFF&} me back by my
+Dialogue: 0,0:07:18.37,0:07:18.64,Cap,,0,0,0,,running, someone holding {\1c&H00FFFF&}me{\1c&HFFFFFF&} back by my
+Dialogue: 0,0:07:18.64,0:07:19.03,Cap,,0,0,0,,running, someone holding me {\1c&H00FFFF&}back{\1c&HFFFFFF&} by my
+Dialogue: 0,0:07:19.03,0:07:19.30,Cap,,0,0,0,,running, someone holding me back {\1c&H00FFFF&}by{\1c&HFFFFFF&} my
+Dialogue: 0,0:07:19.30,0:07:19.57,Cap,,0,0,0,,running, someone holding me back by {\1c&H00FFFF&}my{\1c&HFFFFFF&}
+Dialogue: 0,0:07:19.57,0:07:20.15,Cap,,0,0,0,,{\1c&H00FFFF&}shirt.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:20.36,0:07:20.76,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} died before the ambulance came.
+Dialogue: 0,0:07:20.76,0:07:21.24,Cap,,0,0,0,,She {\1c&H00FFFF&}died{\1c&HFFFFFF&} before the ambulance came.
+Dialogue: 0,0:07:21.24,0:07:21.86,Cap,,0,0,0,,She died {\1c&H00FFFF&}before{\1c&HFFFFFF&} the ambulance came.
+Dialogue: 0,0:07:21.86,0:07:22.26,Cap,,0,0,0,,She died before {\1c&H00FFFF&}the{\1c&HFFFFFF&} ambulance came.
+Dialogue: 0,0:07:22.26,0:07:23.12,Cap,,0,0,0,,She died before the {\1c&H00FFFF&}ambulance{\1c&HFFFFFF&} came.
+Dialogue: 0,0:07:23.12,0:07:23.75,Cap,,0,0,0,,She died before the ambulance {\1c&H00FFFF&}came.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:23.75,0:07:24.23,Cap,,0,0,0,,{\1c&H00FFFF&}They{\1c&HFFFFFF&} said she probably didn't feel anything.
+Dialogue: 0,0:07:24.23,0:07:24.70,Cap,,0,0,0,,They {\1c&H00FFFF&}said{\1c&HFFFFFF&} she probably didn't feel anything.
+Dialogue: 0,0:07:24.70,0:07:25.10,Cap,,0,0,0,,They said {\1c&H00FFFF&}she{\1c&HFFFFFF&} probably didn't feel anything.
+Dialogue: 0,0:07:25.10,0:07:25.89,Cap,,0,0,0,,They said she {\1c&H00FFFF&}probably{\1c&HFFFFFF&} didn't feel anything.
+Dialogue: 0,0:07:25.89,0:07:26.52,Cap,,0,0,0,,They said she probably {\1c&H00FFFF&}didn't{\1c&HFFFFFF&} feel anything.
+Dialogue: 0,0:07:26.52,0:07:26.99,Cap,,0,0,0,,They said she probably didn't {\1c&H00FFFF&}feel{\1c&HFFFFFF&} anything.
+Dialogue: 0,0:07:26.99,0:07:27.93,Cap,,0,0,0,,They said she probably didn't feel {\1c&H00FFFF&}anything.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:27.93,0:07:28.17,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} hold onto that every day.
+Dialogue: 0,0:07:28.17,0:07:28.65,Cap,,0,0,0,,I {\1c&H00FFFF&}hold{\1c&HFFFFFF&} onto that every day.
+Dialogue: 0,0:07:28.65,0:07:29.13,Cap,,0,0,0,,I hold {\1c&H00FFFF&}onto{\1c&HFFFFFF&} that every day.
+Dialogue: 0,0:07:29.13,0:07:29.60,Cap,,0,0,0,,I hold onto {\1c&H00FFFF&}that{\1c&HFFFFFF&} every day.
+Dialogue: 0,0:07:29.60,0:07:30.15,Cap,,0,0,0,,I hold onto that {\1c&H00FFFF&}every{\1c&HFFFFFF&} day.
+Dialogue: 0,0:07:30.15,0:07:30.71,Cap,,0,0,0,,I hold onto that every {\1c&H00FFFF&}day.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:31.75,0:07:32.01,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} still walk the same way.
+Dialogue: 0,0:07:32.01,0:07:32.58,Cap,,0,0,0,,I {\1c&H00FFFF&}still{\1c&HFFFFFF&} walk the same way.
+Dialogue: 0,0:07:32.58,0:07:33.08,Cap,,0,0,0,,I still {\1c&H00FFFF&}walk{\1c&HFFFFFF&} the same way.
+Dialogue: 0,0:07:33.08,0:07:33.49,Cap,,0,0,0,,I still walk {\1c&H00FFFF&}the{\1c&HFFFFFF&} same way.
+Dialogue: 0,0:07:33.49,0:07:33.99,Cap,,0,0,0,,I still walk the {\1c&H00FFFF&}same{\1c&HFFFFFF&} way.
+Dialogue: 0,0:07:33.99,0:07:34.56,Cap,,0,0,0,,I still walk the same {\1c&H00FFFF&}way.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:34.56,0:07:35.06,Cap,,0,0,0,,{\1c&H00FFFF&}Park{\1c&HFFFFFF&} corner, tea stall, school gate.
+Dialogue: 0,0:07:35.06,0:07:35.78,Cap,,0,0,0,,Park {\1c&H00FFFF&}corner,{\1c&HFFFFFF&} tea stall, school gate.
+Dialogue: 0,0:07:35.78,0:07:36.19,Cap,,0,0,0,,Park corner, {\1c&H00FFFF&}tea{\1c&HFFFFFF&} stall, school gate.
+Dialogue: 0,0:07:36.19,0:07:36.83,Cap,,0,0,0,,Park corner, tea {\1c&H00FFFF&}stall,{\1c&HFFFFFF&} school gate.
+Dialogue: 0,0:07:36.83,0:07:37.49,Cap,,0,0,0,,Park corner, tea stall, {\1c&H00FFFF&}school{\1c&HFFFFFF&} gate.
+Dialogue: 0,0:07:37.49,0:07:38.14,Cap,,0,0,0,,Park corner, tea stall, school {\1c&H00FFFF&}gate.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:38.14,0:07:39.11,Cap,,0,0,0,,{\1c&H00FFFF&}Headphones{\1c&HFFFFFF&} on.
+Dialogue: 0,0:07:39.11,0:07:39.61,Cap,,0,0,0,,Headphones {\1c&H00FFFF&}on.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:39.82,0:07:40.42,Cap,,0,0,0,,{\1c&H00FFFF&}Music{\1c&HFFFFFF&} still off. Some mornings I hear
+Dialogue: 0,0:07:40.42,0:07:41.03,Cap,,0,0,0,,Music {\1c&H00FFFF&}still{\1c&HFFFFFF&} off. Some mornings I hear
+Dialogue: 0,0:07:41.03,0:07:41.63,Cap,,0,0,0,,Music still {\1c&H00FFFF&}off.{\1c&HFFFFFF&} Some mornings I hear
+Dialogue: 0,0:07:41.63,0:07:42.16,Cap,,0,0,0,,Music still off. {\1c&H00FFFF&}Some{\1c&HFFFFFF&} mornings I hear
+Dialogue: 0,0:07:42.16,0:07:43.01,Cap,,0,0,0,,Music still off. Some {\1c&H00FFFF&}mornings{\1c&HFFFFFF&} I hear
+Dialogue: 0,0:07:43.01,0:07:43.28,Cap,,0,0,0,,Music still off. Some mornings {\1c&H00FFFF&}I{\1c&HFFFFFF&} hear
+Dialogue: 0,0:07:43.28,0:07:43.80,Cap,,0,0,0,,Music still off. Some mornings I {\1c&H00FFFF&}hear{\1c&HFFFFFF&}
+Dialogue: 0,0:07:43.80,0:07:44.24,Cap,,0,0,0,,{\1c&H00FFFF&}her{\1c&HFFFFFF&} anyway. "I love you.
+Dialogue: 0,0:07:44.24,0:07:45.10,Cap,,0,0,0,,her {\1c&H00FFFF&}anyway.{\1c&HFFFFFF&} "I love you.
+Dialogue: 0,0:07:45.10,0:07:45.37,Cap,,0,0,0,,her anyway. {\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you.
+Dialogue: 0,0:07:45.37,0:07:45.89,Cap,,0,0,0,,her anyway. "I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you.
+Dialogue: 0,0:07:45.89,0:07:46.49,Cap,,0,0,0,,her anyway. "I love {\1c&H00FFFF&}you.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:46.49,0:07:47.08,Cap,,0,0,0,,{\1c&H00FFFF&}Also,{\1c&HFFFFFF&} I failed maths."
+Dialogue: 0,0:07:47.08,0:07:47.35,Cap,,0,0,0,,Also, {\1c&H00FFFF&}I{\1c&HFFFFFF&} failed maths."
+Dialogue: 0,0:07:47.35,0:07:48.04,Cap,,0,0,0,,Also, I {\1c&H00FFFF&}failed{\1c&HFFFFFF&} maths."
+Dialogue: 0,0:07:48.04,0:07:48.65,Cap,,0,0,0,,Also, I failed {\1c&H00FFFF&}maths."{\1c&HFFFFFF&}
+Dialogue: 0,0:07:48.86,0:07:49.11,Cap,,0,0,0,,{\1c&H00FFFF&}"I{\1c&HFFFFFF&} love you. Don't worry, I'm not
+Dialogue: 0,0:07:49.11,0:07:49.59,Cap,,0,0,0,,"I {\1c&H00FFFF&}love{\1c&HFFFFFF&} you. Don't worry, I'm not
+Dialogue: 0,0:07:49.59,0:07:50.15,Cap,,0,0,0,,"I love {\1c&H00FFFF&}you.{\1c&HFFFFFF&} Don't worry, I'm not
+Dialogue: 0,0:07:50.15,0:07:50.72,Cap,,0,0,0,,"I love you. {\1c&H00FFFF&}Don't{\1c&HFFFFFF&} worry, I'm not
+Dialogue: 0,0:07:50.72,0:07:51.34,Cap,,0,0,0,,"I love you. Don't {\1c&H00FFFF&}worry,{\1c&HFFFFFF&} I'm not
+Dialogue: 0,0:07:51.34,0:07:51.75,Cap,,0,0,0,,"I love you. Don't worry, {\1c&H00FFFF&}I'm{\1c&HFFFFFF&} not
+Dialogue: 0,0:07:51.75,0:07:52.16,Cap,,0,0,0,,"I love you. Don't worry, I'm {\1c&H00FFFF&}not{\1c&HFFFFFF&}
+Dialogue: 0,0:07:52.16,0:07:52.72,Cap,,0,0,0,,{\1c&H00FFFF&}going{\1c&HFFFFFF&} anywhere." She was wrong about that
+Dialogue: 0,0:07:52.72,0:07:53.52,Cap,,0,0,0,,going {\1c&H00FFFF&}anywhere."{\1c&HFFFFFF&} She was wrong about that
+Dialogue: 0,0:07:53.52,0:07:53.92,Cap,,0,0,0,,going anywhere." {\1c&H00FFFF&}She{\1c&HFFFFFF&} was wrong about that
+Dialogue: 0,0:07:53.92,0:07:54.33,Cap,,0,0,0,,going anywhere." She {\1c&H00FFFF&}was{\1c&HFFFFFF&} wrong about that
+Dialogue: 0,0:07:54.33,0:07:54.89,Cap,,0,0,0,,going anywhere." She was {\1c&H00FFFF&}wrong{\1c&HFFFFFF&} about that
+Dialogue: 0,0:07:54.89,0:07:55.46,Cap,,0,0,0,,going anywhere." She was wrong {\1c&H00FFFF&}about{\1c&HFFFFFF&} that
+Dialogue: 0,0:07:55.46,0:07:55.94,Cap,,0,0,0,,going anywhere." She was wrong about {\1c&H00FFFF&}that{\1c&HFFFFFF&}
+Dialogue: 0,0:07:55.94,0:07:56.43,Cap,,0,0,0,,{\1c&H00FFFF&}last{\1c&HFFFFFF&} one.
+Dialogue: 0,0:07:56.43,0:07:56.99,Cap,,0,0,0,,last {\1c&H00FFFF&}one.{\1c&HFFFFFF&}
+Dialogue: 0,0:07:57.20,0:07:57.55,Cap,,0,0,0,,{\1c&H00FFFF&}But{\1c&HFFFFFF&} she was right about everything else.
+Dialogue: 0,0:07:57.55,0:07:57.90,Cap,,0,0,0,,But {\1c&H00FFFF&}she{\1c&HFFFFFF&} was right about everything else.
+Dialogue: 0,0:07:57.90,0:07:58.25,Cap,,0,0,0,,But she {\1c&H00FFFF&}was{\1c&HFFFFFF&} right about everything else.
+Dialogue: 0,0:07:58.25,0:07:58.74,Cap,,0,0,0,,But she was {\1c&H00FFFF&}right{\1c&HFFFFFF&} about everything else.
+Dialogue: 0,0:07:58.74,0:07:59.22,Cap,,0,0,0,,But she was right {\1c&H00FFFF&}about{\1c&HFFFFFF&} everything else.
+Dialogue: 0,0:07:59.22,0:08:00.04,Cap,,0,0,0,,But she was right about {\1c&H00FFFF&}everything{\1c&HFFFFFF&} else.
+Dialogue: 0,0:08:00.04,0:08:00.59,Cap,,0,0,0,,But she was right about everything {\1c&H00FFFF&}else.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:00.59,0:08:00.88,Cap,,0,0,0,,{\1c&H00FFFF&}My{\1c&HFFFFFF&} best friend walks with me sometimes.
+Dialogue: 0,0:08:00.88,0:08:01.29,Cap,,0,0,0,,My {\1c&H00FFFF&}best{\1c&HFFFFFF&} friend walks with me sometimes.
+Dialogue: 0,0:08:01.29,0:08:01.85,Cap,,0,0,0,,My best {\1c&H00FFFF&}friend{\1c&HFFFFFF&} walks with me sometimes.
+Dialogue: 0,0:08:01.85,0:08:02.33,Cap,,0,0,0,,My best friend {\1c&H00FFFF&}walks{\1c&HFFFFFF&} with me sometimes.
+Dialogue: 0,0:08:02.33,0:08:02.75,Cap,,0,0,0,,My best friend walks {\1c&H00FFFF&}with{\1c&HFFFFFF&} me sometimes.
+Dialogue: 0,0:08:02.75,0:08:03.03,Cap,,0,0,0,,My best friend walks with {\1c&H00FFFF&}me{\1c&HFFFFFF&} sometimes.
+Dialogue: 0,0:08:03.03,0:08:03.92,Cap,,0,0,0,,My best friend walks with me {\1c&H00FFFF&}sometimes.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:04.13,0:08:04.42,Cap,,0,0,0,,{\1c&H00FFFF&}He{\1c&HFFFFFF&} just matches my pace, which for
+Dialogue: 0,0:08:04.42,0:08:04.85,Cap,,0,0,0,,He {\1c&H00FFFF&}just{\1c&HFFFFFF&} matches my pace, which for
+Dialogue: 0,0:08:04.85,0:08:05.49,Cap,,0,0,0,,He just {\1c&H00FFFF&}matches{\1c&HFFFFFF&} my pace, which for
+Dialogue: 0,0:08:05.49,0:08:05.78,Cap,,0,0,0,,He just matches {\1c&H00FFFF&}my{\1c&HFFFFFF&} pace, which for
+Dialogue: 0,0:08:05.78,0:08:06.27,Cap,,0,0,0,,He just matches my {\1c&H00FFFF&}pace,{\1c&HFFFFFF&} which for
+Dialogue: 0,0:08:06.27,0:08:06.77,Cap,,0,0,0,,He just matches my pace, {\1c&H00FFFF&}which{\1c&HFFFFFF&} for
+Dialogue: 0,0:08:06.77,0:08:07.13,Cap,,0,0,0,,He just matches my pace, which {\1c&H00FFFF&}for{\1c&HFFFFFF&}
+Dialogue: 0,0:08:07.13,0:08:07.49,Cap,,0,0,0,,{\1c&H00FFFF&}him{\1c&HFFFFFF&} is basically a speech.
+Dialogue: 0,0:08:07.49,0:08:07.78,Cap,,0,0,0,,him {\1c&H00FFFF&}is{\1c&HFFFFFF&} basically a speech.
+Dialogue: 0,0:08:07.78,0:08:08.56,Cap,,0,0,0,,him is {\1c&H00FFFF&}basically{\1c&HFFFFFF&} a speech.
+Dialogue: 0,0:08:08.56,0:08:08.78,Cap,,0,0,0,,him is basically {\1c&H00FFFF&}a{\1c&HFFFFFF&} speech.
+Dialogue: 0,0:08:08.78,0:08:09.49,Cap,,0,0,0,,him is basically a {\1c&H00FFFF&}speech.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:09.49,0:08:10.06,Cap,,0,0,0,,{\1c&H00FFFF&}People{\1c&HFFFFFF&} ask why I never take them
+Dialogue: 0,0:08:10.06,0:08:10.42,Cap,,0,0,0,,People {\1c&H00FFFF&}ask{\1c&HFFFFFF&} why I never take them
+Dialogue: 0,0:08:10.42,0:08:10.78,Cap,,0,0,0,,People ask {\1c&H00FFFF&}why{\1c&HFFFFFF&} I never take them
+Dialogue: 0,0:08:10.78,0:08:11.00,Cap,,0,0,0,,People ask why {\1c&H00FFFF&}I{\1c&HFFFFFF&} never take them
+Dialogue: 0,0:08:11.00,0:08:11.50,Cap,,0,0,0,,People ask why I {\1c&H00FFFF&}never{\1c&HFFFFFF&} take them
+Dialogue: 0,0:08:11.50,0:08:11.93,Cap,,0,0,0,,People ask why I never {\1c&H00FFFF&}take{\1c&HFFFFFF&} them
+Dialogue: 0,0:08:11.93,0:08:12.36,Cap,,0,0,0,,People ask why I never take {\1c&H00FFFF&}them{\1c&HFFFFFF&}
+Dialogue: 0,0:08:12.36,0:08:12.86,Cap,,0,0,0,,{\1c&H00FFFF&}off.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:13.07,0:08:13.40,Cap,,0,0,0,,{\1c&H00FFFF&}I'm{\1c&HFFFFFF&} still listening, in case the street
+Dialogue: 0,0:08:13.40,0:08:13.85,Cap,,0,0,0,,I'm {\1c&H00FFFF&}still{\1c&HFFFFFF&} listening, in case the street
+Dialogue: 0,0:08:13.85,0:08:14.61,Cap,,0,0,0,,I'm still {\1c&H00FFFF&}listening,{\1c&HFFFFFF&} in case the street
+Dialogue: 0,0:08:14.61,0:08:14.87,Cap,,0,0,0,,I'm still listening, {\1c&H00FFFF&}in{\1c&HFFFFFF&} case the street
+Dialogue: 0,0:08:14.87,0:08:15.26,Cap,,0,0,0,,I'm still listening, in {\1c&H00FFFF&}case{\1c&HFFFFFF&} the street
+Dialogue: 0,0:08:15.26,0:08:15.59,Cap,,0,0,0,,I'm still listening, in case {\1c&H00FFFF&}the{\1c&HFFFFFF&} street
+Dialogue: 0,0:08:15.59,0:08:16.10,Cap,,0,0,0,,I'm still listening, in case the {\1c&H00FFFF&}street{\1c&HFFFFFF&}
+Dialogue: 0,0:08:16.10,0:08:16.43,Cap,,0,0,0,,{\1c&H00FFFF&}has{\1c&HFFFFFF&} one more thing to say.
+Dialogue: 0,0:08:16.43,0:08:16.76,Cap,,0,0,0,,has {\1c&H00FFFF&}one{\1c&HFFFFFF&} more thing to say.
+Dialogue: 0,0:08:16.76,0:08:17.15,Cap,,0,0,0,,has one {\1c&H00FFFF&}more{\1c&HFFFFFF&} thing to say.
+Dialogue: 0,0:08:17.15,0:08:17.60,Cap,,0,0,0,,has one more {\1c&H00FFFF&}thing{\1c&HFFFFFF&} to say.
+Dialogue: 0,0:08:17.60,0:08:17.86,Cap,,0,0,0,,has one more thing {\1c&H00FFFF&}to{\1c&HFFFFFF&} say.
+Dialogue: 0,0:08:17.86,0:08:18.31,Cap,,0,0,0,,has one more thing to {\1c&H00FFFF&}say.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:18.52,0:08:18.92,Cap,,0,0,0,,{\1c&H00FFFF&}She{\1c&HFFFFFF&} told me she loved me daily
+Dialogue: 0,0:08:18.92,0:08:19.40,Cap,,0,0,0,,She {\1c&H00FFFF&}told{\1c&HFFFFFF&} me she loved me daily
+Dialogue: 0,0:08:19.40,0:08:19.72,Cap,,0,0,0,,She told {\1c&H00FFFF&}me{\1c&HFFFFFF&} she loved me daily
+Dialogue: 0,0:08:19.72,0:08:20.12,Cap,,0,0,0,,She told me {\1c&H00FFFF&}she{\1c&HFFFFFF&} loved me daily
+Dialogue: 0,0:08:20.12,0:08:20.67,Cap,,0,0,0,,She told me she {\1c&H00FFFF&}loved{\1c&HFFFFFF&} me daily
+Dialogue: 0,0:08:20.67,0:08:20.99,Cap,,0,0,0,,She told me she loved {\1c&H00FFFF&}me{\1c&HFFFFFF&} daily
+Dialogue: 0,0:08:20.99,0:08:21.54,Cap,,0,0,0,,She told me she loved me {\1c&H00FFFF&}daily{\1c&HFFFFFF&}
+Dialogue: 0,0:08:21.54,0:08:21.94,Cap,,0,0,0,,{\1c&H00FFFF&}for{\1c&HFFFFFF&} three weeks, thinking I couldn't hear.
+Dialogue: 0,0:08:21.94,0:08:22.49,Cap,,0,0,0,,for {\1c&H00FFFF&}three{\1c&HFFFFFF&} weeks, thinking I couldn't hear.
+Dialogue: 0,0:08:22.49,0:08:23.11,Cap,,0,0,0,,for three {\1c&H00FFFF&}weeks,{\1c&HFFFFFF&} thinking I couldn't hear.
+Dialogue: 0,0:08:23.11,0:08:23.89,Cap,,0,0,0,,for three weeks, {\1c&H00FFFF&}thinking{\1c&HFFFFFF&} I couldn't hear.
+Dialogue: 0,0:08:23.89,0:08:24.13,Cap,,0,0,0,,for three weeks, thinking {\1c&H00FFFF&}I{\1c&HFFFFFF&} couldn't hear.
+Dialogue: 0,0:08:24.13,0:08:24.92,Cap,,0,0,0,,for three weeks, thinking I {\1c&H00FFFF&}couldn't{\1c&HFFFFFF&} hear.
+Dialogue: 0,0:08:24.92,0:08:25.54,Cap,,0,0,0,,for three weeks, thinking I couldn't {\1c&H00FFFF&}hear.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:25.75,0:08:26.00,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} heard her. I heard everything.
+Dialogue: 0,0:08:26.00,0:08:26.55,Cap,,0,0,0,,I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} her. I heard everything.
+Dialogue: 0,0:08:26.55,0:08:27.10,Cap,,0,0,0,,I heard {\1c&H00FFFF&}her.{\1c&HFFFFFF&} I heard everything.
+Dialogue: 0,0:08:27.10,0:08:27.35,Cap,,0,0,0,,I heard her. {\1c&H00FFFF&}I{\1c&HFFFFFF&} heard everything.
+Dialogue: 0,0:08:27.35,0:08:27.90,Cap,,0,0,0,,I heard her. I {\1c&H00FFFF&}heard{\1c&HFFFFFF&} everything.
+Dialogue: 0,0:08:27.90,0:08:28.99,Cap,,0,0,0,,I heard her. I heard {\1c&H00FFFF&}everything.{\1c&HFFFFFF&}
+Dialogue: 0,0:08:29.20,0:08:29.46,Cap,,0,0,0,,{\1c&H00FFFF&}I{\1c&HFFFFFF&} just answered one day too late.
+Dialogue: 0,0:08:29.46,0:08:29.94,Cap,,0,0,0,,I {\1c&H00FFFF&}just{\1c&HFFFFFF&} answered one day too late.
+Dialogue: 0,0:08:29.94,0:08:30.75,Cap,,0,0,0,,I just {\1c&H00FFFF&}answered{\1c&HFFFFFF&} one day too late.
+Dialogue: 0,0:08:30.75,0:08:31.16,Cap,,0,0,0,,I just answered {\1c&H00FFFF&}one{\1c&HFFFFFF&} day too late.
+Dialogue: 0,0:08:31.16,0:08:31.57,Cap,,0,0,0,,I just answered one {\1c&H00FFFF&}day{\1c&HFFFFFF&} too late.
+Dialogue: 0,0:08:31.57,0:08:31.98,Cap,,0,0,0,,I just answered one day {\1c&H00FFFF&}too{\1c&HFFFFFF&} late.
+Dialogue: 0,0:08:31.98,0:08:32.63,Cap,,0,0,0,,I just answered one day too {\1c&H00FFFF&}late.{\1c&HFFFFFF&}
